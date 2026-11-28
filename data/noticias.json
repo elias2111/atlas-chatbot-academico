@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-11-28T13:38:32-05:00",
+  "actualizado": "2026-11-28T18:32:02-05:00",
   "ventana_horas": 48,
-  "total": 19,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,7 +12,7 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 10
+      "items": 9
     },
     {
       "fuente": "Google Noticias",
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 46
+      "items": 57
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,34 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 29
+      "items": 57
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 9
+      "items": 7
     }
   ],
   "noticias": [
+    {
+      "titulo": "Universidades de Bogotá ofrecen becas de hasta el 100 % para estudiar en 2027: estos son los requisitos",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc3ZSdWc5YzQ0YWg5UDlCZFdWZjhkQlVkM0s1czZTM282eTBOUmRSa0NZckNOcE1MaVZuVnU5anZDdkpkcU1tV2NDWDlFSkRfcDNCa3NJV3o4NTRYSlVrem16SFpuTENyTG5ZNHl4WS1FSDI5WEtVQTE0TnQ1MEd6Z3dXenA2WGYxWTd3bUpvenNoTXp0U3RLalBFQVBKZzktemZ1OHpNWnZJLWg4SndjWXhpUmpuU1RsZXVCVk4tcHhDYVNkLXJjX0NQOVfSAdIBQVVfeXFMUFRVRzhGdlBPNHNzMVBBSzN6Q2xOQjR2ZXAzeWJZLVl6cFlMbXg3X1JjOW1XcnhXUVpPbUQ0aEQ0U0tFaXdWVU9TZDBPTExHRVhVMjBxWF8wUmZTNHlwczBrMEdvd3hKcFNUcDBPYll2OUtJbzJwRWhtOUdGMFB4dHZmOFVqWGZNTFVNVERpcVJ4dFl4RjVobkdmREQwOXJiZmZCbk56U1c1dm1tOXlHbFEtWDc0WXc4bW9BNURraldrZ0lhY0owdURxeENnSkxZN2tn?oc=5",
+      "fuente": "Valora Analitik",
+      "categoria": "Educación",
+      "fecha": "2026-11-28T23:00:00+00:00",
+      "resumen": "",
+      "id": "5c822f1ba98f341a"
+    },
+    {
+      "titulo": "Tecnología, riego y genética: así buscan transformar la producción de leche en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnZQRExRcjVCbzNXSVdreDkyMkcxajk2U1ZPT1RZN3NCUTBhRzBfUHNTOWVpSGNQdlJpdWZ4VkREREl5NzJmUFRka18yb0h1YnEtUC1aLV9GV1ZmTHhNbmZTV1RLaDZENmpuMU9xSGJnT1NiX3dpLXZzS3ZXRzhaYjlNR0hiNVVUMWFpeHJHX0JNQjNZQm1wYnFfZExSQ3NoSHFCcDFiWnRJemVzdEZDQVJCVkF3dzZ1X19aWtIB0AFBVV95cUxPZTJrRWdCaHQ1R29NSFlOa0hjRGpzRHpPcnI0bzF4SFJQRW9hRzdhdVJVRmFVc0VkR0MyUWlpd3NpMktTdmpZcllacmdtR1hKY2QzUkxPcDVySzd5OElybGFwaTZVbmx0Nm9pTzVxbWg4ZkpuSDhrNi1NeG5UaHZKZjRQV3pwd2Nxcm5tdVM4Y0dXSXJnRy1GdHVPMGhhdDNWTTFvS0lONjlkSVJCcVBmRmNQY3JhQTdUMk90bjFETERtVHpOUXVfczJCWmQ3ZWZm?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-28T20:41:33+00:00",
+      "resumen": "",
+      "id": "f832be9147def7c5"
+    },
     {
       "titulo": "Gobierno anuncia alivios para deudores del Icetex y estudiantes afectados por emergencia",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWJKOFJGb3JfaWpQZjVzelZLbmp4ZGFXRWtucmdSaGxlVHY0VlhWcGxyeGE3LXhETFlhSk4zaTBLOFFzMHVXbDRFYnBTTHZ6LUIxMHpNUVFQMTNwc1Q5S0E0dEpIZElqWThTSUtHR3NXdG1PTDRGd0F5OUYtaFMwUndNZ19QN3hQVXVhZ1Vpd1U2alNlS2txMjR0N1Y0SWVkM0pxYzhzQnJDM2xiSkhCOV9Tb3AyVlFNbEF5ZFh3?oc=5",
@@ -54,6 +72,24 @@
       "fecha": "2026-11-28T18:13:54+00:00",
       "resumen": "",
       "id": "68dd5d553cb0525d"
+    },
+    {
+      "titulo": "Icetex ampliará el plazo para estudiantes afectados por el terremoto: estas son las nuevas fechas",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV09lQkMwN1VSeXdyaDg0S3IxcTBnSWxlLU1vRDRCUlN3dnp2ZWk5aGNCQXZKQUxqRVo1Q2hrREZnQzgtaXRJMXdqZ2stWnBtM1A1UUhHeUVIbjBzb0xlRFZSRGs1dkp0OXFNYnFhX1d4aVRiQzRkQTVqVE14eUMyUlpnamZhM081elp4V0thTTY3Rl9tNlZKSVdyVnRRalpqU0FFOHhEMHNYZWh5STBvbNIBsAFBVV95cUxNN1FkVVlpekliMy15VzFKekhVT05YcTJnN212czR2SWs5X3k5elVMZmN6LVJrcnpsRDdKUm15S0JoNWsxUk9jR05yZXdRT1lrazBTa0VOWXo3YWpITVZEUE5WaXZKZ082bTktZnM1aE43cFFHSW02bkNLNWpXMHVIMmlsRjJaczF1ZEhiendVWjhDaFBPRFAzSmtNRXY2cWdaNk5IdWIxOEFqQk1NSkhyQg?oc=5",
+      "fuente": "Noticias RCN",
+      "categoria": "Educación",
+      "fecha": "2026-11-28T17:59:15+00:00",
+      "resumen": "",
+      "id": "f4129ddfd25a7c59"
+    },
+    {
+      "titulo": "La Alcaldía de Bogotá habilitó más de 450 cupos para un nuevo curso gratuito sobre IA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEp0U3l4bDJlVDk5cmlwSlNla0pVVzNYTVFHbTNwU2ZhVTduTGlmaHJxV2dxbmUyVzgtWnlsNE5tUXN3RGYwVzNZblJDUzQxSjdDdkY5Ym9hdEt2c2pjRkVNSGc3aXh0ako2aE80WXJCY1dWXzVQbkhOOFZfeE1uQUZTWGYtSEhCa0VOVVBiV3h6SGhaYUlXYzZha2d3aUZ0UEZrQTd1MWVMU1duVU9KM21IejhBZ2NzYXFuUdIB0AFBVV95cUxQS3MwcUxaYldkanNrQjdzYUltUXFMLWJrcno2YnhCVXdpOTdqTWxDcXlfRFdVMU5yQjFwVG5KNkptOENDbUFYZXlOSFo1VERyc2JpRnNMekRqZXhNOFFyNnV4V1E4VzBIMlVaQy0zTXI2Vzdpb2Q1Y29aSjZjUVoyYVJEN0ItbXRuUXl3RmlXVENOMHhnblU5Nkhzam82YUFWZXVXbF8tc1J2cEpJa21Vd0FUblVwa0haX3ExbThTUFR6dEFuaFI3ZDdVM0Z6WFct?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-28T17:46:44+00:00",
+      "resumen": "",
+      "id": "fb1b878f4678967f"
     },
     {
       "titulo": "Educación en IA y respaldo a ONGs marcan los 15 años de Google en Colombia",
@@ -137,67 +173,40 @@
       "id": "6d536c19b986b730"
     },
     {
-      "titulo": "¿Cómo busca Cali recuperar la seguridad? Operativos, tecnología y oportunidades para los jóvenes",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclFwdVoxMHA5bUNyNFRwZnhSdjZYMTZtNC1QNTIyYzh4alhEMUd6cWIzLWU3aFN4TF8yemcyZjZwQnhwVUVRMzhXVzFQNmwwSkdYY3duNFhLaFJsQWE2VllSYmllR183R2Z5N3o3cWU1LWxuX2wwMkdTcms5bFJWOF9LM19YNHBXUlFWb0ROT1p1REZ3ZHVqc092T1Q1TkFodW81clprbk9VUVRSdjFfemo2ckNxVW12aDI4WmpHVkdfNXlaUTJSVHhsSGw4NktLRV9YNVZUMzRqc016Y0RGX3J30gHnAUFVX3lxTFA5anZ3TmpxTk9yV3dNUTZfYmpvTFhLME5kMWd2dy01aTdkUFViZV9jR09ja3pTdGFJRnNHUUJDZ1NLZ1JxQjgyQnFwOTh5bUx3QkhHSWxoNFpieHR6OEF0ZzRDNmQyeXBEeFBsaXJXT1IwZVFXSHVtSWVDNHhJNzhfWkYwakZ4MlY1a001WHdBel85eWNtbW1nT05MWUM3QkdKSlY1OGxXdXlVdWtsbEJ3ZXUtY2xETlJJOTByVFMtRGpGMW9KTG9RWXByUlZweEhDaHY4VHNjTVItcXB3ajJ3U09GbFFicw?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T13:07:23+00:00",
+      "titulo": "Exportación de software colombiano crece en 2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON2ZTbElsckF6cHVWd2FLaGRKQ2piTTI5LWRicHNwYkl4V3dvQ213dnBVV1FlTUl1bnFQZTJoNXpVUUdnakQtM1ZXcXVqaDNPVllPOWpydWo2c1hMcWVvMXd5YWw5ZWthSHlwdjRUQlhSdGhGTTB6ekFnb0FiUm1KcmhUdUZYSXVEa2dpV3JyQ3R3dGlocXAzekc2ejJBYVRNODNxWGtjQTR6dDJGUlU5THBfUVI?oc=5",
+      "fuente": "diariodelsur.com.co",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-11-28T13:21:47+00:00",
       "resumen": "",
-      "id": "fbb34d2341d0e5ff"
+      "id": "b9413dc2815a18e9"
     },
     {
-      "titulo": "India, un espejo para Colombia en startups: así es el puente estratégico que busca afianzar este ecosistema tecnológico",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMjBSQnRIdDBfWW1YQ1cwT2UxdVJIakVidXIyWGJBZGY0VG1XQXljLXpWQnhoc1R3MFQ2VEJXWUt0aXNoUnhTbXVzUWhIS3dFRVhDSWVERFpySkZ3LThjMHdPQmRieFVXeTRLM19fWnVZYkM4cFU5Y1RaWDE1dE1OTXJIekh2S2prb3hyVFFPZG1CTTQ2dlp6QjB5YkpJUG16QnlvZG5UOFZNM2otSHdzcjVTeTRmVnhNRTVLRk9OZGhySG9uSkU3aWxOcFhTTno1XzR6eC02QlBpM1Nkb2Y4SXNyUHhtYURuTFdGSmpjbGVpRmlJdWtqWDBNV25TT2tTUDVTYmRIUkxvQk9sY0NnV29PY9IBkwJBVV95cUxQMjBSQnRIdDBfWW1YQ1cwT2UxdVJIakVidXIyWGJBZGY0VG1XQXljLXpWQnhoc1R3MFQ2VEJXWUt0aXNoUnhTbXVzUWhIS3dFRVhDSWVERFpySkZ3LThjMHdPQmRieFVXeTRLM19fWnVZYkM4cFU5Y1RaWDE1dE1OTXJIekh2S2prb3hyVFFPZG1CTTQ2dlp6QjB5YkpJUG16QnlvZG5UOFZNM2otSHdzcjVTeTRmVnhNRTVLRk9OZGhySG9uSkU3aWxOcFhTTno1XzR6eC02QlBpM1Nkb2Y4SXNyUHhtYURuTFdGSmpjbGVpRmlJdWtqWDBNV25TT2tTUDVTYmRIUkxvQk9sY0NnV29PYw?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T11:40:51+00:00",
-      "resumen": "",
-      "id": "62340feef4cbd8d4"
-    },
-    {
-      "titulo": "Jóvenes pastusos acceden a oportunidades de educación superior gratuita",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWZEblhMQ3dwNW1HOHdGbmdlc29NVjhkd3prejJXWUEwa1dmOE5OR1JDTXdpTUdDc3RkemxLQ092ekRaWXhqeWR2Ti1UVm50NGc1aTJmeVFpZ2JlYTZUMGoySnJDRnpxSG9UeUx6YkhTekt6dnRaRXRVTDJCMkI1S0hwdDdXNU52Qjl4eDR2RDltcnhHUUN0Nmw1clZMYVBXU3AwVG12TQ?oc=5",
-      "fuente": "HSB Noticias",
+      "titulo": "ICETEX amplía plazo para créditos educativos de estudiantes afectados por el terremoto: Requisitos y fechas",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3pucGZZd1BKTXRVMUU1bktIRHhmTlhaN0J6WHNBQmw3SnZoZmg3LUFEUWhHNTIxRE8wUEZ6SDh2c2tXaS1SZE12NzkxQjZScWZBcGNQaUVJdVM4UnFnbW1IVVJINThfWjFweU5xUHQtMWNUZGFVNnFWMTd0QzdwU2E0RzRZWXBFdTZMTmJhcEZRVUNDSTUtR1BkcFc2TDdkaGdKbDJ3VUp6c24wT1RzMHV6M2Z4S2VtVjViNGtXbWhSU212b3Z1ODA4bXR3b1lJVHE4WUh5WFJSZ1hFVVE?oc=5",
+      "fuente": "Newsroom RCN Radio",
       "categoria": "Educación",
-      "fecha": "2026-11-28T00:44:14+00:00",
+      "fecha": "2026-11-28T12:01:57+00:00",
       "resumen": "",
-      "id": "594fe37a82f619d0"
+      "id": "43785bbdd97b5366"
     },
     {
-      "titulo": "De La Espriella anuncia alivios para usuarios del Icetex: ¿quiénes se benefician?",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1k0XzFzRXJyOS1ycG5wamQwdUpuQVQ2b1Z0NURjR1dnQi0xZ2tkakRSZi1ueVNOYkVuZUNnbm5xWTVwZGpjSWV2aGxOdmZzV0VVUVkzTzNYV2JsOG12U2ZkaDlzUVIxRUZ6TGlHNWJWVmV6dWhwNFdDdmI0b3FVSTdwWWJ4SnMxaDB5ejZkd0FjS3FEZ2FPRE9RN2lVQlVTdWN1YWlweDQxWHB4M1BCZVJ0M1RBU3pTVjVNZ3hVSkwwSXRfU29wN2JR?oc=5",
-      "fuente": "Eluniversal.com.co",
+      "titulo": "Escuela indígena Awá de Tumaco recibe reconocimiento nacional de educación por modelo de juego en el aula",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1QyUnBZYTA0VmVRS2ljT2pKWDVpUWN4TWhBYTYxU094aHRUX1BEa1lCbk5GcnMtRTJhNGFxN2ttUTJaU0VMQXRZMm5DR2U1Vjg0RFV3MWRlR0hQc3p1WkRXdEUybzNXLWhIOWdlSFVuLVNNVHRwSWZXN29NS0pRejdVclFaeDVkV3VsaWtKcTVZTkpoaGpRUHhLdDJtbGhOdzZ0NW95OFJGaFBVTUd4Z1RZWmROdzdxS0RCbVllcDNyY2RtTnF1bHhraw?oc=5",
+      "fuente": "Página10",
       "categoria": "Educación",
-      "fecha": "2026-11-28T00:35:00+00:00",
+      "fecha": "2026-11-28T05:12:59+00:00",
       "resumen": "",
-      "id": "c87e8fda61516b2f"
+      "id": "4ac01f655eeea66c"
     },
     {
-      "titulo": "Así trabaja Uniguajira para que el acceso a la educación superior no dependa del lugar donde viven los estudiantes",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQTZscDlwT3pBbjBtYTd5NmpXWlNpamlaWVZBOG1XYlRqUEhTQ3JqTWZDVlpRVEZXYlZuNVBfdWpHeUc4d1k0YTVDZ00xNE5uZWk1UnZfZmNHZlZBdnlVUWl0RkZubnlxekR6emF0NHpYX0JwbGNqV0QzbUJSZnZaaERRMjd6aTZNX3ozWmpwazdCQTdXbDY1Zmx2dFA2YW1XNVFYQ0xhcEhJNVFLZ2dJbkpMV1BjNjJBM2FHMl9TZ0JjUk9OVDR5eGJ2WkVIMDkzSm9hbnU0clRzakhPS3MyNk5GengxWDJoNENHYkRlR2xjOVNhQTFaN2hfTndVUdIBgwJBVV95cUxQU3R5eFZIOEk3S0JuMHdVLXVGaW11cUVtTUxoZUVHb3dQTzE3VWRtTmgxT1N4cXpIQTkzMDFfUE5JSU4tajF2dVl4TGdPNmN5UGNiTi1RQ0hmcjJmWkctNHo5Uy1aYjVLS1BzSHlLTnlfck5OX1lBQWs3aW0tUUlLYkRCZHdKMjJfLVhXVGtjbVZaRGN0WExSeVNsVlp0YzhuVkJpWEc2RTZTYzcxdmFYbXRoR19YcmpkWWhYd0Q2RTBQT3NFZ3pPUnB6M0lsOU80ektJMnlZSXY2bG84Y1BtdEh5NmZQbU90cDN1UTQ1d0d0Vk1MNkphdkRfd3NsM2l5Ym5Z?oc=5",
-      "fuente": "Revista Semana",
+      "titulo": "Ministerio de Educación y Universidad de La Sabana sellan al",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmYxLVJyRmxnWDlnSHJwSGxiZFRvU0ptS1YtS3lZenIwZHBaMDdIcng5dnFDVHdFY19nYy10aHVpUGo5Nl9LVzctemI3QTMyYXFmeVNmcnNFQ1RzN2dFNGxhQVlwaklFS0wyVzdDT092NWE3a01jTHFTRkpncmRzalJXdUVKblBhVzN5ODdWMGgwWng3RjRwclB1Mno3dXlNY2pBdEtPOF9EUkRrLU9OR2dwVUxWWnM?oc=5",
+      "fuente": "www.diariodelsur.com.co",
       "categoria": "Educación",
-      "fecha": "2026-11-28T00:33:55+00:00",
+      "fecha": "2026-11-28T04:50:42+00:00",
       "resumen": "",
-      "id": "c00d19f754962919"
-    },
-    {
-      "titulo": "Abelardo de la Espriella anunció alivios y medidas para beneficiarios del Icetex: “Espero que las decisiones anunciadas se ejecuten oportunamente”",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOWUc0R3pqY2lsX3h5dWJobDhBUXg4RE80TUl2WFFWanM3S0NDR1l6MW5TUkdzMEZJZXdmV2xKVWJmbjZWWVlyU3hENUhoWm9JTjU3dG1HbXBLM2VqcmhNX1dBaXBiWXM1TlRwTGZVNEstLUlDTVFfb0pXRFJjbDU1LXJQQWJ3Uk9yVzZ0dV9Xb2RkVDUwLWlVN2ZyYlIwNE40Qmpvak1pUTJxbDh4UUFVck80SnFYQ0RFSTZOTF9WOHF3TmcwSEFMMS01ODdmckpoc3Zsc0NROXV4YnhWTkdfTG8zWi1zU3ZNeG5GT0xTOTczNmZpMjYySFdjNzFzN0VqZ3JmbjAzRVVRLUE4TE43RnVybmJRZnPSAbICQVVfeXFMTVRqcERoMHB4b2RHTHUtM1E2ZWxaWHdyajlkdDBRZU5lZGhJSzZiQk9pclZkelNFVTdJa2V6LTRDam9qdkNRZVJnOG9uQi1DZ3ExbEFIMGp5Ym9zS3M3WmdrRHVFSDVCOFdXV0p4YUMtc3BCUnJGdFNVdUsyVG84QnZ4YjFnakR3VHdmSmV4SFBxMlZkWlJmOEtMWEZHN1Q4SUlyS0RyaDJzcnludXd1WkZrY1hqUk1pRXBJNWVtTGZYdWJpcXVHQVZWdVd3V296VXFyTTVNam9XeHFHTklXVUk1Z2ItMVVZQ3J4Z2NyeWVsdHhoNHkwTWd0NE8tNWk5dVdCcW0wdE1vM3FVOXgwbUZpdHZLdndDWDRaWnRrUmlvT3hiS01Id3p0Mk9BYXRBdm5R?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-11-28T00:30:00+00:00",
-      "resumen": "",
-      "id": "ac8c2376d1b96bf2"
-    },
-    {
-      "titulo": "¡ICETEX aliviará deudas de miles de estudiantes!",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnh3RTFrVi1ReDZMdTRHaVNmeFU4ODIwNXlnOEJsLVU3RjhwMXNFMk5henlVaE9pTS1KZTFMSU9qQ0FHVXJLcE5nZEZrcjZGWHVOYU1JTzJPRi1VN05QYVJ3eTFIbTV3OXVVdVA4RllBUXBqYkdHZlZoNlRMV1djSTRxWQ?oc=5",
-      "fuente": "Opanoticias",
-      "categoria": "Educación",
-      "fecha": "2026-11-27T23:45:14+00:00",
-      "resumen": "",
-      "id": "212e8285ee92f8ca"
+      "id": "483aabadd08a2b1a"
     },
     {
       "titulo": "¿Quieres trabajar en ciberseguridad? Estos son los roles y conocimientos que debes aprender",
