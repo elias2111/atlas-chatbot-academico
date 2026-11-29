@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-11-28T18:32:02-05:00",
+  "actualizado": "2026-11-29T13:58:38-05:00",
   "ventana_horas": 48,
-  "total": 20,
+  "total": 19,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 9
+      "items": 13
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 57
+      "items": 27
     },
     {
       "fuente": "Xataka",
@@ -36,132 +36,168 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 57
+      "items": 54
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 7
+      "items": 9
     }
   ],
   "noticias": [
     {
-      "titulo": "Universidades de Bogotá ofrecen becas de hasta el 100 % para estudiar en 2027: estos son los requisitos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc3ZSdWc5YzQ0YWg5UDlCZFdWZjhkQlVkM0s1czZTM282eTBOUmRSa0NZckNOcE1MaVZuVnU5anZDdkpkcU1tV2NDWDlFSkRfcDNCa3NJV3o4NTRYSlVrem16SFpuTENyTG5ZNHl4WS1FSDI5WEtVQTE0TnQ1MEd6Z3dXenA2WGYxWTd3bUpvenNoTXp0U3RLalBFQVBKZzktemZ1OHpNWnZJLWg4SndjWXhpUmpuU1RsZXVCVk4tcHhDYVNkLXJjX0NQOVfSAdIBQVVfeXFMUFRVRzhGdlBPNHNzMVBBSzN6Q2xOQjR2ZXAzeWJZLVl6cFlMbXg3X1JjOW1XcnhXUVpPbUQ0aEQ0U0tFaXdWVU9TZDBPTExHRVhVMjBxWF8wUmZTNHlwczBrMEdvd3hKcFNUcDBPYll2OUtJbzJwRWhtOUdGMFB4dHZmOFVqWGZNTFVNVERpcVJ4dFl4RjVobkdmREQwOXJiZmZCbk56U1c1dm1tOXlHbFEtWDc0WXc4bW9BNURraldrZ0lhY0owdURxeENnSkxZN2tn?oc=5",
-      "fuente": "Valora Analitik",
-      "categoria": "Educación",
-      "fecha": "2026-11-28T23:00:00+00:00",
-      "resumen": "",
-      "id": "5c822f1ba98f341a"
-    },
-    {
-      "titulo": "Tecnología, riego y genética: así buscan transformar la producción de leche en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUnZQRExRcjVCbzNXSVdreDkyMkcxajk2U1ZPT1RZN3NCUTBhRzBfUHNTOWVpSGNQdlJpdWZ4VkREREl5NzJmUFRka18yb0h1YnEtUC1aLV9GV1ZmTHhNbmZTV1RLaDZENmpuMU9xSGJnT1NiX3dpLXZzS3ZXRzhaYjlNR0hiNVVUMWFpeHJHX0JNQjNZQm1wYnFfZExSQ3NoSHFCcDFiWnRJemVzdEZDQVJCVkF3dzZ1X19aWtIB0AFBVV95cUxPZTJrRWdCaHQ1R29NSFlOa0hjRGpzRHpPcnI0bzF4SFJQRW9hRzdhdVJVRmFVc0VkR0MyUWlpd3NpMktTdmpZcllacmdtR1hKY2QzUkxPcDVySzd5OElybGFwaTZVbmx0Nm9pTzVxbWg4ZkpuSDhrNi1NeG5UaHZKZjRQV3pwd2Nxcm5tdVM4Y0dXSXJnRy1GdHVPMGhhdDNWTTFvS0lONjlkSVJCcVBmRmNQY3JhQTdUMk90bjFETERtVHpOUXVfczJCWmQ3ZWZm?oc=5",
-      "fuente": "Caracol Radio",
+      "titulo": "Nueva convocatoria de Talento Capital Formación: oportunidades para aprender sobre inteligencia artificial en Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjNHcmtCWWFGcndxbS1WQnlSdC16dkRWMkQwUW1Pekxod0tRMUJkNjhnS3FlQVJBSF9PZnFLNVpVNlI3OE14ZmxTMVB1SmhacHVlOGlQd29ybkh6Vkd1NUl5VVV1eC1FS1dHTnVwTXRvTGE0RXZTUmJuZW5SbzNFZ3RWeFcwUU9MQTk3cGRVWlI1MGZocFlWaEpfZkZyNmExNng5N0lPZzM5SlVQbGc?oc=5",
+      "fuente": "Bogota.gov.co",
       "categoria": "Tecnología",
-      "fecha": "2026-11-28T20:41:33+00:00",
+      "fecha": "2026-11-29T18:52:11+00:00",
       "resumen": "",
-      "id": "f832be9147def7c5"
+      "id": "7849255287a223a2"
     },
     {
-      "titulo": "Gobierno anuncia alivios para deudores del Icetex y estudiantes afectados por emergencia",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWJKOFJGb3JfaWpQZjVzelZLbmp4ZGFXRWtucmdSaGxlVHY0VlhWcGxyeGE3LXhETFlhSk4zaTBLOFFzMHVXbDRFYnBTTHZ6LUIxMHpNUVFQMTNwc1Q5S0E0dEpIZElqWThTSUtHR3NXdG1PTDRGd0F5OUYtaFMwUndNZ19QN3hQVXVhZ1Vpd1U2alNlS2txMjR0N1Y0SWVkM0pxYzhzQnJDM2xiSkhCOV9Tb3AyVlFNbEF5ZFh3?oc=5",
-      "fuente": "HSB Noticias",
+      "titulo": "Abelardo De La Espriella estuvo en el grado de estudiantes del colegio Evelyn Abuchaibe de Daes en Barraquilla y anunció becas",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNd2wzdjZFS0FsMzYxdkIxcE5qdzhRNnZiSWdLQ2lzZ0ppcktPVDdzUmlNSVRJM0hfem8zNnMtcnQtSTVhM2R3X2FnanB5RzBOQmQ2Y3RJeFdBdGNlVEUtOWM3aHdBRVg4QnV4cEtYVWpjaWFFckh6bTZRdkVGZkswZ1VwZ29kSmhjNDZJdDdGM1VEaXI5Q01TaTRRdUEtYVotVkFyWXFCRkdqYVhTakVyOEJ6ZjdKbE9iVFZIUXM5RnNyV0lwSW14XzRHdUJYdHg1NTJXUllHcmZDbExOZXRFZnQzQURKbExtekY3RnItY3BnRGkzTUZEQWhfVXFIbE5EVHJrdFlaS1A0QmZfckHSAZMCQVVfeXFMTlNka0pGTktkTGwwQzJlS1JHMFJZREtGbTN5YUpRbXRaT2dkN0JjZWVzUGdZWXMzcW5UamE4UE5kcDJlRFN6TjJYU0x6OVJBY1VQeGVJTUt4dldGOEpQZzdfZWswSXpWVEg3YkN2VEo2VFNMMkNpODRxVmpxdHYwZkZQWmdoQkRmWmVaeUdrWG1lMkdidG41QURqVVhQZExDcTlTNVptOHc1TTlFX0FwRGZ2RnRjSFIwaDFwMkhlbzlrbW1XbU1KU1NCRVR5aUtFbTVuWDBxUzlEcE9XdE1QMlRLRldGTU5oeUswNTViYkxuRzBoTldQSXpJcDlINEFpRDg3blZNS0FPcVBjZE56MEpjMzg?oc=5",
+      "fuente": "Revista Semana",
       "categoria": "Educación",
-      "fecha": "2026-11-28T18:13:54+00:00",
+      "fecha": "2026-11-29T18:28:55+00:00",
       "resumen": "",
-      "id": "68dd5d553cb0525d"
+      "id": "98b2abca214d732f"
+    },
+    {
+      "titulo": "Estrategia de ciberseguridad: Andrés Franco",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0tUeUNTODRESlJzZDhjeDA1Y2JPakUyNkRDcDdKdDc2b3lXSWxtd0pmdUdOck1Ta1NoN1p5bzdTM2h6S1FaLTF1bzlJWnJnenY3Sjc5cGJKUVlrdlBXZGFxWTAzSnFVUVllQVR5YlJETURKTzFmS2Y1WE96V3MtSkpvYXZZMzZNVWZPYnJR?oc=5",
+      "fuente": "El Nuevo Siglo",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-11-29T17:33:41+00:00",
+      "resumen": "",
+      "id": "884153d4798baf5f"
+    },
+    {
+      "titulo": "Compensar conecta startups colombianas con Chile y EE.UU.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSkVZaVJTdWdDZzFCSzhUZ0hYeWpFdFEzRFhWM2t2R0E5eFVKdDdzNjRPYVlqc0M4SG51Sk4wUGRwN2hLS21mcHBnYnFFVlJHSjUtUy1iZV9CZWRDb3Z5elhBekREVksxcERBVkNXWnFzc0wteExPVzZlQTZmaWkyRjUtdTY0NjBBRkRfbnNxN28?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-29T17:33:32+00:00",
+      "resumen": "",
+      "id": "a78a439479ab6ba7"
+    },
+    {
+      "titulo": "La IA necesita tanta electricidad que Noruega ha decidido ponerle freno: ni siquiera tener energía barata garantiza poder construir más centros de datos",
+      "url": "https://www.xataka.com/energia/ia-necesita-tanta-electricidad-que-noruega-ha-decidido-ponerle-freno-siquiera-tener-energia-barata-garantiza-poder-construir-centros-datos",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-29T17:30:27+00:00",
+      "resumen": "Noruega genera casi toda su electricidad (99%) con fuentes bajas en carbono y es un exportador neto de energía . Y a pesar de eso, ha suspendido temporalmente las nuevas reservas de capacidad de centros de datos al ver superada la de su sistema eléctrico. No se trata de un cierre",
+      "id": "a283604d899b899a"
+    },
+    {
+      "titulo": "China convierte la IA en material escolar: ya reparte tokens gratis en la universidad",
+      "url": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-29T17:00:25+00:00",
+      "resumen": "Cuando pensamos en infraestructura universitaria, se nos vienen a la cabeza en tangibles como una buena biblioteca, salas de estudio o gimnasio, pero en tiempos de inteligencia artificial y la nube, la capacidad de computación puede ser un elemento diferencial. Y aquí, China ya h",
+      "id": "5d70236cedd68441"
+    },
+    {
+      "titulo": "De La Espriella ordena revisar matrículas y títulos académicos en universidades públicas de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYVU1LUJBZWhIQTItWVpVckJqZzZ1X3pTX0VkZWpjVG1Oa0Y4ck1tZ0dxX05OSDFBOG5SaWFTV1I4YlZRdWFaOWdEM1RCSzAtVWg4VURMNTBTZ25CZDl5MWtkRjFqMEh3bkgxcXAtSFUyUGFZOVJwVDM2cS03RU5EVUp2QWhraDc3cjFidDRrOWZoVW1nQjM3XzNrQWpJY1NvSGFqR0o5T09jMTFzeW5FaGtXanNHbWJiM1h4dVUtYXpZSlliZlBBOUJWVEJkeElYUEdCOERreHQ?oc=5",
+      "fuente": "Diario La Libertad",
+      "categoria": "Educación",
+      "fecha": "2026-11-29T16:40:28+00:00",
+      "resumen": "",
+      "id": "94a69dceaafa1e91"
+    },
+    {
+      "titulo": "Bogotá: 500 cupos gratis de IA con Talento Capital",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYU11OHdyOFppeXF1aEtMUVhyd1E3WEFEcGFCWmVaanZGaGZFQlVCd1dzS0VPZnlnRnZIdk95VDAySUg3ZzM4Ukd1OXF4UGNYY0ctYncwcXkwTmJHVTBQSF9xOXJaR1JmcFlzZUp5dU04U0JWM29rYmFoRi1wRTFEZjB2TDVPUlE?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-29T16:36:44+00:00",
+      "resumen": "",
+      "id": "a48662dc473a6ed5"
+    },
+    {
+      "titulo": "Hisense quiere llevar sus televisores RGB MiniLED más allá del RGB: \"En el futuro podríamos trabajar con cinco o seis colores\"",
+      "url": "https://www.xataka.com/televisores/hisense-quiere-llevar-sus-televisores-rgb-miniled-alla-rgb-futuro-podriamos-trabajar-cinco-seis-colores",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-29T16:30:26+00:00",
+      "resumen": "Si 2024 y 2025 fueron los años del gran despegue del MiniLED , 2026 y 2027 lo están siendo para su evolución de la mano de la tecnología RGB MiniLED . La carrera por mejorar la calidad de imagen de los televisores está llevando a los fabricantes a explorar nuevas arquitecturas de",
+      "id": "89923038f409ac40"
+    },
+    {
+      "titulo": "La energía solar creció más de 1.650 % en Colombia: el reto de aplicar tecnología propia y adaptada al territorio",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU1JjbU5jNjRBazU3UVpGdWV3NFhrOVVWa1U0RG1PNmYtamJyY1loR3l3QmpZR01LNGZfOEJCUFhpbTg3TlI2ck9Cb2R4UzZmQV9ORm9pMElUX2loSVdkS3ZGQ1JjMG1Fa0NWcTMxeUYwR0Y1OWFaWGdlSnlGT2ZiemJQZl9OUFRUR3BQRWJtSTh5WHhLZS0zNlhMT3lWMGJjMF9zMjdQNGk5eUJtZVVlclMxWkJVRTVTR1Zxa3lQYmR4TWhJazZlbnY2bmdpX0doRXE0R0lNRTdDd2gyRXNBd3RlYWZMUdIB6wFBVV95cUxPLXc1cGhYTThUbHV0dVJ6QWpqQXpzakI4S1ljSFhISTRDNnk4eWpmcnh5Y3p0WVFsYlA0OGFpYmpCdzlqa3ZWQXhjbkJwYlpMdXE1dWxWX2dDdm15RVh4YVhCcElodXBWU293c2YyOEFNZTlhQUFXTXhmNlRaRnBuOF9TamRQX3RmRzBXV0pWNmhESFUydXNxUm1rOUFkb0dObmZEcVlYb2xwaDI4UUlIVFZRVWdzaFFINUdoX2gwZXh2cDhHRGl4eDU3cE94OHhkenZBWElqMjRaVnZSU05DVm44RUNicnNMUG9N?oc=5",
+      "fuente": "Portafolio.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-29T16:27:56+00:00",
+      "resumen": "",
+      "id": "3d5622e63b28659f"
     },
     {
       "titulo": "Icetex ampliará el plazo para estudiantes afectados por el terremoto: estas son las nuevas fechas",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV09lQkMwN1VSeXdyaDg0S3IxcTBnSWxlLU1vRDRCUlN3dnp2ZWk5aGNCQXZKQUxqRVo1Q2hrREZnQzgtaXRJMXdqZ2stWnBtM1A1UUhHeUVIbjBzb0xlRFZSRGs1dkp0OXFNYnFhX1d4aVRiQzRkQTVqVE14eUMyUlpnamZhM081elp4V0thTTY3Rl9tNlZKSVdyVnRRalpqU0FFOHhEMHNYZWh5STBvbNIBsAFBVV95cUxNN1FkVVlpekliMy15VzFKekhVT05YcTJnN212czR2SWs5X3k5elVMZmN6LVJrcnpsRDdKUm15S0JoNWsxUk9jR05yZXdRT1lrazBTa0VOWXo3YWpITVZEUE5WaXZKZ082bTktZnM1aE43cFFHSW02bkNLNWpXMHVIMmlsRjJaczF1ZEhiendVWjhDaFBPRFAzSmtNRXY2cWdaNk5IdWIxOEFqQk1NSkhyQg?oc=5",
       "fuente": "Noticias RCN",
       "categoria": "Educación",
-      "fecha": "2026-11-28T17:59:15+00:00",
+      "fecha": "2026-11-29T15:36:32+00:00",
       "resumen": "",
       "id": "f4129ddfd25a7c59"
     },
     {
-      "titulo": "La Alcaldía de Bogotá habilitó más de 450 cupos para un nuevo curso gratuito sobre IA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEp0U3l4bDJlVDk5cmlwSlNla0pVVzNYTVFHbTNwU2ZhVTduTGlmaHJxV2dxbmUyVzgtWnlsNE5tUXN3RGYwVzNZblJDUzQxSjdDdkY5Ym9hdEt2c2pjRkVNSGc3aXh0ako2aE80WXJCY1dWXzVQbkhOOFZfeE1uQUZTWGYtSEhCa0VOVVBiV3h6SGhaYUlXYzZha2d3aUZ0UEZrQTd1MWVMU1duVU9KM21IejhBZ2NzYXFuUdIB0AFBVV95cUxQS3MwcUxaYldkanNrQjdzYUltUXFMLWJrcno2YnhCVXdpOTdqTWxDcXlfRFdVMU5yQjFwVG5KNkptOENDbUFYZXlOSFo1VERyc2JpRnNMekRqZXhNOFFyNnV4V1E4VzBIMlVaQy0zTXI2Vzdpb2Q1Y29aSjZjUVoyYVJEN0ItbXRuUXl3RmlXVENOMHhnblU5Nkhzam82YUFWZXVXbF8tc1J2cEpJa21Vd0FUblVwa0haX3ExbThTUFR6dEFuaFI3ZDdVM0Z6WFct?oc=5",
-      "fuente": "Caracol Radio",
+      "titulo": "La inteligencia artificial ya corre en el WorldTour: ¿Está Colombia preparada para dar el salto?",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTktBME11WnRGVWdlb3Nwbm1lV2lGTjdadi16Y3FPbDVGZ3d0VUdJYnBSb3FQRHhwZXVwSHpwbWsxdUFOdFVaajlZQzRDU1owU1FkdFhKMGVQMURJVjMwd2ZqUWREbkdYczA2UTdHZ2VBdjF1Y0sxOFM1ZmU5a1NoaUMxLU1fSUlhbHN6bUl0NjEwSTd2MGJEeF9iYmNkM3lxaUVCdFhVY1BnYmEyZERCOHR6dGVUM1BVYWV0bGo0NENTbW9xamVyM2hSMmpLRnpsMFdDTNIB2gFBVV95cUxNdDdRTzQzb3U4M3pVV2xOS2FUQ1NtMTlFeFN3djdzNUQ2OV9Dd0RCdzdBbDYzcTh2enBTSlMtNVR0c2t5OVZJRmNRZWtsb092UDlFMHdRMTdoOWxiZE1fbTJGWkg5clRabnJVejVoZmxmTV9KUTc2akIyTWxLMW81RWhYMGktbGlDOHd1NXlsQlk0XzZmYmRVUDVqdVFCUl91MmZZeHV1SHc2SUlsaUpEWDFrWmhLQWlTQ2J5WV9PakxydzBPRzRaNElGZ0VGajRNaUhSazVCcTh0UQ?oc=5",
+      "fuente": "Revista Mundo Ciclístico",
       "categoria": "Tecnología",
-      "fecha": "2026-11-28T17:46:44+00:00",
+      "fecha": "2026-11-29T15:00:41+00:00",
       "resumen": "",
-      "id": "fb1b878f4678967f"
+      "id": "5c275f1f639cc601"
     },
     {
-      "titulo": "Educación en IA y respaldo a ONGs marcan los 15 años de Google en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVRKZng0cXRVcXJPWnBlbVptSTdGNHBTNmJQTzN6STQ2QVpnMDhsY3lCTkNJQ19IY1M2UjBfUWNKb0ZWWGRmMHdDc04xbFZyelZYU29GR1Y1UmdLNjg2QTRxWDhKZmpHUDBfNEdwT0MtTHJPR3pSRXJKRmtQU0NFSWZQZEFvZ2RqNEpNY3BibWo5SXpqTEk5S2dQQ2pjRFlpRHRxcWFWVUcwM0RNbDROQWxNdHlOdHM?oc=5",
-      "fuente": "Mixradio FM",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T17:11:46+00:00",
-      "resumen": "",
-      "id": "3c1add5d82218a4b"
-    },
-    {
-      "titulo": "El OPPO Find X9 es el mejor móvil de gama alta de 2026 sin apellidarse Pro ni Ultra porque la gama alta también necesita saber dónde parar",
-      "url": "https://www.xataka.com/moviles/oppo-find-x9-mejor-movil-gama-alta-2026-apellidarse-pro-ultra-porque-gama-alta-tambien-necesita-saber-donde-parar",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T16:30:22+00:00",
-      "resumen": "La evolución de la telefonía móvil ha ido pareja a la mejora y miniaturización de los componentes electrónicos. ¿Sale un chip mejor ? Tenemos una nueva oleada de teléfonos, algo que ocurre cada año. Con un añadido: para sobresalir, los fabricantes han ido sumando nombres para así",
-      "id": "b932ff469b91474e"
-    },
-    {
-      "titulo": "¿Cómo pueden las universidades contribuir a combatir el cambio climático?",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWV8tZUZpMFNyWW5EUDhtczhTTmxBQ0dRc09EUGlNc19yX3ZkcXNqX2NpTHZ1MWVuV1JmYVFrNGZkTGM0djliSFVEWWRySF9rZ2xLMW8wbTZtOF9UMDJIdFMxRzg5QTY0YXBYV082WHBzYUZKcVNJeVZVYzZUX3JKOWVuZEY3THJsNkRuSzNVLXkyTnREclRYdGtrOWdOZDZCcXZRdktBR2JyVXpmWVpBTWpQbHY3NmlPNGc?oc=5",
-      "fuente": "Publimetro Colombia",
+      "titulo": "Mamá de Gabriel Cárdenas no lo puede creer: nuevo misterio por dos pruebas que desaparecieron del estudiante de Los Andes",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOEl5cXZRZU9UQk9EVjJpVHhoSmF3LTRPLWJwYVFxYnlUOERUNjhHVU9OaWExSWNVdFltSEFpQU0tMTNzZ2FhdlljS3NERW1yaDRjb3MxdW8zQlFBWENIeW5ESjRRS0hReEEzQS0zRWF0LXZ2ZFdJM3JiemRxSG91VGE3QWFrZERUTWVjRXJXcUI3XzR1WGlKU3R2WGVpdHN2d05NbmNjZUdzV0NzcXVPcm9NTWQwZzV2eTlGVUNNY2NOYXVWMXkzU3FxVlJWTUVOUElqZmEtX0llaDByYzQzUGlSV04tYkFHZnN6S3ZfQ2YzMW9XMzVvZ2twWS1Eb1E?oc=5",
+      "fuente": "RED+ Noticias",
       "categoria": "Educación",
-      "fecha": "2026-11-28T16:19:56+00:00",
+      "fecha": "2026-11-29T14:58:15+00:00",
       "resumen": "",
-      "id": "c4fe9f80988fec0d"
+      "id": "92837e9dc54a0b71"
     },
     {
-      "titulo": "Japón acaba de realizar 10 disparos consecutivos que ponen en jaque a la pólvora y lo acercan más que nunca a la ciencia ficción",
-      "url": "https://www.xataka.com/magnet/japon-acaba-realizar-10-disparos-consecutivos-que-ponen-jaque-a-polvora-acercan-que-nunca-a-ciencia-ficcion",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T16:00:24+00:00",
-      "resumen": "Durante siglos, la artillería ha funcionado bajo un mismo principio: utilizar una explosión para impulsar un proyectil. Sin embargo, Japón lleva años intentando cambiar las reglas del juego con una tecnología que Estados Unidos persiguió durante décadas y que todavía tiene mucho ",
-      "id": "1da26428a78b0b84"
-    },
-    {
-      "titulo": "India y Colombia: puente de startups con 262.000 empresas",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTTAyOHdxd1BUTUVWZFBpNXZmYS1pY0NtUFlsNEtRNmNhb25lbjRYckUtTl9UNi1hWUJESmltRE5XWFdfbkRuM1ZYQmVld1hLM1ppWlVIWDlkczgzTWdDRU5kVjdWVE1ES0ZpZmx6ZUNjZHlpS1pyaHlSS2J3eE5DVHdTYzBqeF96dTNjcDdFS1g?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T15:33:47+00:00",
-      "resumen": "",
-      "id": "5f195dbf806bb8a5"
-    },
-    {
-      "titulo": "Revisa esto antes de comprar tecnología en Black Friday",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByT0lXSXd0UWRDazFjaTMxX25nV2VaYnk3QTQ4QVBzcjJIUEpLMEt4VThBbmNMb0hrRUtQbFA0eW9KYmphLUQ1Q29ZckVqZ2VjNU43ck4ydGVlaGxxcTBIcjZ0T01nLVdCbDhBRzFDVnBPM1NXWV83NDFkX0FHMUE?oc=5",
-      "fuente": "Estrella Digital Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T15:01:00+00:00",
-      "resumen": "",
-      "id": "a2cb34a489353cb7"
-    },
-    {
-      "titulo": "De la Espriella asegura que rescata el ICETEX del “régimen anterior”",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSE5XQUF1VkFsdjBGdUVmNTZjY2ZYbEt3bVBGSE5XWXBqX1VTWjVWU3lsZEVPYnFDZlVOeG00UndMRDRTbHR0NXdKeXpySFdwU0FWMUhsT0VVcHA0VzBJSlVUQkhla0FUZHlqaXktaUxialJsMllWdUFxR0FuWm9sa2N6UVlCV18xQmpVcmZVMA?oc=5",
-      "fuente": "LA RAZÓN.CO",
+      "titulo": "Espacio Común Eurolatinoamericano y Caribeño de Educación Superior",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUTk1T2FSR3F4bjBGLUoxcEEwZUdUOVBHaXVFNWY1NmJORnBnT0RyN21XWG8taXo1UHFPS2FWWVN1MndSRUdhNmVzZEhCTm5sVHV1LVNiVXNpazlOdC1EMGxOLTRtSUwtbmZUS3NQcEFPcFNVdzMzTmUyZWZIRzczZjVpT3g3V2VjczZyM25xVTJEV253UWhhdW9XdzN5RHZqaWpaNFJhTlRmalg4UVF1bm5kMWRBd9IBygFBVV95cUxQaExmcGtGOG00Sjc4cTlQZmppUkp1dVlGUmxGM3JRYlg4YnEyOUw0aG5jbFRGQnV0VkYtei05Z2RYa0tGQ3h2ajByblZJYmo2LXVBTmFpc2dLSmlKZTd1M1ZpcExuclhyZ21MejBta2U0NG5PdTVfaWJhQkxJODBiZEdPdzRZdFVsR0ZSYmhucEVFVmhLSWxHYmFodGVZb3VLeUl3Mm5YMUltNXZYSDFQc0tVaVo5bXBlY0hCZ0RQUmh0R1VVZm9rUHhR?oc=5",
+      "fuente": "El Espectador",
       "categoria": "Educación",
-      "fecha": "2026-11-28T14:23:58+00:00",
+      "fecha": "2026-11-29T13:59:00+00:00",
       "resumen": "",
-      "id": "46b5a5e266a208f3"
+      "id": "0ead4e259028ee79"
     },
     {
-      "titulo": "El paso de los cuadernos tradicionales a los digitales. Un cuaderno perfecto para leer o tomar notas que tiene un preciazo en Back Market",
-      "url": "https://www.xataka.com/seleccion/paso-cuadernos-tradicionales-a-digitales-cuaderno-perfecto-para-leer-tomar-notas-que-tiene-preciazo-back-market",
+      "titulo": "Colombia — De las universidades a distancia a las universidades inteligentes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWs1M1RMUnNSdFBmRW9tSVh0MUlCeFR5bndrSUxONHcyemQtdm9vcF84OEJfdHZhYmotcFpidXlNMVVTV1hBdFJ2OGtKRnNqYXBHMXQ4TzVBUFVyVVFhNHh4bVRZMmVjdTRyazFkX29EbU41YXZqQ3ByeUtWMElWUjJtVTlES01iTjJnSUUxb081QVpTMUxidHRpanNJSHkydTJ5d2hXWllWLTNPcFlGWGhlbw?oc=5",
+      "fuente": "Prensa Mercosur",
+      "categoria": "Educación",
+      "fecha": "2026-11-29T13:47:21+00:00",
+      "resumen": "",
+      "id": "4b53c6ac801661b1"
+    },
+    {
+      "titulo": "En 2023 un profesor salió a estirar las piernas por el Palmeral de Elche. Ahora tenemos 361 nuevos grabados del Paleolítico",
+      "url": "https://www.xataka.com/magnet/2023-profesor-salio-a-estirar-piernas-palmeral-elche-ahora-tenemos-361-nuevos-grabados-paleolitico",
       "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-28T14:16:22+00:00",
-      "resumen": "Los dispositivos de tinta electrónica son ideales para tomar notas, para leer o para dibujar o esquematizar. Hay muchos dispositivos con esta tecnología, y el ReMarkable 2 , aunque no es el más actual de la marca, es ideal por el precio que tiene en Back Market, ya que se encuent",
-      "id": "83007b84f18cabf8"
+      "categoria": "Educación",
+      "fecha": "2026-11-29T13:30:28+00:00",
+      "resumen": "A lo largo de su extensa carrera, el prehistoriador Sergio Ripoll ha trabajado en cuevas, laboratorios, bibliotecas y despachos, pero (ironías de la vida académica) uno de sus hallazgos más sorprendentes lo hizo durante un paseo para estirar las piernas por Elche. Ocurrió a comie",
+      "id": "e357fc3c376fd7eb"
+    },
+    {
+      "titulo": "Bogotá envejece mucho antes de lo previsto: pensiones, educación y empleo ya sienten el impacto de la disminución de nacimientos",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUWVlVXlkd1JTYlRwN1lQQTZpMXJqUU4tQ1laOWlPeUxBREFvOE12ZTJ0LWl5eWp2NHgtS0Vvd01vMVdZbzZFY1Jvb0RwcXQtVkplR01OQkRGeXZGVFZFcXV2WW1UNTdtT0luakhzd1FmYS1KRWk4cVNEbkdWSVd6Nm9tc1k0Wko0cFhrLXYtd0VQMGRlbWE3UFQxYU5ObXJ5MzQybkQxdVlOZldSejFhZVE0cmRjWWVUMVp4UTA1M280X2R1V0c3NEFoNFl0MnBNUjJ0OFhQY1N2WWRQMjZIQTJaRzNXR0RlNEx0OUxiYnY3cDhLclljakk3Ti1qTzVt0gGbAkFVX3lxTE92WkpCWHhsS0cxelBzWW9zM202eFE4blRwRTNSQXFwMG5ZaXZhTWdhb2hHaG9QanYwN09hcFU5c184eUx6MjhNUnhieGxmOUxEUjlXVk10QjNJbFVmcnNUWUN6RlVsbHM2c2RwMUVVUHdrdkxsdUxyc0l0R0ZFWHVCbVVGX0c2YUZGdGVjN1hscU9GalRYRFh3TEpTVzNMTURpN0swRjNOZXVkMnZ3cDJaMWlXTGQzU08wX0dBak9wR0hRRnFBZTZyZmxENWh0SmRFaUkydmplM1N1Q0NRa3RRWXZGMDRJbU1EZVBFV1VfT0xWUmpvZ09VZjg3ZlNHTGxIU1p4Ymh6bnlNQzkzVTljVl82dDNhdHRjbjg?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-11-29T12:27:00+00:00",
+      "resumen": "",
+      "id": "ad2af12dcb0d7b5d"
     },
     {
       "titulo": "Talento colombiano de ingeniería de software crece en exportación de servicios",
@@ -180,51 +216,6 @@
       "fecha": "2026-11-28T13:21:47+00:00",
       "resumen": "",
       "id": "b9413dc2815a18e9"
-    },
-    {
-      "titulo": "ICETEX amplía plazo para créditos educativos de estudiantes afectados por el terremoto: Requisitos y fechas",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd3pucGZZd1BKTXRVMUU1bktIRHhmTlhaN0J6WHNBQmw3SnZoZmg3LUFEUWhHNTIxRE8wUEZ6SDh2c2tXaS1SZE12NzkxQjZScWZBcGNQaUVJdVM4UnFnbW1IVVJINThfWjFweU5xUHQtMWNUZGFVNnFWMTd0QzdwU2E0RzRZWXBFdTZMTmJhcEZRVUNDSTUtR1BkcFc2TDdkaGdKbDJ3VUp6c24wT1RzMHV6M2Z4S2VtVjViNGtXbWhSU212b3Z1ODA4bXR3b1lJVHE4WUh5WFJSZ1hFVVE?oc=5",
-      "fuente": "Newsroom RCN Radio",
-      "categoria": "Educación",
-      "fecha": "2026-11-28T12:01:57+00:00",
-      "resumen": "",
-      "id": "43785bbdd97b5366"
-    },
-    {
-      "titulo": "Escuela indígena Awá de Tumaco recibe reconocimiento nacional de educación por modelo de juego en el aula",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU1QyUnBZYTA0VmVRS2ljT2pKWDVpUWN4TWhBYTYxU094aHRUX1BEa1lCbk5GcnMtRTJhNGFxN2ttUTJaU0VMQXRZMm5DR2U1Vjg0RFV3MWRlR0hQc3p1WkRXdEUybzNXLWhIOWdlSFVuLVNNVHRwSWZXN29NS0pRejdVclFaeDVkV3VsaWtKcTVZTkpoaGpRUHhLdDJtbGhOdzZ0NW95OFJGaFBVTUd4Z1RZWmROdzdxS0RCbVllcDNyY2RtTnF1bHhraw?oc=5",
-      "fuente": "Página10",
-      "categoria": "Educación",
-      "fecha": "2026-11-28T05:12:59+00:00",
-      "resumen": "",
-      "id": "4ac01f655eeea66c"
-    },
-    {
-      "titulo": "Ministerio de Educación y Universidad de La Sabana sellan al",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmYxLVJyRmxnWDlnSHJwSGxiZFRvU0ptS1YtS3lZenIwZHBaMDdIcng5dnFDVHdFY19nYy10aHVpUGo5Nl9LVzctemI3QTMyYXFmeVNmcnNFQ1RzN2dFNGxhQVlwaklFS0wyVzdDT092NWE3a01jTHFTRkpncmRzalJXdUVKblBhVzN5ODdWMGgwWng3RjRwclB1Mno3dXlNY2pBdEtPOF9EUkRrLU9OR2dwVUxWWnM?oc=5",
-      "fuente": "www.diariodelsur.com.co",
-      "categoria": "Educación",
-      "fecha": "2026-11-28T04:50:42+00:00",
-      "resumen": "",
-      "id": "483aabadd08a2b1a"
-    },
-    {
-      "titulo": "¿Quieres trabajar en ciberseguridad? Estos son los roles y conocimientos que debes aprender",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMWFZcl9TUmdkb0xxWEItWDhCcm11ZmhLcnl2dkRubGtvLXcySjRwSkhGNWlvb3hUMVVmNlJTRnNnWWdfY1V5eXIxaHdJbnp3cU1CVU5JQXpVRXF5Ml8tVEI3UHJLWGhuTHZibWhIb2xUNGZfcjRZeTNPOFhnT1o1RVNRTXdKNTJVVkZ1ZnQtUFN4OThOYmxLYTZBb2xST0RsRE1sLUlDN0NDRzI4Nl9FdEYxd25jeTBURWR2UzZpRHVyV2xt?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-27T15:56:12+00:00",
-      "resumen": "",
-      "id": "2df46c1d3294078b"
-    },
-    {
-      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-27T14:15:34+00:00",
-      "resumen": "",
-      "id": "5b4fcc020141ec3d"
     }
   ]
 }
