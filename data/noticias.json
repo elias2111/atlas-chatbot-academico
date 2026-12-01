@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-11-30T18:53:25-05:00",
+  "actualizado": "2026-12-01T03:28:12-05:00",
   "ventana_horas": 48,
-  "total": 23,
+  "total": 22,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 7
+      "items": 6
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 54
+      "items": 35
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,88 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 51
+      "items": 25
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 7
+      "items": 8
     }
   ],
   "noticias": [
+    {
+      "titulo": "Samsung lleva la experiencia de sus móviles plegables a los robots: busca manos capaces de manipular objetos con precisión",
+      "url": "https://www.xataka.com/robotica-e-ia/samsung-tiene-listo-su-primer-robot-humanoide-no-viene-a-bailar-viene-a-trabajar-sus-fabricas",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-01T07:56:52+00:00",
+      "resumen": "Samsung es uno de los mayores fabricantes de chips de memoria y smartphones del mundo, pero se estaba quedando atrás en la gran carrera para la próxima década: la de fabricar robots humanoides. Según recogía Reuters , los surcoreanos ya tienen listo el prototipo de su primer robo",
+      "id": "3d555c0d401e9849"
+    },
+    {
+      "titulo": "Google por fin compite en serio con Claude Code y Codex: he vuelto a Antigravity con Gemini 4 y solo le pido una cosa",
+      "url": "https://www.xataka.com/robotica-e-ia/google-fin-compite-serio-claude-code-codex-he-vuelto-a-antigravity-gemini-4-solo-le-pido-cosa",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-01T07:00:32+00:00",
+      "resumen": "No es que ande cojo precisamente de herramientas generativas. Uso Claude Code , Codex de ChatGPT y hasta me he peleado con Grok para algunas aplicaciones móviles. Lo que sí había dejado de lado era Gemini y, en especial, Antigravity . Lo probé cuando salió y me pareció aceptable,",
+      "id": "d4b1ba12a5439d10"
+    },
+    {
+      "titulo": "Tecnología colombiana en las vías de Latinoamérica: cámaras con IA para cuidar a conductores, pasajeros y carga",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQWJoWVZ2X1BZanpXcERyaFdHemxubkJqbFVsbllLY1hGTl9VeF9qdnpoenJ4OVFPVzU1dWRKRm43ZVc4M05vU2thRk90VWtoVktXSHYwVEZNRTJ1SUpwU3U2UlhJVE9fTHA1NTdlM0pGM2tnb3B2ZTRIVVNDNjB4alNKeC1Gem80QU1ULXY5ZTBsRFFDaEpHeXRuX1VfbDRBTFdJdUZMWUdPMlZOYVlDbV8zNHJ2ek8zNklCMGdTdWE2cGEySGVERkg2dXlHZnhQY0VCYkRSeW9BSzVSbkE3UGwwb1I3c1dqd1VBaXNVT2FqM0ozU3FN0gH8AUFVX3lxTFBBdnhFR0w1dGdpTGN0d3lMSEl0ZHYzclRqME8tbk92MU9LaFBVSC1JZUh0ODJZY2Ixb1BsV09zejVwR0s5RDdsSzYwS1poRndYNzVjb09aZzZkR2JfX0wxR3h0b2RhUThSR1dza3JxRDM5bnlzZG1BSXM4NVF3d19Xdjhtc2lyTk4tenRVV2RUSWxPSDgtY3ZNWmVySUhYNXoyZGFjUUZOVFdNcFFoa3hwZGp3Z3pPS2xYeldLME4yc1A5dU9LNHF6VGZPX0t4a09zaHpfQjNpY2ljY2FLN0U0TkN4RVN4dVNLSElPQUVhYnZkc1VjX09ka3NZMA?oc=5",
+      "fuente": "Portafolio.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-01T05:31:22+00:00",
+      "resumen": "",
+      "id": "26990ca2b777be36"
+    },
+    {
+      "titulo": "Nueva convocatoria de Talento Capital Formación: oportunidades para aprender sobre inteligencia artificial en Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjNHcmtCWWFGcndxbS1WQnlSdC16dkRWMkQwUW1Pekxod0tRMUJkNjhnS3FlQVJBSF9PZnFLNVpVNlI3OE14ZmxTMVB1SmhacHVlOGlQd29ybkh6Vkd1NUl5VVV1eC1FS1dHTnVwTXRvTGE0RXZTUmJuZW5SbzNFZ3RWeFcwUU9MQTk3cGRVWlI1MGZocFlWaEpfZkZyNmExNng5N0lPZzM5SlVQbGc?oc=5",
+      "fuente": "Bogota.gov.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-01T05:01:40+00:00",
+      "resumen": "",
+      "id": "7849255287a223a2"
+    },
+    {
+      "titulo": "Google celebra 15 años en Colombia con nuevos apoyos a organizaciones sociales para impulsar la educación en Inteligencia Artificial",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTktZSkt5dXVtYUpwYTF2MXNiOHlwR0Q4aUQ0cUVsRGRnbzJfUWR2WnUxcUVMY19JRi1leEtIUmNFT3lQQUhoSDFJVzByWDdiVVd1VVBiRXEyZ2RxQkFPWXdheXNkSjJJdU05V3dNazNidnY1eDNpcVVydEtTVE1DTUVrMW5RanBSM0VvV2F3d0NKbHhOS3czSFZKc3pPa3lHckJSdHMzbmJjUk1vNU43eWR5SGJaTGQ5LVhpWmduNHExZmpkVE10MFJuNmJUQWIwaWhBUWZmaHJCTVRPTlRaaE9fNkc5MXhqWGxwbEcyeS3SAfYBQVVfeXFMTU9UVUtJUUJ1TVByWTNHQUxmNGU4RkNaei1samJ6YXZjWW1Na0xMd3FmOGN4eVBVNUx4NE1oNFROWVVCbnhITGZlWlpac2tqNzJPb0NPNWRjT1A4bDNOZG0zU1J1LWl6OFI2RzcwQ1M5aWFKQXI4dWw4M041UzFSZC1MSzJXM3N3VTlXMGtFazdaaHlzVThIRGhJT2hocXYyZXRTNTBtU1FoUkJPNmtxYXlfU3ozODFkWTZXdUJpOEM0NXdxSVBFenFhdWo0VjF5Z3JZbEhYUmRHTTJlRlJMRTlNbElZWkRMNnRGcXRMX01tckZxcHd3?oc=5",
+      "fuente": "Technocio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-01T00:31:07+00:00",
+      "resumen": "",
+      "id": "ca93c223806855b4"
+    },
+    {
+      "titulo": "Tecnología y sostenibilidad, el camino para transformar los campos de golf en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkZfc0sxd0JFczlCbm1LU3BkVE1JQ1N4R2ZsTXBVT1hxd0RYUzhLbHoxd0YwZXlRWGVtNGc1aXdhbkZLdktSN2VzY29rMTBZUEd4bUpEcDRfN0oyRzRMRVhscE1KTEFXZmJoX2tKOE43ZkJLd25iTU03bnZ1cXQyUmo5RklBanJQYjVjaExROA?oc=5",
+      "fuente": "Federación Colombiana de Golf",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-30T23:56:10+00:00",
+      "resumen": "",
+      "id": "ebbe7792568b3351"
+    },
+    {
+      "titulo": "Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fundamentos de dos estándares poscuánticos",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-11-30T23:56:00+00:00",
+      "resumen": "Internet lleva años preparándose para la llegada de ordenadores cuánticos capaces de comprometer su seguridad . La comunidad científica no ha esperado a que existan esas máquinas para buscar alternativas. En agosto de 2024, el Instituto Nacional de Estándares y Tecnología de Esta",
+      "id": "7685bce01ee270b7"
+    },
+    {
+      "titulo": "Siete universidades públicas dominan el top 10 de investigación en Colombia, según el Ranking U-Sapiens 2026",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSm5YTF9PQ1dfbVJTNEhsQlU5VXRoeXpRSllmMHA3N2liVTBhQ3pjVWtkdC1aOHJ0RGJxNGZzWnk2ZnhpaUd6aVdyc3U1MjFvT2txUVpiT25WMERXZEFxRlZzVnBhdGFPVzBJc052M1BsTUFJWjN6Ulpyekp0N1BYX2ZuTXc4cFd0UGpSb3RRLWZpTzY4TklndFVkakdGbmJqYkVkS3hmamJpQ0ExTHZuYXpUTnV4OXNmeHFTUkZTYnJiSEp6ajljaGFzRF81Xy0taExXWUZkcW5VRVZIeGZkWHBYR2RXNmvSAYICQVVfeXFMTU5YQmFEanY4MFhTTFp2aTdLTkFCemJuWjVNT2pVejYxeDFoRjZhcEItRldydXFsd0k3M2Z6T3dMX0EySG9KeFlBdW96Nnl0VTRkX0VtZV9GSklvNWcxMHRQRUo1Rms5MkNCelZ0alZFT0pkckVTYXVPei1YeG9yUjFaT3A0bnRIUjZpcjZ2Ykh6TE9JWTl5bnFwMU1ZV3o0c1Nuamk3YW9zd2wzYld3MVdxNlZxTjdocEJEMzl2TzZXaFZLc1l5TDJvOTZTYXpCZy1rQ2dTRmJwcThnOGVicVNlOUVraVlkeDhFblBBc0doNFNVZ3NXWlhjUE41cElid1dR?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-11-30T23:35:00+00:00",
+      "resumen": "",
+      "id": "0b90fd10b0858041"
+    },
     {
       "titulo": "El futuro de la movilidad urbana combina tecnología, regulación y sostenibilidad",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX05GNXR3MW8wUThRT1JZaEFxdlYtSDR0V2hsQUF0a2Z5MlVVSFZxY0xZMnpTYUZpUndPTVc3YkFIOTRWTDUzaXBXYXNTdnRJNjlsUTJDZjhLajVEWEFnLXB0WDNoZVBQbHB6LUN1SmRuMTJLQnNyY3VKVGNOV3pQNHA1a1lyeWZwSVRQT0xydFVwUHhDS1NTaEdOTkdsUEJXLVhzQUxwOEVYdEYxcEtka0Nma2h1cVFSclRadGNDeEFjQQ?oc=5",
@@ -54,24 +126,6 @@
       "fecha": "2026-11-30T23:24:49+00:00",
       "resumen": "",
       "id": "b26e56ee4a0236d1"
-    },
-    {
-      "titulo": "Eduardo Verano pide una justicia más moderna y defiende el uso de la inteligencia artificial en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaHplZ2wyTm9kb2FYRm9hWW5UQm5iM1lRZFpCMHNlX01WQ3A0NFFzazQ4UERrYlAtWXRDSExvMzJVaFVfUndsX3ZQeW5LX0NTckJtb3djOFB1VzRaTEJNTUs1NGNBVkFtQWdVRXJFY2pHMUdTSzF2OGdfbW5WT29GeGZaR3Q2Q0dpbDJtVENfSk1OWXhoNVUyb2tyUEZFT3VMSkdtbzQ2UHc2SWowMHJEOTBfMEtWMk1tZnB6OXYwVnZYR25yb2lB?oc=5",
-      "fuente": "LaVibrante.Com",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T23:10:12+00:00",
-      "resumen": "",
-      "id": "fa5b9c1f02b4ddaa"
-    },
-    {
-      "titulo": "Israel y Colombia acordaron una hoja de ruta para reactivar la cooperación bilateral en defensa, industria y tecnología",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOalh3UUVQak5kSDhQQ1RrWGVNR21RM1JFMm1JZjFUZmFCNnNhWERFUS16SXhMOHZ0cHU5aThQWXZZc3V1c1ZpOFlMMzF4Q1ZYZkFDT1lRSkROYlAwYkhjdGVYMEplSEt6aTNZRVR5Vl9CcXpRWEp3ZktHNE1mZzhra05URDFXN2Y1c2VhbDAzNlc1NHRlS0tmbWV2UDdCcXFSRVZPVjhnU2VvcmJ3RzlFNFptSTh2SDh2OUs5cWRZamxKYTMwaFFySGhGMEJuam5ic29jNHJ4WkRoNDRKWUw3eXFTRUJqRVU2NW85YW0tamtZY3Bhc3fSAZACQVVfeXFMTzV5M2ROVmV2Zk04eDlRZmJ4SEhlQ0tHZ0ZFNzJHbURJTVBQa1JZcVE5U2U0cjJfTjhQX1E0WWlWbmY0ZHNFOTNtVklRRzlkVmh1N090OEJCLW5sVDFXOUtuY2txY05zZ3gza2NPMlVSNl9taWNMcVpadXhRZmJXRTJzRzdueU5INUdLaG5tMG0zTE1VUGUyR1FUOVNaMVZyX1ZFRnZrWGhnUWNobHd4enppZ2I2N01ydlNGZXItMElwVDNvZDRFSGU4VHVtTG1qenFtZDhRWGpCRWtIVHdCT3g5Ry1kbl93OUVEbExYZi1ROS1JWFU0SzhtM2U4Y0Y3LTdVVDVyQjVrTlRTbXMzY1c?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T22:39:00+00:00",
-      "resumen": "",
-      "id": "a11e18f3ea7d8e10"
     },
     {
       "titulo": "Universidades piden al Gobierno estrategia para verificar títulos tras polémica por diplomas",
@@ -83,31 +137,13 @@
       "id": "a4eb8e4569061f8d"
     },
     {
-      "titulo": "Google en Colombia cumple 15 años: destaca sus hitos y anuncia apoyos a ONGs locales para la educación en Inteligencia Artificial",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVDBXbldFaXNIRnRzVVJmVFhWT29aVTNpZjNxQ1ZUMUk2UElIXzR2UzFiRHkySEdFS3RpVHpyVGgzNTFZWnBHVXBTNTFGd2lWbUdZZ2ZVUlhLRmJNUGhfeWFRNnhnZERESEFHU2piWEZhYV85R0ZQdFNrb1FHWlZ1T0t3VnVXS3lYV2FleW43RzFDbEpqaFhvQnEtVjlqb0trUHVwM3hRMWVhVDJwMENrNkF4a1NUbVJ0Zy1lbm1Id3FhdWpQSlRESVNPeE4waUtHWVNENUJITUtqV2hHU29zVXk0WTdNUlhHbjRXRWRyZms5MXV4YWRiTVBUWDZGZHRNWHd5RGhkTUw1alFz?oc=5",
-      "fuente": "La Nota Económica",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T22:05:28+00:00",
-      "resumen": "",
-      "id": "e97561725d6f7e13"
-    },
-    {
-      "titulo": "¿Y si la inteligencia artificial general llegara en 2027?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXV6dnNlaTZyNHBndDVjVEVSOGpheXloR19TeXNoQlpuZndrYUR4RWp0c0VCMEFFXy1CMGlDTDBkNlFnNjR4R2w2WW9DaUtlSUFYanZLVm5xMEVXdVVnVG9RR2FTSUdETmVySU44a2pqclUwbGZSb015NUJCLWpXd3ZoR1ViSEFfaWEtVHRscC02WDVCakhlZEFRemlLREE?oc=5",
-      "fuente": "Forbes Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T22:05:16+00:00",
-      "resumen": "",
-      "id": "3e483b11b7538c55"
-    },
-    {
-      "titulo": "Colombia: protesta de docentes contra proyecto de ley privatizadora de la Educación",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU0I2R0hLTkU3NmxGbnBEa1pHYjA2UjF4UWpYWUNIeHVuRmNJUklKTlZIQ0V4RFNJdTJPb3JtSzBEZm50d0lUdGgzeDNKZzJ6UzJPUzVuLVBsRFpxYWg2RkVhbElqTm5PLUMwZF9nSUdsbTJqWFVMU1gyeHMzUTNJbnhiQS14YWN0MDF3MWF1YVBZS1A2bWtEaTFjdEl5S1RvRzlBM2N3SE5yRm03Snk5QXk3YVVrVXV1WklJWlp0VHJSVWd5Umc3RGNhTjM?oc=5",
-      "fuente": "La Arena",
+      "titulo": "Universidad Católica de Colombia fortalece su participación en la ODUCAL durante encuentro en Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdS1UOEFXUXBmN2wweG1iaGoxOUtpSXZnN2RYeDI3cXktVTlJNTRqMVE2OXl4NTJNY0IwRUZkalJzaUltMVNHUkFWTDNMWmU3SjNMZXpfNWNreE84dXhwRlFVbTdqRzdOLXczbDFUYkhDZExyX0lxdUoxMHhZV0NKWWxGY2hRaE9CVlpmSUlIM2ROb0hqR0hNMHU2YkpBR2k5QXBESHpNRGxsZTdGbUs2QUVtaEx1SlM3QmxvLVpXUlFfWVhxaXZGaDdBcFEyMWJ2X0dZ?oc=5",
+      "fuente": "Universidad Católica De Colombia",
       "categoria": "Educación",
-      "fecha": "2026-11-30T21:59:53+00:00",
+      "fecha": "2026-11-30T22:13:07+00:00",
       "resumen": "",
-      "id": "6524869df3cc5585"
+      "id": "b8de5e9e6574a5f1"
     },
     {
       "titulo": "De la Nacional a la Javeriana: las tres universidades colombianas que entran en el ranking de las mejores del",
@@ -119,33 +155,6 @@
       "id": "955f22fa46a5561c"
     },
     {
-      "titulo": "De Cali para Colombia: innovación y tecnología al servicio de los territorios",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUFoZ2JkYlM3cWkwdGlNZFo3T0hfNnFUaGNEZUc1azBXbDVPV3AzU244SUJTMkxXOFg0cXZxZlZ2WGJZS1NJbGItbjlsU2Q5ZDJEZU9OOHhDV3VTd3ByOUpyVU93RmZKUWktM3lzSjM3ekhrVzh4OGxNSDhRMko4WWRiZ1YxQ1l2RjQwOWo5OVZXWVVLMGNMb19OY25rbG1ncC1KanJHU2pOQms5MlNVQlNzbFA0X05UektpYnFyZw?oc=5",
-      "fuente": "Alcaldía de Santiago de Cali",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T21:33:00+00:00",
-      "resumen": "",
-      "id": "f9eee7dd1f73df14"
-    },
-    {
-      "titulo": "Hertie School 2027: becas para estudiar una maestría en Alemania",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTdQYWVCUDNMVi1OMW9GOTBvT2h2andHaFhYMXhyZTdKeFBmOEVjc05Mc2E2cHBLblAwMnR3WlhXaC1ScExBWHg2U2JRRWg5YTNtejE5dnpjUm9KRnlRNzJTaFJnOTlJUmR5RllYS1VwX2NNbkdqZ2hHeTV1YnNIRVQyMzZDbUFRQWhCNWFQWnl5NEpRcWFER0psMmNFdVdYWWNrYUJn?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Educación",
-      "fecha": "2026-11-30T21:16:55+00:00",
-      "resumen": "",
-      "id": "63d79015363a9b87"
-    },
-    {
-      "titulo": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA",
-      "url": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T21:00:25+00:00",
-      "resumen": "En 2006, Google se propuso competir en un terreno en el que Microsoft llevaba mucho tiempo marcando el ritmo: el de la ofimática. Recuerdo que aquella propuesta de trabajar con documentos desde el navegador, sin instalar nada en el ordenador, despertó tanto mi curiosidad como mis",
-      "id": "ae78964490f815b0"
-    },
-    {
       "titulo": "La Sabana, la universidad más innovadora de Colombia",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFdKSUtMWHBpUXh1U1JOMlFmVmlPS3lQVVczTkJYQXhWZVRzWG1kQ3I3RGdRUENUUDcyX1ZfMUFvVmRUT01CajI1SWpxaHN0UWZXbG1hSDRUMVgtRkhwb0ZWTnMzRlA4clRFb2JMNnBaRUt6WUhnVTJRVkluRTliU2lGSXBDMTlFVGVaNHZUUzhJVWV6QVZjQkdsYjFwMFlGYnBid9IBpAFBVV95cUxQVFdKSUtMWHBpUXh1U1JOMlFmVmlPS3lQVVczTkJYQXhWZVRzWG1kQ3I3RGdRUENUUDcyX1ZfMUFvVmRUT01CajI1SWpxaHN0UWZXbG1hSDRUMVgtRkhwb0ZWTnMzRlA4clRFb2JMNnBaRUt6WUhnVTJRVkluRTliU2lGSXBDMTlFVGVaNHZUUzhJVWV6QVZjQkdsYjFwMFlGYnBidw?oc=5",
       "fuente": "Portafolio.co",
@@ -153,24 +162,6 @@
       "fecha": "2026-11-30T20:44:47+00:00",
       "resumen": "",
       "id": "f8cc30514b2a80a2"
-    },
-    {
-      "titulo": "Las ambiciones de Amazon con sus chips de IA la ponen rumbo a competir con Nvidia",
-      "url": "https://www.xataka.com/empresas-y-economia/ambiciones-amazon-sus-chips-ia-ponen-rumbo-a-competir-nvidia",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-11-30T20:30:23+00:00",
-      "resumen": "Si hay una compañía que ha sabido aprovechar el auge de la inteligencia artificial generativa, esa es Nvidia. La firma de Jensen Huang llegó a alcanzar una capitalización bursátil de cinco billones de dólares y ha consolidado su liderazgo en el mercado de los aceleradores que per",
-      "id": "806068105273e0e4"
-    },
-    {
-      "titulo": "Víctor Hugo Villota deja un legado en la educación superior de Nariño",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZVdRYmQya3BRdTJZdHdzTG93UW1ZTC1iU2FkbVAyOG5YMnpNbkZXaVVIb3hLU1YtWU9DVmdyUEV3UWNiLVN1LXl2dXFZUFBralZFeEYzbzNDbTRrMHRTcklEamdEVXc3RVJKSkF1NVVXTHgtMENSM3hsdGFMNE8yMU9DYWxGS3lUNXFrd1hEWC1nd0RGcF8yM1NRWXRNN18weUEyRw?oc=5",
-      "fuente": "HSB Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-11-30T20:29:53+00:00",
-      "resumen": "",
-      "id": "30c21239d946f8de"
     },
     {
       "titulo": "Víctor Hugo Villota deja un legadoen la educación superior",
@@ -191,22 +182,31 @@
       "id": "2b3d06f557118a09"
     },
     {
-      "titulo": "Programadores acusan a la IA Claude de \"sabotear\" su trabajo; Anthropic lo atribuye a \"exceso de cautela\"",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWjAwQk1vRURjaTVvTUFrakVIZ3RoS1lncVVZejdLUnY0RzBYNG43TTlQTlEyT3lpNENPNDhCZVJjcVF2Y3NvUnlKWm8xczJ5U19NWm5zWTktM0xtbm0tNnQzYWlfY2NHbzlmZTkwMThBSHhIR24zd29zRUY5aVZWTDZTM2pob1AxRzlIZ3k2X3Zsc1lPbHhMUkNJeEZSQThKWG5uY2VEQmoxS2V2LW9EVkhfYTdwcHpqMndWMWllb3Q4ZUtBdW12NUdGeDY4MWVRQ3c?oc=5",
-      "fuente": "Rosario Finanzas",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-30T17:58:36+00:00",
+      "titulo": "La UIS se consolida entre las mejores universidades del país en investigación, según Ranking U-Sapiens 2026-2",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbFRObVdpcm5ya3U0WnNHUmxOQ2NrMTgyWEtSY3pxcUJrNUZsclZiWnp5cVdON3hxLWY4cGhZM3B0MGJMMjJweEw0LXYtYnN2WU4weW9zZUJzUHUzQzY1R0hzU2xlUEh0T0RaUjBobEZzTmg0N2pKdGUzbFBHeGt3WmpBMTkwVDFweVZBNlRsU2ZwWkVfNndJQXJ3?oc=5",
+      "fuente": "Universidad Industrial de Santander",
+      "categoria": "Educación",
+      "fecha": "2026-11-30T19:44:24+00:00",
       "resumen": "",
-      "id": "353ff556b9a64f06"
+      "id": "deb30b9685c8b23f"
     },
     {
-      "titulo": "‘La Local Zone es la mayor inversión de AWS en Colombia y abre una nueva etapa para la nube con alcance regional’",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQWxZcjRNM0NUbkNHVGlJZXM3dmtFVkZhRU5fRnIyYXZsUUltbFZ1VXRZYmhFVDNyZF9Sei1tdTNtWWRrem1qSmxNYnFrVDRDZTRrQ2UzUjl4dGstc1htZFpBMmdsdDh6VkUxak9JN1pGem5JTXhHRTE5bUdpZk0yd0djM1BUanR0Qlo5UUFtWGIxb09CU0hrU1JKZjdCenlTTF85LVJsNXpuQy1kUUxHU0NxamhtMFA3SzRfR1Jlb3ExWFYxNVowMDR4cGdweC1qQmpXeXJVM1ZQNlQxOWd5VHBXQWZDT3RaUVBoZWN4d2pWNUJYeHBuSkd30gH6AUFVX3lxTFBBbFlyNE0zQ1RuQ0dUaUllczd2a0VWRmFFTl9GcjJhdmxRSW1sVnVVdFliaEVUM3JkX1J6LW11M21ZZGt6bWpKbE1icWtUNENlNGtDZTNSOXh0ay1zWG1kWkEyZ2x0OHpWRTFqT0k3WkZ6bklNeEdFMTltR2lmTTJ3R2MzUFRqdHRCWjlRQW1YYjFvT0JTSGtTUkpmN0J6eVNMXzktUmw1em5DLWRRTEdTQ3FqaG0wUDdLNF9HUmVvcTFYVjE1WjAwNHhwZ3B4LWpCald5clUzVlA2VDE5Z3lUcFdBZkNPdFpRUGhlY3h3alY1Qlh4cG5KR3c?oc=5",
+      "titulo": "Colombia tendrá una millonaria expansión de data centers hasta 2030",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1lDXzlJRTdOZ21nWjVnYmZTaEZnc1dYWktnaTRudUxXY1ItbVFFcGkxQ1VZZVNmd2pyMnM1bEMxa1ZPYnVBY0JlaEZuSU5fd1M3V1YtWFpYQ1ZKTzNwZ1hUVDhQMHNRSDM5WHNqYWl6R2g5ei12UVljeGx3VHNjem05QVZuNUhlSmRnU3l6dGhLUEpBbndpYlBHUEJLZWs?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-11-30T18:25:06+00:00",
+      "resumen": "",
+      "id": "f67ed36663c78a79"
+    },
+    {
+      "titulo": "‘La Local Zone es la mayor inversión de Amazon en Colombia y abre nueva etapa para la nube con alcance regional’",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPelJ5R1VwNmJsTTBCM2NkcnhQVlY5S2c1VTd0cHplamhrUTdKVjI2cUNlZk45RHhvZHNXZjdLUTl5R01xeGl1d0t4aW1OSjZORzhWYWtXNy1hV1dZcWxEVkxxY2pOV0ZNZEVhaUxNSm1WanlaM1MwX2dlNGtkMGl2MWhzT0hWS0hQMGhlOFhpenVGd2NUYVdqcGFpVjAtOW51LUVnY2JkbTlhTmttMnM1ZDBrYmt6RTR1THBMaXJHMXdId3hLSGwwNFAtVWN0cE5NOW5ReFNKOVV6ekt4a2lIdHVWRmN2QnktendFa2plX1hpd3JK0gH6AUFVX3lxTFBBbFlyNE0zQ1RuQ0dUaUllczd2a0VWRmFFTl9GcjJhdmxRSW1sVnVVdFliaEVUM3JkX1J6LW11M21ZZGt6bWpKbE1icWtUNENlNGtDZTNSOXh0ay1zWG1kWkEyZ2x0OHpWRTFqT0k3WkZ6bklNeEdFMTltR2lmTTJ3R2MzUFRqdHRCWjlRQW1YYjFvT0JTSGtTUkpmN0J6eVNMXzktUmw1em5DLWRRTEdTQ3FqaG0wUDdLNF9HUmVvcTFYVjE1WjAwNHhwZ3B4LWpCald5clUzVlA2VDE5Z3lUcFdBZkNPdFpRUGhlY3h3alY1Qlh4cG5KR3c?oc=5",
       "fuente": "Portafolio.co",
       "categoria": "Ingeniería de sistemas",
       "fecha": "2026-11-30T16:27:51+00:00",
       "resumen": "",
-      "id": "357e1d221d388a7c"
+      "id": "2d3ee82ee07e4b92"
     },
     {
       "titulo": "Abren convocatoria de becas 100 % condonables para estudiar desarrollo de software en Barranquilla en 2027 -",
@@ -243,15 +243,6 @@
       "fecha": "2026-11-29T20:06:41+00:00",
       "resumen": "",
       "id": "9c470e2d95f119ef"
-    },
-    {
-      "titulo": "Estrategia de ciberseguridad: Andrés Franco",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT0tUeUNTODRESlJzZDhjeDA1Y2JPakUyNkRDcDdKdDc2b3lXSWxtd0pmdUdOck1Ta1NoN1p5bzdTM2h6S1FaLTF1bzlJWnJnenY3Sjc5cGJKUVlrdlBXZGFxWTAzSnFVUVllQVR5YlJETURKTzFmS2Y1WE96V3MtSkpvYXZZMzZNVWZPYnJR?oc=5",
-      "fuente": "El Nuevo Siglo",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-29T17:33:41+00:00",
-      "resumen": "",
-      "id": "884153d4798baf5f"
     }
   ]
 }
