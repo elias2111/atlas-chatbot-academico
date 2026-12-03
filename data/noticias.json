@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T10:00:25-05:00",
+  "actualizado": "2026-12-03T08:04:36-05:00",
   "ventana_horas": 48,
   "total": 19,
   "categorias": [
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 7
+      "items": 2
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 30
+      "items": 27
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 48
+      "items": 27
     },
     {
       "fuente": "Google Noticias",
@@ -47,67 +47,166 @@
   ],
   "noticias": [
     {
-      "titulo": "Jensen Huang reconoce por primera vez que los chips de Nvidia se han colado en China",
-      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-reconoce-primera-vez-que-chips-nvidia-se-han-colado-china",
+      "titulo": "Tras despedir al 40% de sus ingenieros, Opel anuncia que empezará a utilizar tecnología china",
+      "url": "https://www.xataka.com/movilidad/despedir-al-40-sus-ingenieros-opel-anuncia-que-empezara-a-utilizar-tecnologia-china",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T14:36:19+00:00",
-      "resumen": "Jensen Huang, CEO de Nvidia, ha reconocido por primera vez que algunos de los chips de IA de la compañía acabaron en China a pesar de los controles de exportación de Estados Unidos, según comparte el Financial Times. Su confesión se produjo este martes durante una sesión maratoni",
-      "id": "3c34697a813b2eb3"
+      "fecha": "2026-12-03T12:00:27+00:00",
+      "resumen": "A unos pocos kilómetros de Frankfurt, Opel tiene un centro de desarrollo mítico en Rüsselsheim. De sus instalaciones salieron los primeros coches de la marca después de la II Guerra Mundial pero, sobre todo, el centro es famoso por sus labores de investigación. Cuanta con uno de ",
+      "id": "10b051842e0c3d79"
     },
     {
-      "titulo": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente",
-      "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
+      "titulo": "Mi ChatGPT ahora edita los vídeos en CapCut. El problema: los edita solo cuando quiere",
+      "url": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T14:30:22+00:00",
-      "resumen": "Tener a alguien que te consigue cualquier cosa parecía algo al alcance solo de los millonarios. Y la IA ha venido a democratizarlo con sus agentes, unas herramientas que pueden mirar hasta debajo de las piedras y que no se detienen hasta llegar con la caza. ¿Dar de baja el seguro",
-      "id": "9b85d5d82696bfc8"
+      "fecha": "2026-12-03T11:00:23+00:00",
+      "resumen": "Grabar un vídeo solo es el primer paso, como escribir un borrador con lo que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar algo que valga la pena consumir. El contenido multimedia me cuesta bastante más que el escrito, por eso me atrae la idea de hacer",
+      "id": "49276f0a3e52be02"
     },
     {
-      "titulo": "Una locutora alquila su voz a la IA. Solo le llevó un día de grabación y ahora gana casi 5.000 dólares al mes sin decir una palabra",
-      "url": "https://www.xataka.com/empresas-y-economia/locutora-gana-casi-5-000-dolares-al-mes-alquilando-su-voz-a-empresas-ia-dia-grabacion-ahora-fuente-ingresos-abrir-boca",
+      "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
+      "url": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T14:23:00+00:00",
-      "resumen": "Durante años, los actores de doblaje han visto cómo la inteligencia artificial aprendía a imitar aquello que les permitía ganarse la vida. Para muchos, la tecnología representa una amenaza existencial para su profesión. Una locutora estadounidense de 35 años, sin embargo, ha enco",
-      "id": "fc3f91af132ba4eb"
+      "fecha": "2026-12-03T10:49:28+00:00",
+      "resumen": "Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar pruebas públicas, sus publicaciones en X han desatado un debate sobre si la IA ya es una amenaza para la crip",
+      "id": "06f2b36fde4a1b72"
     },
     {
-      "titulo": "¿Cómo llevar la inteligencia artificial del discurso a las empresas? 400 empresarios se reunieron para debatir sobre este tema",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNXFudkVQWFpkUVF4UHQ3ZU9EWmxCYWhaOXRjZ3NocFRaRTlndVhRYVV1dm9aTTVBWV85ZEl3ZVdGbWxLeWFpT3pzZXR4RlJMRUIxZU8tdU9TT0VkekswZVRfMXJXRW1HOFJOWkRWVVBxc0FXZ0pGTkhfTU9SSjJ4RE1hUmNuSnBzN2tReF9weC1OLUd3cUJuZmJZVTB0SnRCemdvemg5TW9valFnTEIzUElxVlVxTzNmTjRNdXhMcnRaY1gwZjFGT2xUVWtTNXMtczNlcll3Vnc1amM1bHd2TXl2ZlQ2M1NWWkJSMGlRMkpSYjFBdlhaQ0dtVkdGekp0RTRqVjU1NThPX0XSAZACQVVfeXFMTm5EbGJQM2N5dWVZeEY2aWhGUXNtVmllUmdsVm1rdmszWmxLb1FrNDRad3BBa2JpMGFHdDZBaW1NTURYWTAxNUtYbi1IVW56VmFnZTZJMVplTnNEQ2hsWUxDR2NqbmU3NlpwVllDR3ZzMFYzMGlvTkRSZEk0NjRUS3Z6Q3F1UkIyTjdVM013UTQ1cG1xZmppTTZTZVlWNm1qN0VMcExNblYtTEFkY1lxNEx1SERXUkxEaE1SWF9vMFJrekoxOUgzY3loVG0zTm85U0d6eHdkVG9mdVE4TEpGYW5jcTNoMkhZSFpGTUlGcUhWYTB5V0wtd3N4akY5N0JzUVdGc2lkYVZuT05tOEtnem4?oc=5",
-      "fuente": "Revista Semana",
+      "titulo": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
+      "url": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
+      "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T13:57:56+00:00",
+      "fecha": "2026-12-03T10:39:00+00:00",
+      "resumen": "La NSA ha pedido una transición \"inmediata\" a la criptografía postcuántica después de que varias empresas de IA le hayan comunicado descubrimientos que afectan a algunos sistemas criptográficos actuales. No ha dicho quién los ha hecho, en qué consisten ni qué algoritmos afectan. ",
+      "id": "c6467eceba46cbbb"
+    },
+    {
+      "titulo": "Un secreto de 90 años: bajo el césped de un cementerio de Nueva York viven unos 5,5 millones de abejas y nadie se había dado cuenta",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/secreto-90-anos-cesped-cementerio-nueva-york-viven-unos-5-5-millones-abejas-nadie-se-habia-dado-cuenta",
+      "fuente": "Xataka",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T10:35:05+00:00",
+      "resumen": "En 2008 , alguien en un laboratorio de la Universidad de Cornell decidió que era una buena idea ponerse a contar abejas. Y lo hicieron: durante seis años, cada primavera , la gente del laboratorio del entomólogo Bryan Danforth se plantaba delante de los manzanos del estado de Nue",
+      "id": "4d5f10bd0114e772"
+    },
+    {
+      "titulo": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
+      "url": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-03T10:24:00+00:00",
+      "resumen": "Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. De ello dependen gestos tan cotidianos como pagar con tarjeta",
+      "id": "86b94cb0238f2b0c"
+    },
+    {
+      "titulo": "Convierte tu móvil, tablet o Nintendo Switch en consola portátil con este mando GameSir rebajado",
+      "url": "https://www.xataka.com/seleccion/convierte-tu-movil-tablet-nintendo-switch-consola-portatil-este-mando-gamesir-rebajado",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-03T10:00:25+00:00",
+      "resumen": "Quienes juegan habitualmente desde el móvil (ya sea a títulos nativos como ' Call of Duty Mobile ', ' Genshin Impact ' o servicios en la nube como Xbox Cloud Gaming y GeForce NOW, suelen toparse con el mismo límite en la mayoría de mandos telescópicos: se quedan pequeños en cuant",
+      "id": "b28e1a59bf89dca6"
+    },
+    {
+      "titulo": "De la Espriella convierte la recuperación del ICETEX en la bandera de su apuesta por la educación privada",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOEo1MFhMYXFTMGltU3hMMnk3MTZyai1kZ3FJX1NnS2gwYkxwOVFVam9ReC03MnFjemFBQTQ0UzdJS08ybEw1dm5wR0FuMUhkckpKTFBraFBzeGg5UnlMLXU3MkpHVFk0WExHaDE5SUJBMERFN2lpa3lwejZKa3pKMkdGOTBLWUV6VTFTUGVsLWNBaWxKUmZLWlBvOHY3cmotdUtUM3ZqVnE0MXd3ZGNQVVJVUHd4SVRLMzVVOHBUMkJkaUkybm55MENBbEVZZ2ZxSWk3UVZZRXdLbkxaWXM2NkpLNWtKM0dPWW1Jd3I5YjhyWi13c0NxQ0ZVQWtEeUJPeXfSAYICQVVfeXFMUDhKNTBYTGFxUzBpbVN4TDJ5NzE2cmotZGdxSV9TZ0toMGJMcDlRVWpvUXgtNzJxY3phQUE0NFM3SUtPMmxMNXZucEdBbjFIZHJKSkxQa2hQc3hoOVJ5TC11NzJKR1RZNFhMR2gxOUlCQTBERTdpaWt5cHo2Smt6SjJHRjkwS1lFelUxU1BlbC1jQWlsSlJmS1pQbzh2N3JqLXVLVDN2alZxNDF3d2RjUFVSVVB3eElUSzM1VThwVDJCZGlJMm5ueTBDQWxFWWdmcUlpN1FWWUV3S25MWllzNjZKSzVrSjNHT1ltSXdyOWI4clotd3NDcUNGVUFrRHlCT3l3?oc=5",
+      "fuente": "EL PAÍS",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T09:30:00+00:00",
       "resumen": "",
-      "id": "dccb9793d2bf817c"
+      "id": "0fd34b38d43ff604"
     },
     {
-      "titulo": "Taiwán vota a favor de recuperar la energía nuclear en plena fiebre de la IA",
-      "url": "https://www.xataka.com/energia/taiwan-vota-volver-a-energia-nuclear-justo-cuando-ia-dispara-consumo-electrico-sus-fabricas-chips",
+      "titulo": "La NSA pide migrar \"inmediatamente\" a una criptografía poscuántica. Apple, OpenAI, Anthropic y otras tecnológicas están de acuerdo",
+      "url": "https://www.xataka.com/seguridad/nsa-pide-migrar-inmediatamente-a-criptografia-poscuantica-apple-openai-anthropic-otras-tecnologicas-estan-acuerdo",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T13:07:00+00:00",
-      "resumen": "Hace apenas un año y medio, Taiwán desconectó su último reactor en funcionamiento en la central de Maanshan, convirtiéndose así en una isla libre de energía nuclear . Sin embargo, los taiwaneses han acudido a las urnas para decidir si el país abre la puerta a recuperar esta tecno",
-      "id": "b03e17131575abdc"
+      "fecha": "2026-12-03T09:20:12+00:00",
+      "resumen": "Establecer un estándar de cifrado no es algo que se consiga de la noche a la mañana. Sin embargo, la IA está imponiendo su ritmo frenético y, ahora, ha puesto el foco en la criptografía y está haciendo tambalear los cimientos sobre los que se asienta todo el cifrado de internet: ",
+      "id": "228a21511cc0788b"
     },
     {
-      "titulo": "Spotify Wrapped 2026: cómo ver ya tu resumen con lo más escuchado del año",
-      "url": "https://www.xataka.com/aplicaciones/spotify-wrapped-2026-como-ver-tu-resumen-escuchado-ano",
+      "titulo": "Las gangas del día hoy (jueves 3 de diciembre) con descuentazos de Lidl, Amazon y más",
+      "url": "https://www.xataka.com/seleccion/gangas-dia-hoy-jueves-3-diciembre-descuentazos-lidl-amazon",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T13:00:28+00:00",
-      "resumen": "Ya está aquí el Spotify Wrapped 2026, con el que podemos conocer nuestro resumen con lo más escuchado en la plataforma. Como todos los años, añaden nuevas funciones y datos para incentivar que los usuarios compartan sus gustos en redes sociales (con la publicidad gratuita que eso",
-      "id": "9a9ceacb467b6896"
+      "fecha": "2026-12-03T08:30:24+00:00",
+      "resumen": "Las gangas más potentes que encontramos hoy, 3 de diciembre: Freidora de aire Cosori Dual Blaze Twinfry 299,00 € -40% 179,00 € PcComponentes whatsapp facebook twitter 10 litros con revestimiento cerámico libre de PFAS, 6 en 1 TV Philips OLED 55OLED801/12 55\" 1.799,00 € -50% 899,0",
+      "id": "a77a41462d4d2ddf"
     },
     {
-      "titulo": "Maratonear pelis y series en diciembre está bien. Pero lo está mejor con este proyector Xiaomi que tiene Google TV",
-      "url": "https://www.xataka.com/seleccion/maratonear-pelis-series-diciembre-esta-bien-esta-mejor-este-proyector-xiaomi-que-tiene-google-tv",
-      "fuente": "Xataka",
+      "titulo": "La Universidad de Pamplona consolida su excelencia académica",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2htUi1xZnJfWmVaTHVmblpiYVlCdlZzX2JfLS1RNkVKd2lDLUtSVy1ZOGR1MkpiUWtNR3hULXJPZWFCdTlzSkpNakNGMnVJQ2FzS3BPeDNGQnR2OTN3ZTBRN0d0M1djWG5VbzdSUmRPOFlWRDJ4Y3UzQldneEp4dDQwV3FIdzV4TmdCV0l5YkM3MklTYUV6VUk2RThZem9wd2E2ekYtUlc4anR2SWNIM1RoRXVTUdIBuwFBVV95cUxOb2ZFWGx1QnhWTXF5ajdoR2ZxbG9kSjdVeTAyN21LRDJWZ0VLNFdxSzJsT1RQVVJIZzNBdEE0MlNPdFA0RE1KeDZ2VDZyZkFURWNaX2FLck9BOTV3VDhiaHkxQTRETnl6VjJPX3d1TEItWFBsRFJnTmE1Z01uM0szVV9DNXBrTWI2QUI4YmlTUUVtaGt5ZnJQV0FzY0dGX012dHZ4U05fZTVPTjJwVFhTSVhyWGVVR1VmdlIw?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T03:05:40+00:00",
+      "resumen": "",
+      "id": "781a82957812d4c0"
+    },
+    {
+      "titulo": "CoCrea propone una agenda de gobernanza de la inteligencia artificial para el sector cultural",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGNpdTdGOEZpWlI1UG5PUzB5R25xaTB6am1xOEVtUlJ1WG5nN0NxcC1HMjc5WnNRa29SWkQteGNRT0NJN0ZBRFFJTHZQXzFEcmkyMXZIUlNlcUxaWUlSY1JRM3NuS011OHV5X3RyS1U4LUVWRUtiZm5HRUJVakdlX3ViaUF1ajA3dE1vbllkMTY5TXdnRGhSLUJJNms3YjRRdjNSYWhsZmhUbnFLd19XODV3Mnk5MUhscFY3dWF0dHc1YmlCTnFmekxyb2FmNXpBUWMtM3pB0gHbAUFVX3lxTE1pa0tiNHVUTGFCSGhFNk5EZHVFYmhOcFFLT0tPNXl1dFZxRmlIVm9hWkNoZGl4ZGJaa1p6LTNtYUU0akZDc2xfUjRMYWxSRUhDRzVMQ0dZSWxVVlJpMFhYQTdQZmNjR19JMEVEaXZveGFnS3lOUmZWdzRTUVo0U0pKRWlYenVodnMzN2ZXWEpBcGZaVzVBMkdjS0JkRWppZEhzNHBlWGxnYzFDMlNBdEFjbEpDbVNzT1pmdlEyaU9tNGIwWWxycDVHSDFKS0VhMlZOU2VfUFRKM0gtQQ?oc=5",
+      "fuente": "El Tiempo",
       "categoria": "Tecnología",
-      "fecha": "2026-12-02T12:16:20+00:00",
-      "resumen": "Diciembre es un buen mes para maratonear películas de Navidad o de otras temáticas, por lo que en estas semanas viene bien tener a mano un buen proyector para disfrutarlas en una gran pantalla. Pero... ¿Qué proyector me compro? Si queremos un proyector bueno, bonitoy barato, Amaz",
-      "id": "477402a356977e77"
+      "fecha": "2026-12-03T03:03:48+00:00",
+      "resumen": "",
+      "id": "c852f4e20d92ac6a"
+    },
+    {
+      "titulo": "Vicepresidente José Manuel Restrepo cambia el destino de miles de estudiantes: alianza estratégica transformará los colegios",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdUxBb1Y1TmxzUUhfcl9xVDlMV0JFZ2ZUMVNfS3JweVVVTW1md0RIN1NQWmluOFVlNUJpdmJtSFlRQjJEbTlxWDN4NXRJdkJlMmdLRUo1dHRoR2lKQ1VNdXdHZWsyVzRNdThpekVTS0JablRtdGtjVEw4c0JqTUpFcGd1T0xFTGxHUXNyS05BSTVYOGpFUTBPZ0ZRQUdvR2RYRTBwTVJjX0ItQ2I5Rk10bTZsSmllX1hPWHV5VjhJTUtob1pOYlBySjM2NlpycjB5Vldmc2lwX1l0QnlNVXljRkR2VDhOS2JMRzBWS3NCRVc4YWdCM21ublhicDlpTmNzdW5B?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T00:01:10+00:00",
+      "resumen": "",
+      "id": "63ac3acfca0d27b9"
+    },
+    {
+      "titulo": "Uniatlántico abre 250 cupos nuevos para estudiantes del Caribe",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRllvSzc4bFFMbWNQSkt6QmZCWHhBRXZlcHdjTEhUMXNtSTk1bDZDZlpic1Uwb1Y3azlPZHB4X0RDeU9MSkNLcVpvMVhCR0ZhZlEtRUItNjZOMTg2eTRKYkJuQktNdmtiSWZERWl3Z2t0UUgzdm5hOGZhWkcwNnVNV0tMek5NYk95R25pakg5d1FoYWNlMFgzN3hGZEdjSjMwTFNHSVlvaDc0dmFuNEE?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Educación",
+      "fecha": "2026-12-02T22:10:20+00:00",
+      "resumen": "",
+      "id": "f2a9ad9ba0feba2e"
+    },
+    {
+      "titulo": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
+      "url": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-02T20:30:21+00:00",
+      "resumen": "Cuando pensamos en los avances que hemos conseguido en la observación de la Tierra desde el espacio, solemos fijarnos en los instrumentos que llevan los satélites a bordo. Hemos desarrollado sistemas capaces de estudiar la superficie de nuestro planeta, seguir la evolución de los",
+      "id": "f34d0b5a686cd7e0"
+    },
+    {
+      "titulo": "Fusagasugá premiada por MinEducación: Inclusión, 13 mil millones en colegios y becas universitarias",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU2NDU0lwZGxWSnlBS2xFVlRtajZ6aEpJUTA0RmF3dlBZeV9Ja2NXMmVtcE5vME1LTEl0d2tDWEdyX0NpcnNnTDJ4V2FGYjFVb3d3WDY3LWhUZm1DdlUyUHhqWmJtcTJOX3ZxRTJqblNyVnVXQzhDeUFmSlhBQ2ZaelNnakxieGFjNGxKNTRpQ2UwXzFmRXNaU0EteEM3RW9uekRTT0pRcUVDNHY5b0s0MGh6cTJwcE9LTVlZ?oc=5",
+      "fuente": "Emisora Nueva Época",
+      "categoria": "Educación",
+      "fecha": "2026-12-02T18:49:24+00:00",
+      "resumen": "",
+      "id": "f329069910a9f30a"
+    },
+    {
+      "titulo": "Estas universidades de Bogotá ofrecen becas de hasta el 100 %: conozca los requisitos y cómo aplicar",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzRUak90bldERkc0cEtGVW1KWUJSekVVWVhvZkp3VVFyenNLcnBtVkhoVV9BZ0dYMkRMSGhNR2REcUpGTzZDSVVPd256c00weFpFcnJKc09sQjdQM1YzWDA4WnlBUTU4cFQzMlVScWNZVzBQcmV4b3ZPWEdPaWFTTk56eVB6T3dPZWlxbjl2WEw5RGljS1hoeGlDM09scU1aNVBHMEtuVnM0aG9UT21VNVhHVElhTHgyOUlzWUZmbm5wTTlRcm5NcldIbnRpS0YzeWN1VGxObmhVREJJVkHSAeMBQVVfeXFMTWdfenhEWng4ay1aQUxYd19pb21wdDBFdDJTYUh0ZThNeEpwSWtzcjMzaTlHOG9mV09DTzJ1WkM1b3VkTGF1U0NnWk5kUUQ4SzkzNUo1cmFhV2ZkakpMMVd1a3JlTVhwVVNJNFZvN01LcE5BWk5jUEQtU0ZWRTlmYTIxM0k4S1pxQmd6VFpDcWh6U3pfdWFVcE8xcDVtTmZZMks2LWxwWlZXdXNUZGhiVWF1Y0o0djk0eFhKbm5USkpCVGtYcjNBcS0xUDRqUThDTmctM1NHOWI5TTRIMTBWSmRSSDA?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "fecha": "2026-12-02T17:40:42+00:00",
+      "resumen": "",
+      "id": "93dcb293a84fb6ca"
+    },
+    {
+      "titulo": "Los ataques con IA desbordan a empresas de ciberseguridad",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcU9iNFNBcWh3MnRzUkpya2d4UHFFaHZuUWhKZXJINGhrWGlkZW5MTDBWc2p3N1A2RDJKMV9aZ3REMC1BZm85UXh4U25LUzJqdGN5NlQ1dlI3VFcycTJyc0YxUmc5WGZGb3A1OWZOMUh5ZUtJYzhMNExlX1VrdXdmWVVOYjZ1UTVJdUxVZGd6NEFKMjhI?oc=5",
+      "fuente": "HSB Noticias",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-02T13:15:27+00:00",
+      "resumen": "",
+      "id": "7227475848a357c6"
     },
     {
       "titulo": "Primicia | Universidad Eafit eligió a cuatro nuevos integrantes de su Consejo Superior: estos son sus perfiles",
@@ -117,105 +216,6 @@
       "fecha": "2026-12-02T11:59:49+00:00",
       "resumen": "",
       "id": "c6b5b9134d4c3de6"
-    },
-    {
-      "titulo": "EEUU ha apretado más las tuercas, así que Tencent, Alibaba y ByteDance empiezan a desviar su presupuesto de Nvidia hacia chips chinos, según Reuters",
-      "url": "https://www.xataka.com/empresas-y-economia/eeuu-ha-apretado-tuercas-asi-que-tencent-alibaba-bytedance-empiezan-a-desviar-su-presupuesto-nvidia-chips-chinos-reuters",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-02T11:30:53+00:00",
-      "resumen": "Tres de los mayores grupos tecnológicos de China están redirigiendo parte de su gasto de 2027 en hardware y servicios de Nvidia y otros proveedores extranjeros hacia empresas nacionales, según Reuters . Y es que el panorama está mucho más negro ahora que se ha aplicado una nueva ",
-      "id": "0871dbb26a9842d7"
-    },
-    {
-      "titulo": "Nueva sede de Unibac y la “Universidad Milagro”: las apuestas de Bolívar por la educación superior",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS2FKckhnRnRXUmgyYXBjUWFtOWV6X2pVZnlmTm5DMEpacTRkY0RNTkh2dHB0SXp6ZVhBaGpKWk5wUW9tUG00ZmNZOXdfSFZ1MmJiZEZyVk5LbjBpWEJHZ3pIXzQ3OGxJNkllSEVJbTdUMjhvMl9ITzhxb0dxOGxRRTB5N1l1YVhPVWpOQTJXcWl0cDRIczJPMS1ZaWV0Y2NEckFTVUl4RVhxbzV6ajhCenI2ZTRPMmZEYlhJVjBCMXY5cWdENE5FLTdIZXdLRUVRRXhWaHhlekxjemg2ck1GWU52WnhNWGVvUDlv?oc=5",
-      "fuente": "Eluniversal.com.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T10:35:00+00:00",
-      "resumen": "",
-      "id": "a29cb80e6d84853f"
-    },
-    {
-      "titulo": "De las universidades a distancia a las universidades inteligentes: Claudio Rama",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0R6YldMMUtPQ0pqMUdtWEFkaHBsZDRqMUV2ZC0zZUVxbFl0TG5jVkNKeGFsZHJGOVVrTjZIcnRjNUJ1NG1pc1lmbTR3Q21heTYtaXZSZGRuelFkQVdkejV2Mi02ZEc4bzROanZmRVJINmVNd0x0SXpZcEVwcHg0RFp2SDM1SGdZYVV1cWIyVHlRa0ljbHZvVmg0Vm5qajd6VWxudTAzTDMxTXpvMDdr?oc=5",
-      "fuente": "El Observatorio de la Universidad Colombiana",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T02:14:43+00:00",
-      "resumen": "",
-      "id": "37188ea2b23b29e1"
-    },
-    {
-      "titulo": "Gobierno alista protocolo para el ingreso de la fuerza pública a las universidades",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDM3bGxCUnVkM2ZZWGR5RDdsMmtNX0pGZGFLY0x0WGNjcHRnZHJMdk1LcDctVmFXdWdiMVIwNzQ1RjhCX3FiMjNJVE8tVmNET0lHd1E5SkV3SVBxV0xnUmpSOFNVWUlxck8xaDBLbzlKTlpVNEE4NEszZExqZDdsTnhlNEd2NjBvSWY3UEx3V0hWVUJuYVMtenFXclVaSlBoNWVybnUtWmpIVHdHNGhZOGo5bmljRWpoSXlvWTN6VQ?oc=5",
-      "fuente": "Agencia de Periodismo Investigativo",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T01:52:30+00:00",
-      "resumen": "",
-      "id": "431d9fcd4f8de521"
-    },
-    {
-      "titulo": "Cuatro universidades del Eje Cafetero sobresalen en reconocido ranking en Colombia, una es la gran sorpresa",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT1pFWlRnbzNIT1RTbWdlMnNFVVl0WDRXclVoR3VGWGFKM25uQXR0Z2dvWWNuNnN2Sk9EZU9mYXBMQTZOWWl6Tnd3cHlJUTZhVU1DYlhWVnBDVXJDanhLMTJMOWp5R0xTeGtlc1RmTW5FZ0lyOXhnaUtJR0Q1T2FEcUVqRERxb0VPRDNPX2F6YVZXUUZLM29KbmlKSWpsTHRuaWRlTUlQbmFVYWRFdFViMmlDNzJheWozdGltMHFoMHZCUQ?oc=5",
-      "fuente": "La Patria",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T00:07:49+00:00",
-      "resumen": "",
-      "id": "c71be3d17af8535d"
-    },
-    {
-      "titulo": "Ministra de Educación confirmó que hay un borrador de protocolo para el ingreso de la fuerza pública a las universidades: “No es un territorio aparte”",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYmVrd1pvWjE1cFZ4NDRoZDJEVk5FY3hhYnNLTmNJZGUtNG45YzlFVWJRSzZDdVJ5NXlDMkFaRC1RUFRXelFIRFo4NjhyNlRJNnlrOUc1dVdMNnV6ZExLLS13R1VMMnlSNEZVeHZRc2k3VGwyTDRzLXpLMFZacG1pZUhLS1JDYXg5Umw0VWlhZ2pSVnpCQW1HbVhXc0wxTWw4ZEJOSDlyZG9PX2UyVkNnQW1FMnlsTzBDUUtfSTZSUVROd3ZLajJBRnNwSE40UFVVbktzeTB4WXM2NmNzT3JBeXVuc1ZBam1NVXN2d2YybU1qdThUWGF0QkdoT0VuZTduZ0JkN0duYVdxRGU4MGE4U2FWTHZiMm1CWk9faNIBtwJBVV95cUxOeWl3UDRiUXJKUnYycll0Y2swYW42RFBqTjR3SkotTDhBd3RyYVZpMi11ekJROE1Zd3lrdmNHelZOUEpQQzBXUHljT2NqQnkyR3pSWG1Kd19Ed0hwTlBaZGRrTHY3TEI4bzU4VW40ajJoeTJQckxzZnFaRC1Hd1FxSHBkXzdiaHpZX3lOX2hpa0phLXpqSC1jVEVkYVpTc3dLNGJadEtpcnZQTmwxOVJMbDZaZWI1dXlHemhEbzBJaUN0RDZCMkxNNHJRdUlDVkhKdGhuTlAzeUJjUmZDcXcxOExYM1paYzF2MUxITkhTbFBoeUd2NE1hSlRNaHhudmlaS2duVHF4WTJXZzgzbE8zMFJKOWlyWHZYaDFNVlA1WGVVZHJCOWl3ckpFejlTcWxiSTdzOFhaRQ?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-01T22:44:00+00:00",
-      "resumen": "",
-      "id": "fbaa9b72f28f84cd"
-    },
-    {
-      "titulo": "Ministra de Educación defiende el ingreso excepcional de la Fuerza Pública a las universidades",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Rc2tQby1USXN3UjExQ0U3c0lPN0RFMHBBb1lwSm9UY01pMHNhOU9qT195blphNFgwZTZiWERfLTZVNThXWWZPRVJwZDNpZHhjU3RUdHVrOGluM3o2?oc=5",
-      "fuente": "Boyaca Radio",
-      "categoria": "Educación",
-      "fecha": "2026-12-01T19:44:07+00:00",
-      "resumen": "",
-      "id": "1c4ccecc535d3731"
-    },
-    {
-      "titulo": "Luto en la educación colombiana: falleció Gonzalo Jiménez Escobar, fundador y primer rector de la Escuela Colombiana de Ingeniería",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONDBsLVB1YmJNdUZQREdWcFlENVY0REh4NF9kXzBFNkpFb2d6VHRVa3IxN1IzYTNxeldEeHFrQ1Nha1ZGczFIX0NkOVZBQ3JfTTlxaWpUMVVSc2tKUWZnOFNFMGEzMGJhNndhb3JrQjFIT0M0RXlTWGNES1ZWSkEwRTJIaGpRU0xWWG00SjItMXNSNWtHaU5yUzc2cGtQOWtPQ29iZnNHODdLRjNvS1NJaTNPYzZZLURHUEMzd3Z2RjhtTnJlaUU2SERoWE5CYTdXWk5hWUxwc0d1Sl90YmdwV2VWNllQQUpCdGZMbnVwOFZPemZUZEU4blh3dlFQdklRdk5XSl80djNuZ9IBjwJBVV95cUxNQkZvOC1hOGM2Z3EzanJZNnctWmhBREJ6cHc4WDlvRlQzSjVndGxTMHZyNXdvdklyNXE5LWRrSGJvY1pNbk1iWnhLM3pNNE9Vd0ViUlFVN3R1S0ZlX0hCT2MzZ3piN1JNOHlFa3hIQ1dCdWRyZ1BiaWo2ZEp1eFVQTHhmZWhMRmZsbXJyTVNFY1V3ZnZ1bVpra0J2OGd4c1E1RGFFb2EtcTFQNkV4VFVfZTNQRl9oR1ZCVFo2RVVyOHRuQUtYRmFZMzJZVjZlTkQzUjBTMWc0LUIwQVl6eDJFZkJDSHNiaS1obDhPY1FSdVk2RS1UWEhoX3lXd29sWUtsRnZJSWZKVWE5ZU95TzdB?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Educación",
-      "fecha": "2026-12-01T18:52:29+00:00",
-      "resumen": "",
-      "id": "10627f37d4c3f4e7"
-    },
-    {
-      "titulo": "‘La Local Zone es la mayor inversión de Amazon en Colombia y abre nueva etapa para la nube con alcance regional’",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPelJ5R1VwNmJsTTBCM2NkcnhQVlY5S2c1VTd0cHplamhrUTdKVjI2cUNlZk45RHhvZHNXZjdLUTl5R01xeGl1d0t4aW1OSjZORzhWYWtXNy1hV1dZcWxEVkxxY2pOV0ZNZEVhaUxNSm1WanlaM1MwX2dlNGtkMGl2MWhzT0hWS0hQMGhlOFhpenVGd2NUYVdqcGFpVjAtOW51LUVnY2JkbTlhTmttMnM1ZDBrYmt6RTR1THBMaXJHMXdId3hLSGwwNFAtVWN0cE5NOW5ReFNKOVV6ekt4a2lIdHVWRmN2QnktendFa2plX1hpd3JK0gH6AUFVX3lxTFBBbFlyNE0zQ1RuQ0dUaUllczd2a0VWRmFFTl9GcjJhdmxRSW1sVnVVdFliaEVUM3JkX1J6LW11M21ZZGt6bWpKbE1icWtUNENlNGtDZTNSOXh0ay1zWG1kWkEyZ2x0OHpWRTFqT0k3WkZ6bklNeEdFMTltR2lmTTJ3R2MzUFRqdHRCWjlRQW1YYjFvT0JTSGtTUkpmN0J6eVNMXzktUmw1em5DLWRRTEdTQ3FqaG0wUDdLNF9HUmVvcTFYVjE1WjAwNHhwZ3B4LWpCald5clUzVlA2VDE5Z3lUcFdBZkNPdFpRUGhlY3h3alY1Qlh4cG5KR3c?oc=5",
-      "fuente": "Portafolio.co",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-30T16:27:51+00:00",
-      "resumen": "",
-      "id": "2d3ee82ee07e4b92"
-    },
-    {
-      "titulo": "Abren convocatoria de becas 100 % condonables para estudiar desarrollo de software en Barranquilla en 2027 -",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ1B6eXNwa1c1VUtEZGhPTS1uZzdpQkJ5Ny1CMGdsZGpqU0dyN2JsVWp3Z2tTUmhCZ0Q4RXNTRnI0TGZRNG1FcFZjM0JzY01FS1NxOU95QnhHdUhULUlkUDdOS19UUWZEMTQ2NzdNQWRhNlAwVW1zZkdKNmYtdTBMR2lXN0pPZ1hMWGI4MnNxTFBEd2RTSVdFM3ZOY3ZELXlORzZ6N0ZEYVFVVTFob013MzJjdmxjM20tcjV0NHpMZV9qMkl3Z3dJWGU0dGJnWFV0WDd4T1dwMVlRQVludlJzUVFoa9IB4wFBVV95cUxQQ1B6eXNwa1c1VUtEZGhPTS1uZzdpQkJ5Ny1CMGdsZGpqU0dyN2JsVWp3Z2tTUmhCZ0Q4RXNTRnI0TGZRNG1FcFZjM0JzY01FS1NxOU95QnhHdUhULUlkUDdOS19UUWZEMTQ2NzdNQWRhNlAwVW1zZkdKNmYtdTBMR2lXN0pPZ1hMWGI4MnNxTFBEd2RTSVdFM3ZOY3ZELXlORzZ6N0ZEYVFVVTFob013MzJjdmxjM20tcjV0NHpMZV9qMkl3Z3dJWGU0dGJnWFV0WDd4T1dwMVlRQVludlJzUVFoaw?oc=5",
-      "fuente": "Emisora Atlántico 1070 AM",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-30T15:53:33+00:00",
-      "resumen": "",
-      "id": "7106563cf129ef45"
-    },
-    {
-      "titulo": "Becas del 100 % para aprender desarrollo de software: así pueden postularse los jóvenes de Barranquilla",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU1dxSHFDQmJOTTE2WVN6UjV4M091QWdWZnpodmtWN2t5d09IcV9CZFNkWGswa0J0a1o0OGRTaVBvOHdPX3AyNnJVZ3kzd1NEVGFld1hiY3JDd3FpTXIwSmZQdE81aWZabGd3blc0cnJNdTZtVjB5VXotM3E0MEtnZENCWUJ2Y1d5akhtRHZMaXFULW44Z0lZQmZGRDEzdGZYV1pQdWJVM0stN2wtSFNobVhURXJvZm5KUFdvWXhCVjZ1QjlpNUczZWVtbjVmbVRwZnFINXVKVEYxcW84d0daaw?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-11-30T15:15:35+00:00",
-      "resumen": "",
-      "id": "bb0d89006e8990fc"
     }
   ]
 }
