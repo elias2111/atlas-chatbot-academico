@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-03T08:04:36-05:00",
+  "actualizado": "2026-12-03T14:26:29-05:00",
   "ventana_horas": 48,
-  "total": 19,
+  "total": 21,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 27
+      "items": 56
     },
     {
       "fuente": "Xataka",
@@ -36,78 +36,177 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 27
+      "items": 51
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 8
+      "items": 7
     }
   ],
   "noticias": [
     {
-      "titulo": "Tras despedir al 40% de sus ingenieros, Opel anuncia que empezará a utilizar tecnología china",
-      "url": "https://www.xataka.com/movilidad/despedir-al-40-sus-ingenieros-opel-anuncia-que-empezara-a-utilizar-tecnologia-china",
-      "fuente": "Xataka",
+      "titulo": "Medellín en el primer lugar en Colombia por la conexión entre grandes empresas y startups -",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2VQdGlrRXQ2T1ZZSG9aZWhPakkyekEzdlN2anRTZ2dLZm9MWmRuYkpYMkUwcVpKMXE3ZHhXOEVOSU8xa3d1S3YxeUZOejg5QnhvZ2hicjlPazZFZUJYS0lyS2ttT0VuR3E5LVpLOVc4MXROcUdYWXBKVFFqNzdPdlY3Rmt0RjhHd0djcTB4SVF0TzhKdF94ajIwclViRjh2TFp3aWhuM0xCRkZhTkd3?oc=5",
+      "fuente": "juanpaz.net",
       "categoria": "Tecnología",
-      "fecha": "2026-12-03T12:00:27+00:00",
-      "resumen": "A unos pocos kilómetros de Frankfurt, Opel tiene un centro de desarrollo mítico en Rüsselsheim. De sus instalaciones salieron los primeros coches de la marca después de la II Guerra Mundial pero, sobre todo, el centro es famoso por sus labores de investigación. Cuanta con uno de ",
-      "id": "10b051842e0c3d79"
+      "fecha": "2026-12-03T19:19:03+00:00",
+      "resumen": "",
+      "id": "7c3f09c08c2adc37"
     },
     {
-      "titulo": "Mi ChatGPT ahora edita los vídeos en CapCut. El problema: los edita solo cuando quiere",
-      "url": "https://www.xataka.com/robotica-e-ia/mi-chatgpt-ahora-edita-videos-capcut-problema-edita-solo-cuando-quiere",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-03T11:00:23+00:00",
-      "resumen": "Grabar un vídeo solo es el primer paso, como escribir un borrador con lo que te va dictando la musa: el verdadero trabajo es editarlo todo hasta armar algo que valga la pena consumir. El contenido multimedia me cuesta bastante más que el escrito, por eso me atrae la idea de hacer",
-      "id": "49276f0a3e52be02"
+      "titulo": "La universidad no es un territorio aparte del Estado colombiano: MinEducación",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTk9YVTBPa0tDUEFSM1FrRzNqZ0U2ZXozS0xDWGhfWFU0RURjZ1RPZGpGeHg0aU9rWEllV1U3MFVITlFnSEJydE40ZG4tZDk2b29VZDlFZEw0X01meG5UN2lzTENMdE41S0VxT2FHZnFxMHl0LWdFMmRrVVZ1c0NNOWhjbUhSY2QyZjRQemE2WTQ?oc=5",
+      "fuente": "Emisora Nueva Época",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T19:02:46+00:00",
+      "resumen": "",
+      "id": "9010ebf52acfad30"
     },
     {
-      "titulo": "“Hay cosas peores” que romper RSA-2048: por qué el CEO de Cloudflare pide acelerar el cifrado tras los avisos de la NSA sobre la IA",
-      "url": "https://www.xataka.com/seguridad/hay-cosas-peores-que-romper-rsa-2048-que-ceo-cloudflare-pide-acelerar-cifrado-avisos-nsa-ia",
-      "fuente": "Xataka",
+      "titulo": "Desafíos y brechas en el Sistema Nacional de Ciencia, Tecnología e Innovación en Colombia según Minciencias",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY2NoUF9hT1BMbDh4cWtfcFoxdnBmSk4xdVpEZG5kOGdtbjlidkxkZVlWMnoteHg3UnFQVHUzUXhBa2pxOEgtR1lIYkFBeFg0QmRPUERudTl6aXB6MWp0V0J5NVVKYU1RSWpVNkQ5NmRvdXV3akY0cEdVb0FydnRzTTRuSXluTmYtUVR2eV9pTHVzUWY5bTZPY3ozeHE0eTFvU2ZvN1FTSWwwejFJekJYXzJlRWJhMUloN29VQ3hUVXROZ3VuVHhtb2dVLW94WmPSAdQBQVVfeXFMTXpHVUMtSVRFU2QwbHdkYlo5R3JfU0stSWhSTVdyTDl0Y015dnJhai1YUkNGOVpFOENUMHpiLWhjRjNSSUxLQXRHbTNnd25jSXJrbFE5LS12Rzk1XzhGZjFZdG1sb19CRDVRNXA0SjM2N1lQUkVuaGQ4cDRxRmdFQWVkUXFTM1BvaGdxNWNfTTR1cERpSEl3a2U4ZXl1Ykhod01ZZmgtTm1DMWdQYUZ6Z0Q1eUZOd1JUMHZXQkh5RmpaS1Z0cVZMZGEtcGdfS3NrMkFBNnk?oc=5",
+      "fuente": "Pulzo",
       "categoria": "Tecnología",
-      "fecha": "2026-12-03T10:49:28+00:00",
-      "resumen": "Matthew Prince, CEO de Cloudflare, ha pedido urgencia a la industria tecnológica para avanzar más rápido en el cifrado. Sin haber podido dar todos los detalles ni aportar pruebas públicas, sus publicaciones en X han desatado un debate sobre si la IA ya es una amenaza para la crip",
-      "id": "06f2b36fde4a1b72"
+      "fecha": "2026-12-03T19:01:07+00:00",
+      "resumen": "",
+      "id": "e5b47ddc806c7f88"
     },
     {
-      "titulo": "Casi todo Internet ya cifra para la era cuántica. Si lo que se ha roto son las firmas, eso no nos protege",
-      "url": "https://www.xataka.com/seguridad/casi-todo-internet-cifra-para-era-cuantica-que-se-ha-roto-firmas-eso-no-nos-protege",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-03T10:39:00+00:00",
-      "resumen": "La NSA ha pedido una transición \"inmediata\" a la criptografía postcuántica después de que varias empresas de IA le hayan comunicado descubrimientos que afectan a algunos sistemas criptográficos actuales. No ha dicho quién los ha hecho, en qué consisten ni qué algoritmos afectan. ",
-      "id": "c6467eceba46cbbb"
-    },
-    {
-      "titulo": "Un secreto de 90 años: bajo el césped de un cementerio de Nueva York viven unos 5,5 millones de abejas y nadie se había dado cuenta",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/secreto-90-anos-cesped-cementerio-nueva-york-viven-unos-5-5-millones-abejas-nadie-se-habia-dado-cuenta",
+      "titulo": "Leticia Sabater anuncia que impartirá una clase magistral en la Universidad Carlos III. La universidad lo niega",
+      "url": "https://www.xataka.com/magnet/leticia-sabater-anuncia-que-impartira-clase-magistral-universidad-carlos-iii-universidad-niega",
       "fuente": "Xataka",
       "categoria": "Educación",
-      "fecha": "2026-12-03T10:35:05+00:00",
-      "resumen": "En 2008 , alguien en un laboratorio de la Universidad de Cornell decidió que era una buena idea ponerse a contar abejas. Y lo hicieron: durante seis años, cada primavera , la gente del laboratorio del entomólogo Bryan Danforth se plantaba delante de los manzanos del estado de Nue",
-      "id": "4d5f10bd0114e772"
+      "fecha": "2026-12-03T19:00:23+00:00",
+      "resumen": "A sus 60 años y con cuatro décadas de carrera, Leticia Sabater ha anunciado que en febrero dará una masterclass en la Universidad Carlos III de Madrid. Lo contó esta semana en 'Control Central', de EnPlay , y lo calificó como algo \"más importante que un premio\". Pero la universid",
+      "id": "3b9f562ee573212c"
     },
     {
-      "titulo": "Qué es la criptografía post-cuántica y por qué la IA está acelerando el cambio hacia ella",
-      "url": "https://www.xataka.com/empresas-y-economia/que-criptografia-post-cuantica-que-ia-esta-acelerando-cambio-ella",
+      "titulo": "Hito para la ESAP en la Patria Milagro: el Ministerio de Educación otorga la acreditación institucional en alta calidad por seis años",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRHFXanU5NXVYT3RQYjVDSkFPb2Z6ampxN3VBTTNBc3ZZYXFESDltWjlKMjVMZzNLaVZfOHFJeW5Nb2lXYThnRXFqWmdpWEVoU2ZHQ3VSdm5QT1ZUVWR1Q0dOS0s1UXNMTUVwREtFOExMUlIxVnh0Y0tBSkZBWHFIclB5YUk3djRBbjlTX0xPVUtNdVV0U212ckJkejFpSjc3ejFNR2tsS3I3TUMtRnZQTXdLb1FqQWU4cWhDU2VUel9iYjYyai1TSWM0b3hmaFRhSDRQb0xqeDVTXzV1YVRjZm11YVFRRkYxRGlOdTJB?oc=5",
+      "fuente": "www.esap.edu.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T18:15:36+00:00",
+      "resumen": "",
+      "id": "ea3b63f1b5a00de3"
+    },
+    {
+      "titulo": "Jensen Huang se justifica ante un senado que no da tregua: \"Creo que se están pasando de contrabando equipos con nuestros chips\"",
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-se-justifica-senado-que-no-da-tregua-creo-que-se-estan-pasando-contrabando-equipos-nuestros-chips",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-03T10:24:00+00:00",
-      "resumen": "Durante casi medio siglo, la privacidad en internet se ha apoyado en una idea brillante: usar problemas matemáticos muy fáciles de calcular en un sentido, pero prácticamente imposibles de deshacer en sentido contrario. De ello dependen gestos tan cotidianos como pagar con tarjeta",
-      "id": "86b94cb0238f2b0c"
+      "fecha": "2026-12-03T17:58:00+00:00",
+      "resumen": "Hace apenas tres semanas, Jensen Huang dejaba la dirección de Nvidia por un escándalo que mezcla relaciones personales, sospechas de espionaje y el negocio más codiciado de la industria de la IA. Huang ya ha recuperado su puesto al frente de Nvidia, pero las preguntas siguen ahí ",
+      "id": "17fcac66d6d153c2"
     },
     {
-      "titulo": "Convierte tu móvil, tablet o Nintendo Switch en consola portátil con este mando GameSir rebajado",
-      "url": "https://www.xataka.com/seleccion/convierte-tu-movil-tablet-nintendo-switch-consola-portatil-este-mando-gamesir-rebajado",
+      "titulo": "El PIB de la educación crece 4,8%, más del doble que la economía, pero su base de jóvenes se encogerá hacia 2070",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxON1FMQkVGWkZUcE5zTndQVGFCcUpfM2tDWFo0QkhxcGVZWlhHWElGZkM5emtjWTlEOTlrUmhUQkVxRjBRN2NNVWtJay0yb1lnZkFMNFZjTkJYZ3NBTjFYMjR0SG9Pd0VhSnlJdHZfQW9EZHllLTRaQnJPVXVHWi03YVRpUGpTaGctQ25KVjdTZENFSEVObnZ0Zk4wSEZYMkNyOS1IVkdWeUtpZUhQOFhyVDFkS0tpYTA0MnpqaHpaTE5tVUFBamE2VVNPeWpmR0VnaDBXdmtlQW5nTHp2Ynlz0gHkAUFVX3lxTE9XNURMbzZKdEFjWTVvYnZJY0x6ZUpnSnQ4Vlhzd290WEgyZTE4V0hEaG0xcWFuR25jNDJiOXZJcXVJM0tzdE1UTWQ3TkFWc2QxY2NKdHZSVlJiU3paMzlJMGd4aUFjYjlMQjAwaUx6RXlyTExoNzNzRlNaV2Z2ZVhRc3NzdFpyYl9wUmhKTVhPbFl5cjkxcU1qczdVell6ZGRMMmowMFR0eTVXYkpzZUhZQUR1QURKWU11VFVNOEZfMkd3VWVYMW5KUWNXZXJ1QlhZRG1tOU1JLXQzUldsaklLc1JfMA?oc=5",
+      "fuente": "Portafolio.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T17:20:00+00:00",
+      "resumen": "",
+      "id": "a861a008aa64b843"
+    },
+    {
+      "titulo": "El ordenador más vendido en Amazon es de Apple. Por este precio, lo compraría sin pensármelo dos veces",
+      "url": "https://www.xataka.com/seleccion/ordenador-vendido-amazon-apple-este-precio-compraria-pensarmelo-dos-veces",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-03T17:18:59+00:00",
+      "resumen": "Durante muchos años he sido un usuario de Windows, pero decidí decantarme por el Mac mini M4 y hoy en día no lo cambiaría por nada, siempre y cuando hablemos de un ordenador para trabajar. El Mac mini M6 no tiene esa relación calidad-precio de la generación anterior, pero por los",
+      "id": "b458975840166f2f"
+    },
+    {
+      "titulo": "Colombia | CoCrea propone una agenda de gobernanza de la Inteligencia Artificial para el sector cultural",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWW4zZ29lV041al9OT0QybDJwTnVjcEZ1UE8tQWU0X05RdkhYTFg2YXZDN2Q2WFBoNUFqV21Fd0NrTWUtQm5nYXY2UU93OUdoSGF3Q1doeWxWOWRoZm5ZQnNTTEJLdWdacTc2UEYyeklLTE9yZTRBTHV3a1o1anZlV3kycXVUT3NkaHNjYURLSFNmbkh5Y3Q4UXJGSHhjOU1aYzc4QUx2YXNILVZ6NEZLZHk3ZUNkNFViT0pXbXR3SXM?oc=5",
+      "fuente": "DPL News",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-03T17:04:56+00:00",
+      "resumen": "",
+      "id": "b78e23e6a690ceb9"
+    },
+    {
+      "titulo": "Europa no quiere dejarle la órbita a SpaceX: Thales Alenia y Cisco preparan sus propios centros de datos en el espacio",
+      "url": "https://www.xataka.com/espacio/europa-no-quiere-dejarle-orbita-a-spacex-thales-alenia-cisco-preparan-sus-propios-centros-datos-espacio",
       "fuente": "Xataka",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-03T10:00:25+00:00",
-      "resumen": "Quienes juegan habitualmente desde el móvil (ya sea a títulos nativos como ' Call of Duty Mobile ', ' Genshin Impact ' o servicios en la nube como Xbox Cloud Gaming y GeForce NOW, suelen toparse con el mismo límite en la mayoría de mandos telescópicos: se quedan pequeños en cuant",
-      "id": "b28e1a59bf89dca6"
+      "fecha": "2026-12-03T16:46:42+00:00",
+      "resumen": "El pasado 25 de noviembre, SpaceX recibió una autorización para el lanzamiento de ni más ni menos que un millón de satélites Starmind. Así se llama la constelación concebida por la compañía de Elon Musk para operar como centro de datos en órbita. Por su parte, las compañías china",
+      "id": "0374fd17fae0f3ae"
+    },
+    {
+      "titulo": "Medellín, 7ª de LatAm en alianzas corporativo-startup",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVnlXTVBvbzlZNW9lM3NuaVF0Z0JUZ0pHWHRhd0h3UHVzZzFtVEtUZlViYVNzVU9lUlZOWkpyVVNDUHNqdXl3LWtrUnZVSDhiZWtMRjVfMWNodWNyazdJRi02V09BODdwT0RHbHltaFhkY3JEOThWek5TZk5idURZMkRWVVhnTFZCQlVB?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-03T16:33:45+00:00",
+      "resumen": "",
+      "id": "98cfefb40aa08047"
+    },
+    {
+      "titulo": "Internxt es una alternativa europea a Google Drive ideal para hacer una copia de seguridad de tu galería. Y más con su 90 % de descuento",
+      "url": "https://www.xataka.com/seleccion/internxt-alternativa-europea-a-google-drive-ideal-para-hacer-copia-seguridad-tu-galeria-su-90-descuento",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-03T16:16:20+00:00",
+      "resumen": "Muchos usuarios tienen en sus teléfonos móviles años enteros de recuerdos en forma de fotos y vídeos. Esto, además de ocupar la gran parte de su almacenamiento, puede provocar que lo perdamos todo en caso de que el móvil se rompa. Por eso mismo, tener una copia de seguridad es si",
+      "id": "e01d74108973576b"
+    },
+    {
+      "titulo": "Universidad Simón Bolívar de Barranquilla entra a ranking mundial por impacto social",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdTREQzY3czBNTjdmMzY4OWpXa0xISm40bDN1ajk1eUF4cWVKMC1sN3g3bGZSakpDX0ozMERpY3FVUHo2RWx5NHJVOEFBVXRsRzBlMEhEcy1TQ0x3LWNfVmIxX2lUaGhwYWE1QThrOGhPM1pIZVFrdHRrOTliOHVJcDlJbXhKYWx6UGRVaXpGZ3Axd29iY0NpNEthdXNmN0ZYVFdvUjdWU01QQ29uTVdsdkRhOGjSAbQBQVVfeXFMT3U0REM2N3MwTU43ZjM2ODlqV2tMSEpuNGwzdWo5NXlBeHFlSjAtbDd4N2xmUmpKQ19KMzBEaWNxVVB6NkVseTRyVThBQVV0bEcwZTBIRHMtU0NMdy1jX1ZiMV9pVGhocGFhNUE4azhoTzNaSGVRa3R0azk5Yjh1SXA5SW14SmFselBkVWl6RmdwMXdvYmNDaTRLYXVzZjdGWFRXb1I3VlNNUENvbk1XbHZEYTho?oc=5",
+      "fuente": "Alerta",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T15:46:25+00:00",
+      "resumen": "",
+      "id": "9f808bbd05707b75"
+    },
+    {
+      "titulo": "Universidad colombiana impulsa el uso de inteligencia artificial para mejorar las empresas",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbDlrTTl5UVBOUlRGdjNvZjhsLTNHS0NMSmQ0OWQ3Wk9ScU5fcE9WMEpJR1ZkdEd4QmNoWWFsNFNhZVc2aDFDTTRuN0NYUWdGbndmdDJDd1RZclhkZmNqbmd4a3psUHMtX2lOOVByQzhlTmkzR2lnYk92Tmw4TmNya0pRSEJHTEJ6Y3liS2hLWkhVRUk0NGtmY1pha29ISDNOdTh1VENZVmx3X2RLR0F4WWRjWW80aWZGWjF0S2RSVXc?oc=5",
+      "fuente": "HSB Noticias",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-03T15:26:55+00:00",
+      "resumen": "",
+      "id": "076c362c41158c65"
+    },
+    {
+      "titulo": "Educación Superior Libre de Violencias: 30 universidades firman alianza con la Alcaldía de Medellín",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX1lwWVZZcmdGTnFzMFkzOWhhZ2NFc0hGM0RlV2VKM3Z5cnFhbzdqQUF2MlIzU1NfaVM2Z2dTTDlSbnB0RE5RRVNYUF9vMzBCc3BpOTVEU29vZ0diZlNxa2lxUWk1cmFRSks4UTdwaFJKOXZ5OGJ0Q0sySUJGUG9pSzRrVnY5Wmc?oc=5",
+      "fuente": "Minuto30",
+      "categoria": "Educación",
+      "fecha": "2026-12-03T14:49:02+00:00",
+      "resumen": "",
+      "id": "77b4e03bb359d33f"
+    },
+    {
+      "titulo": "Tigo Movistar presenta caída masiva en Colombia: usuarios reportan fallas en internet y datos móviles",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYm5uMktweWxaWVpSQXk5Z0RuTnRKR1gzclNHUVUyQ1NMcUk5ZWJ5TWsyZ2NMX2ZmSW90Rlk2bVUxdEJ4UmFEOUczX0pHTmZQaWRrY29mRTBITFVvZkt4S2hLenYzVjE4TWlvNkEyOThWemJUeVFYSXhLdlF0ZEc4ekNVeDduQzhENHNLRmVmaUI0LVUydjhPSmVPMWxHMW1WVzRXcWxjNEF6SWVISGJzM3Rn0gG3AUFVX3lxTFAybnd0SEhrSG5fTzU4bEdvdFlhS3JMVE5oS1dsdFNaaHZoVmtaZkhxM3VFaDhvN28zcHhZelFkRU1yanJ6YUtrQS0tTDNyQmdtMXdaUjh0NDBreWV1UTI3eW8xbEtDc2JleE5BbHRqUm1Dc0dtZXZUaThWS0FHN2tLMzBaZE1ZbzB3dDZZUVpWXy1HQWd6dF9BVFVhWkJMSjVPNlY0MUhvUnVHZGpYekd2SzdPTnN2NA?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-03T14:47:16+00:00",
+      "resumen": "",
+      "id": "d297c26db1b55885"
+    },
+    {
+      "titulo": "Europa quiere acabar con los proyectos fantasma que están bloqueando su red eléctrica",
+      "url": "https://www.xataka.com/energia/europa-quiere-acabar-proyectos-fantasma-que-estan-bloqueando-su-red-electrica",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-03T14:29:32+00:00",
+      "resumen": "Nuestro continente está construyendo su futuro eléctrico sobre una infraestructura que a día de hoy no puede absorber todas las promesas de proyectos que recibe. La enorme cantidad de solicitudes de conexión de renovables, baterías y centros de datos que reciben las redes eléctri",
+      "id": "117e16050c189fc3"
+    },
+    {
+      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-03T12:57:12+00:00",
+      "resumen": "",
+      "id": "5b4fcc020141ec3d"
     },
     {
       "titulo": "De la Espriella convierte la recuperación del ICETEX en la bandera de su apuesta por la educación privada",
@@ -119,85 +218,13 @@
       "id": "0fd34b38d43ff604"
     },
     {
-      "titulo": "La NSA pide migrar \"inmediatamente\" a una criptografía poscuántica. Apple, OpenAI, Anthropic y otras tecnológicas están de acuerdo",
-      "url": "https://www.xataka.com/seguridad/nsa-pide-migrar-inmediatamente-a-criptografia-poscuantica-apple-openai-anthropic-otras-tecnologicas-estan-acuerdo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-03T09:20:12+00:00",
-      "resumen": "Establecer un estándar de cifrado no es algo que se consiga de la noche a la mañana. Sin embargo, la IA está imponiendo su ritmo frenético y, ahora, ha puesto el foco en la criptografía y está haciendo tambalear los cimientos sobre los que se asienta todo el cifrado de internet: ",
-      "id": "228a21511cc0788b"
-    },
-    {
-      "titulo": "Las gangas del día hoy (jueves 3 de diciembre) con descuentazos de Lidl, Amazon y más",
-      "url": "https://www.xataka.com/seleccion/gangas-dia-hoy-jueves-3-diciembre-descuentazos-lidl-amazon",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-03T08:30:24+00:00",
-      "resumen": "Las gangas más potentes que encontramos hoy, 3 de diciembre: Freidora de aire Cosori Dual Blaze Twinfry 299,00 € -40% 179,00 € PcComponentes whatsapp facebook twitter 10 litros con revestimiento cerámico libre de PFAS, 6 en 1 TV Philips OLED 55OLED801/12 55\" 1.799,00 € -50% 899,0",
-      "id": "a77a41462d4d2ddf"
-    },
-    {
-      "titulo": "La Universidad de Pamplona consolida su excelencia académica",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2htUi1xZnJfWmVaTHVmblpiYVlCdlZzX2JfLS1RNkVKd2lDLUtSVy1ZOGR1MkpiUWtNR3hULXJPZWFCdTlzSkpNakNGMnVJQ2FzS3BPeDNGQnR2OTN3ZTBRN0d0M1djWG5VbzdSUmRPOFlWRDJ4Y3UzQldneEp4dDQwV3FIdzV4TmdCV0l5YkM3MklTYUV6VUk2RThZem9wd2E2ekYtUlc4anR2SWNIM1RoRXVTUdIBuwFBVV95cUxOb2ZFWGx1QnhWTXF5ajdoR2ZxbG9kSjdVeTAyN21LRDJWZ0VLNFdxSzJsT1RQVVJIZzNBdEE0MlNPdFA0RE1KeDZ2VDZyZkFURWNaX2FLck9BOTV3VDhiaHkxQTRETnl6VjJPX3d1TEItWFBsRFJnTmE1Z01uM0szVV9DNXBrTWI2QUI4YmlTUUVtaGt5ZnJQV0FzY0dGX012dHZ4U05fZTVPTjJwVFhTSVhyWGVVR1VmdlIw?oc=5",
-      "fuente": "Revista Semana",
+      "titulo": "En el Congreso de la Bogotaneidad se entregaron 100 becas y se anunciaron 100 nuevas oportunidades",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3BUaE1HSnRrbjM4aV8tZzNXTDNianpHbHE0dW50TzNneENKSVRJYmZlTHRucEVRTGppd0JVZXJXZlNyb1lWcnUyWEhGLVRJOGZwYWFUdThId3g3RnFwaHJnbTNuc045MjZlMGFCNmpoUjExZ2tvbzFrQXRqVW5DT1JrcGxUQllLOUNyWFBtc1dOSnRzLW82Z3pacUVKYXZrMGE4RW1icGloLVYzQXJWNlRvNFBUaWVfQkE?oc=5",
+      "fuente": "Bogota.gov.co",
       "categoria": "Educación",
-      "fecha": "2026-12-03T03:05:40+00:00",
+      "fecha": "2026-12-03T06:25:44+00:00",
       "resumen": "",
-      "id": "781a82957812d4c0"
-    },
-    {
-      "titulo": "CoCrea propone una agenda de gobernanza de la inteligencia artificial para el sector cultural",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZGNpdTdGOEZpWlI1UG5PUzB5R25xaTB6am1xOEVtUlJ1WG5nN0NxcC1HMjc5WnNRa29SWkQteGNRT0NJN0ZBRFFJTHZQXzFEcmkyMXZIUlNlcUxaWUlSY1JRM3NuS011OHV5X3RyS1U4LUVWRUtiZm5HRUJVakdlX3ViaUF1ajA3dE1vbllkMTY5TXdnRGhSLUJJNms3YjRRdjNSYWhsZmhUbnFLd19XODV3Mnk5MUhscFY3dWF0dHc1YmlCTnFmekxyb2FmNXpBUWMtM3pB0gHbAUFVX3lxTE1pa0tiNHVUTGFCSGhFNk5EZHVFYmhOcFFLT0tPNXl1dFZxRmlIVm9hWkNoZGl4ZGJaa1p6LTNtYUU0akZDc2xfUjRMYWxSRUhDRzVMQ0dZSWxVVlJpMFhYQTdQZmNjR19JMEVEaXZveGFnS3lOUmZWdzRTUVo0U0pKRWlYenVodnMzN2ZXWEpBcGZaVzVBMkdjS0JkRWppZEhzNHBlWGxnYzFDMlNBdEFjbEpDbVNzT1pmdlEyaU9tNGIwWWxycDVHSDFKS0VhMlZOU2VfUFRKM0gtQQ?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-03T03:03:48+00:00",
-      "resumen": "",
-      "id": "c852f4e20d92ac6a"
-    },
-    {
-      "titulo": "Vicepresidente José Manuel Restrepo cambia el destino de miles de estudiantes: alianza estratégica transformará los colegios",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdUxBb1Y1TmxzUUhfcl9xVDlMV0JFZ2ZUMVNfS3JweVVVTW1md0RIN1NQWmluOFVlNUJpdmJtSFlRQjJEbTlxWDN4NXRJdkJlMmdLRUo1dHRoR2lKQ1VNdXdHZWsyVzRNdThpekVTS0JablRtdGtjVEw4c0JqTUpFcGd1T0xFTGxHUXNyS05BSTVYOGpFUTBPZ0ZRQUdvR2RYRTBwTVJjX0ItQ2I5Rk10bTZsSmllX1hPWHV5VjhJTUtob1pOYlBySjM2NlpycjB5Vldmc2lwX1l0QnlNVXljRkR2VDhOS2JMRzBWS3NCRVc4YWdCM21ublhicDlpTmNzdW5B?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-03T00:01:10+00:00",
-      "resumen": "",
-      "id": "63ac3acfca0d27b9"
-    },
-    {
-      "titulo": "Uniatlántico abre 250 cupos nuevos para estudiantes del Caribe",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRllvSzc4bFFMbWNQSkt6QmZCWHhBRXZlcHdjTEhUMXNtSTk1bDZDZlpic1Uwb1Y3azlPZHB4X0RDeU9MSkNLcVpvMVhCR0ZhZlEtRUItNjZOMTg2eTRKYkJuQktNdmtiSWZERWl3Z2t0UUgzdm5hOGZhWkcwNnVNV0tMek5NYk95R25pakg5d1FoYWNlMFgzN3hGZEdjSjMwTFNHSVlvaDc0dmFuNEE?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T22:10:20+00:00",
-      "resumen": "",
-      "id": "f2a9ad9ba0feba2e"
-    },
-    {
-      "titulo": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
-      "url": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-02T20:30:21+00:00",
-      "resumen": "Cuando pensamos en los avances que hemos conseguido en la observación de la Tierra desde el espacio, solemos fijarnos en los instrumentos que llevan los satélites a bordo. Hemos desarrollado sistemas capaces de estudiar la superficie de nuestro planeta, seguir la evolución de los",
-      "id": "f34d0b5a686cd7e0"
-    },
-    {
-      "titulo": "Fusagasugá premiada por MinEducación: Inclusión, 13 mil millones en colegios y becas universitarias",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU2NDU0lwZGxWSnlBS2xFVlRtajZ6aEpJUTA0RmF3dlBZeV9Ja2NXMmVtcE5vME1LTEl0d2tDWEdyX0NpcnNnTDJ4V2FGYjFVb3d3WDY3LWhUZm1DdlUyUHhqWmJtcTJOX3ZxRTJqblNyVnVXQzhDeUFmSlhBQ2ZaelNnakxieGFjNGxKNTRpQ2UwXzFmRXNaU0EteEM3RW9uekRTT0pRcUVDNHY5b0s0MGh6cTJwcE9LTVlZ?oc=5",
-      "fuente": "Emisora Nueva Época",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T18:49:24+00:00",
-      "resumen": "",
-      "id": "f329069910a9f30a"
-    },
-    {
-      "titulo": "Estas universidades de Bogotá ofrecen becas de hasta el 100 %: conozca los requisitos y cómo aplicar",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMzRUak90bldERkc0cEtGVW1KWUJSekVVWVhvZkp3VVFyenNLcnBtVkhoVV9BZ0dYMkRMSGhNR2REcUpGTzZDSVVPd256c00weFpFcnJKc09sQjdQM1YzWDA4WnlBUTU4cFQzMlVScWNZVzBQcmV4b3ZPWEdPaWFTTk56eVB6T3dPZWlxbjl2WEw5RGljS1hoeGlDM09scU1aNVBHMEtuVnM0aG9UT21VNVhHVElhTHgyOUlzWUZmbm5wTTlRcm5NcldIbnRpS0YzeWN1VGxObmhVREJJVkHSAeMBQVVfeXFMTWdfenhEWng4ay1aQUxYd19pb21wdDBFdDJTYUh0ZThNeEpwSWtzcjMzaTlHOG9mV09DTzJ1WkM1b3VkTGF1U0NnWk5kUUQ4SzkzNUo1cmFhV2ZkakpMMVd1a3JlTVhwVVNJNFZvN01LcE5BWk5jUEQtU0ZWRTlmYTIxM0k4S1pxQmd6VFpDcWh6U3pfdWFVcE8xcDVtTmZZMks2LWxwWlZXdXNUZGhiVWF1Y0o0djk0eFhKbm5USkpCVGtYcjNBcS0xUDRqUThDTmctM1NHOWI5TTRIMTBWSmRSSDA?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T17:40:42+00:00",
-      "resumen": "",
-      "id": "93dcb293a84fb6ca"
+      "id": "f7f963d1dd99a8ab"
     },
     {
       "titulo": "Los ataques con IA desbordan a empresas de ciberseguridad",
@@ -207,15 +234,6 @@
       "fecha": "2026-12-02T13:15:27+00:00",
       "resumen": "",
       "id": "7227475848a357c6"
-    },
-    {
-      "titulo": "Primicia | Universidad Eafit eligió a cuatro nuevos integrantes de su Consejo Superior: estos son sus perfiles",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdlRTODdLcDFxTFE5LWJ4ZDRub0dfQU94cFpESUNDbFNiUmxDZHplLXkteTE2Yy1LTDFDVFhtYVlyNk9XVllxQXpwSTFlNGdJckZtSFU1ZmtMcTQyZjFjeGhNbzAwdTRSZUg3SXVhS21mUlYyOXIzclRXQnZIcXdTWXhqODZXWmstU0Q4R05fbVFRUUdjeldNQVdkSEpxX1VrazBfdnNvTFZWQ1VPRkxGSFBneXlPbWZyVXVJcG9zQ19QVnh6X0ltZUs0R0FjUGhEWHNCMVZB0gHbAUFVX3lxTE9WeEFYRG9PUzJkOElNVUxocHZSb0dtUS1kWC1naWFrcU5FSUxDWThYVmQ0VF8xSHpZc2hudzdCT0p1SjBndFFpTEs2NzdMRV8xWWhQZExGTUtPTzRnem40ODZZbk1ob2VFWDNpaTJjRGdyMWY4NFFod2RkQTlzdEJFdTE4VmllODVCRUptUjhpSWx1eFRsNWthQmlyeVJLTHZ2WEpBc2RNNHpQQ3FGVUFDMEdudVRYaThrYkgwXzJ3RFUyZjdOSjRZYlRQZ3MxanhDNnZwTENOeUQ4WQ?oc=5",
-      "fuente": "Valora Analitik",
-      "categoria": "Educación",
-      "fecha": "2026-12-02T11:59:49+00:00",
-      "resumen": "",
-      "id": "c6b5b9134d4c3de6"
     }
   ]
 }
