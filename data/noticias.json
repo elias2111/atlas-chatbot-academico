@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-04T14:33:55-05:00",
+  "actualizado": "2026-12-04T19:48:49-05:00",
   "ventana_horas": 48,
-  "total": 19,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,13 +12,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 4
+      "items": 6
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
@@ -36,16 +36,142 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 25
+      "items": 48
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 5
+      "items": 7
     }
   ],
   "noticias": [
+    {
+      "titulo": "La IBERO, entre las seis instituciones de educación superior reconocidas por fomentar la inclusión y la interculturalidad",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY3RPLWVtbTVwUkdDYXB5dXpkX0NlVHd1RnZGWWY1NC1HbFJKNWRiQjh5OVdIQWY0ZlBTYmstVlBkcWNFbmE0TVA2SjVMOUY3c2VVY3BvcGRkb2FXcVJTSHo4UU5wdVVfSHdzRFh5WHRTUjNWTTNkZ3dEMTFaRFlqd3RhSnF1ZXdqZE1qZHI5R3NTZVllZFhLMEdETHRNamtNUU1wM0pqMnRSR0dESDNfQmE3eGdRc1VQc2xabVJmV0x1YUNpbTROT2RkblgwQzFoYjJhNlhod1Y0NlFzLVZDcFpR?oc=5",
+      "fuente": "areacucuta.com",
+      "categoria": "Educación",
+      "fecha": "2026-12-05T00:31:50+00:00",
+      "resumen": "",
+      "id": "f8b4d4396615b7db"
+    },
+    {
+      "titulo": "Ingeniería de Sistemas de la UdeA renueva su acreditación en alta calidad por ocho años más",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPajZxSTQxU2xpMzJweTBHZ2Jrc01pRXlBYmpFSkhLRmRSWlR0S0MyWW90MTA4WXpqeDJDRmtBWlRFOUpQY3l5MEt0YmVDTF9iNW9lZU95MFNOY1ZPSDBBVVVuQ05yVmhtY1ZlNG9wcnZWVHdUY2F3V3lleUVlZFg5YnZnMy05ZUFsNVhDNTVyWnpUR0NTQi04R0MtUDM0b0NBVmZISEkwVGYyb1R0czh6RDIzeEVNX3otWDg3dnVyZEVETE5ObUpJZFpPYzc1OGtCMGZlM0hXNTVZMmZpSG5RMmY2a0NPMnY5TksxZElwdTZ5bUFETU9leDFJSWlRdnkxMTZtNGZPM0lGMk9Gck9sQmxkb3ZTb2FyRHZESGFzNWVtS1NPMlZSQXllUnl5anBWdHVIcTRnREM1SnZDdmtUemJhNnNWbFdrWHBnMmtnWkQ?oc=5",
+      "fuente": "Universidad de Antioquia",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-04T23:27:54+00:00",
+      "resumen": "",
+      "id": "a0282317abf15a0b"
+    },
+    {
+      "titulo": "Inversión en tecnología de la información y comunicación",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTlWT3JDSDBZc3VOdzViVXZlNF8teVhIemY2YWdFam1wdEJfalJBelctZ3dNbzFDN0t0RnFyd0JKZVNsZkstR2xSREJmQzdjWDBfeklSSDlmVEVNSkEzYnpER281bGYtdndGa2p5SjZtSlp1eXphWDRJa09tQlNJcUFoTTR0YTh3QUpQa2dFenJTejNqQjc4YWxYdw?oc=5",
+      "fuente": "Diario del Cauca",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-04T23:13:44+00:00",
+      "resumen": "",
+      "id": "f63bccda83b0afe0"
+    },
+    {
+      "titulo": "Colombia impulsa la inteligencia artificial en sus empresas",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX052QlJMTGdkcjNvRkJtNXNvS3AwQzdheERUdWkwOFdlbDFIalFkVmtaNTFlM3dkTVRaUFowNWQ0LWRuXzh4aUQyNjgyZ1BpMTg4OHNCQldxakNIS2pqOXE2Y25MZWpldURFZ3lUN19MYjZJY3ZTVHdST0d4SDlGU2lySTJhY0Q0TVRoSHN1NUNjb1Vjb2JfdWl2eURRems?oc=5",
+      "fuente": "Diario del Cauca",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-04T22:55:21+00:00",
+      "resumen": "",
+      "id": "aaa24b8645372283"
+    },
+    {
+      "titulo": "MinEducación destaca el potencial educativo de la región Car",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkVnVHNrd0o5QkFmck1lMXVRY01vV2xWZFVxbXI3bTlsZFRjRzlxNzgxUmlDZk1hSGZtWm1IQXlxTkppd2p1QjNDb0toUUx4Y3h3LTBseUREbEsyWklWSU0tZVIwVklKdlJTd2FfUTRqX3I5YVJJdWxOQ3UwSFE3clF5aWRPRDc4ZUh0ZWI0WXp1S2N5WWlMUm1lR0F3anpo?oc=5",
+      "fuente": "diariodelsur.com.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T22:53:29+00:00",
+      "resumen": "",
+      "id": "ec19a96eb9969c1d"
+    },
+    {
+      "titulo": "Mineducación destaca avanzas del Caribe colombiano en calidad y cobertura en educación superior",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV2FhU21WQVNNMlBDRHlpQ0FZMmd5NXctRWlKckl6SWxmTmk3c2hCQ01wbXh0aDVyU0pyUU0wMC0tRTJSMWZHeFZ5SExMVGFiRThLVXgyNGc4RFpXWFRFWmN3ZWJwYmYxdHNmdkIzc2lNODZNQTJrZ3drdHI4a0taSTFVZE02ZFkxT0dtQ2ttR3J4RW1vamZEWVRQbTFWWTU0MmZVaFRYVURHZ3hkaDVaZm05LUJWR0gxaVlPb2ZzNTZ4T0lPUTlOXw?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T22:52:15+00:00",
+      "resumen": "",
+      "id": "d81f74ab2f57fbd8"
+    },
+    {
+      "titulo": "BAIC y Arcfox despliegan en Colombia: SUV híbridas, eléctricos premium y tecnología",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG1wXzVQLVpoWTJmMFRTek9XX21BMEdpT0hMenJuN2RLREFuNmdjQmI0U3dnQzJzRnExYzZ0SkVnMERaZ2VpdmJuekxYR3ltZEpvejNVb1Q0YVBpX0F6VTM3Zk12dWV5ZVplako2cE5aUDJEWmVKWTRPSXRseng5c0QtQkVEZ25EUnJPRGlPVmJLUXR1REZhTDhBcE1YNkdWRElxSllrNlBTNXJwUDJwTmNKYjA?oc=5",
+      "fuente": "El Carro Colombiano",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-04T22:42:17+00:00",
+      "resumen": "",
+      "id": "f9cdf88c40641746"
+    },
+    {
+      "titulo": "Colombia impulsa avances en inteligencia artificial con impacto en empresas y pymes",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpmdkpkYk5icHBOUWpqUG5XVHhVTEY1a1NxcXRrSWE2eHV6dkZyTVZkQnUtSHN2S3FPNnB5NVRoRkEyeDk5VjJWVUF2QWdGb3VVcFNaSFhjc2ZVWTAzcXdJblRSd2xqQmxLcktQZk9uVDI5cVRTOGtRZHVfelRrbkpHSU1vTnFWV3htOHE4X29yQ2ZkOUVFQnh5cUpJaGZqNmI4N0FEbnFqWDQyVmR5cGZB?oc=5",
+      "fuente": "BusinessCol.com",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-04T21:54:46+00:00",
+      "resumen": "",
+      "id": "0afd3d805ca2d56e"
+    },
+    {
+      "titulo": "Matrícula FIRME: las universidades públicas que podrían entrar al nuevo modelo de gratuidad",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3NjNU1WOXoxR1ZTZ1RfTWd4aGxhdGpfVnpiWS1fUTB2RmxPV0pFdmNfc1U2amtBcGFYWGJHWVM4aUtOQU51emh4aGtJX1BTWGd0aWhXdzJjN0pocVVSWkgyN3FDMHZMcnRrTzhaREp1Znc5ZXkzY1ZiaGZ5cDhNSUViX1RSSGlRM3c?oc=5",
+      "fuente": "Minuto30",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T21:52:47+00:00",
+      "resumen": "",
+      "id": "3743839dd4e21929"
+    },
+    {
+      "titulo": "De Oro a Platino: la Universidad Simón Bolívar alcanza la categoría más alta del Sello de Sostenibilidad de ICONTEC",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNVpIODBlRjQzM2lfTF8yMWIyTU44VjY3R3hFTWlaeG1UYWdzaTJBZTNjNEljUDJ5NVVGdFlMMTVHQTdOMGVZTkpnQ3llYlN6TjVPdmExcmpZRm1pY0JEOXpLMGlMVWxrYnU0eGUyaVdiM3JrOHJUUEZFdElLODYtTGgySmlDczB4ZmE5UW5pa2NWTEktUEQ4SFBFLWhzNmwtWHNHOHR5ZHN2TURYdTRIOUYzM2NoS2VGTkxyTlJERE5aWGFKazVxM0RKbEtZQ0hFbUhPdmpPZzY3Zw?oc=5",
+      "fuente": "areacucuta.com",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T21:51:50+00:00",
+      "resumen": "",
+      "id": "32b15d60584bee51"
+    },
+    {
+      "titulo": "Icetex amplía plazo para solicitar crédito educativo de pregrado modalidad 30 %: conoce requisitos y carreras cubiertas",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkJjNVZ4clVTOGdYMXcxbDI3VVphZ3QxTGpvbXVoeFhYTVR3MGNISjZMSmtfYnVnSU5yMno2MkdKcEJEMUxiVWlUY19XLUxDOFQ5NXo2SjNkd1BTNDFZMS1Ec0QyR3AwZGxpQTJGa1l5RU9pbl8zZ2d0RUh3VzYzTGZqa1JNZFVhR3VwcWVEUU0teDNpUmM5bmVyTkJsSHkwdGc4ZkJaeHhLclU3eUN2azlFTWJ0QTJBQk82bi1JZnZjYUNRRExTZkV4TdIB0AFBVV95cUxQZ2F5M3JPamlJMGRDLV9LYTVrRW14cFUwZmJlZ25qZ3B4bnZpdWlKRnJsRUE0aldlaWxKRUlzVmFiS29nU1kyVVI0ZEZzdHM4Q1B0WjNiOWxUTWkxSU03WWVScl8zWTgwcl91dUhvZGV0UXo1SFloMWJpWDNKeUNTLVFxTklJenBZQ0V4TU5vYXBCZl9SeU5aZHB6U09YV3BKWTY2ZnJqYWIzSlFRanQ5R3RuWjk0cnU3V1JldG94WjFBU3FMRE1Zd2JGX0hPNlFz?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T21:20:45+00:00",
+      "resumen": "",
+      "id": "01b46318918463f1"
+    },
+    {
+      "titulo": "Nueva era en el ICFES: ministra de Educación, Ilva Myriam Hoyos, notifica cambio a profesores y estudiantes en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3JGNEMyTEtiU3FScnlNZFppLVVjdHptd1R4M25Ia3lkRkZBWUp1dHVEQklaVHhYOHdINnZlVlRZbE9DUEFZR1JFT25fNWVMWXN2OXBSelhuQWNwa2dyWTNBdXRYbEZKVVdnQWtwQzFxclRncTljc2VFRzNrUkpOamFWMmpZSjVkVks4OHhxVlNOR2RpZHhWQVI4Q2FQVnhEVWRCVDduY2FyeE0tWVhXMVV3a0ViX21KWnY5VVpPcFl5bEU1NXFhOGpNMzN4Yll0b2tMeEl0aUNaWDYyV2RpTmlldC1vS1ZJaGV3MW5BaW9qSWc3SVctVmpR?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T20:31:23+00:00",
+      "resumen": "",
+      "id": "0e4b7a07fc8f2ab3"
+    },
+    {
+      "titulo": "Icetex amplía el plazo para aplicar a créditos para carreras universitarias. ¿Cómo acceder?",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNjJQM0swMHJpY05hOTEzRW90bmVvZXRkQ0VQZDRBelRQWC1JcmkyenhyUUxXN01XUW04QTdYM1Q0YzZiUXVGbDZOVkhMRHc5YXl1blBDS0Z0VHp1UkEtQ210eGJwdy1GZEZRbkk1R2RjTS0tV3NlZDJCRlYyQ1RoOEN4aEttdEt4T09iZTMxV045d2owUG9ST1dYNkVLd1JBZmV5QmFuNHpNblo4Q2RZNVR5aHllWFJFN1NiUF9hSHIteVIzYW9n0gHbAUFVX3lxTE1XdXc5ZFFaRGJKV1NpZkNucWRZTHlxMHROUW5kNlVLdWVTSnAtNzZESU5IbWNJR2lMVmJJQlB3RXVOT1pac1RMVEZnZ3BJRFVnOFltbjd2SVhRamU4aE5QYmhlTFd4bkRkMTAyYmRPM3k3YUtZSVJQM190eV9mbmU0X3pHMWdVeW5yckdsUC1hcVBIb3hhbnF6RFd4T3UwVkFQMnhuVks2eHZ2eEljNkgwNExPenI4OXVSLVBpQTlxbFpsLWROamR0Skl1eWtMWnhLNmJNTVREMG1sVQ?oc=5",
+      "fuente": "El Espectador",
+      "categoria": "Educación",
+      "fecha": "2026-12-04T20:17:53+00:00",
+      "resumen": "",
+      "id": "de3b4fdb4719a663"
+    },
+    {
+      "titulo": "Manejo de la inteligencia artificial: cómo aprovechar esta t",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbmJoc3oxRTNaaHN3V0NZQlV4YWoxUVlrSzl1eUlSUFRuRTJmMDdtUFU2djRGM251dzQtSzRCeE5Nc1FMOWFOUnlHXy1nMGhJRGtSeU9BczhmcXF3VHdhVkJMb2xuQURNeVhZbHlVVXhWQ0twa0ZvRHNWTkNyWUl4Sy1ON1BubGh2MHhxWUZYUUZ4Q0x3bU1pNWdUNFVvTDlSMHpzTG9SVW9saGwySEJ2UkNQWFBGeWpkejZYeVpR?oc=5",
+      "fuente": "Diario del Sur",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-04T19:28:13+00:00",
+      "resumen": "",
+      "id": "23cc7641819c7e64"
+    },
     {
       "titulo": "Las redes sociales y la inteligencia artificial amplifican la trata de personas, advierte la ONU",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSzQxNnpSWExqNjd1UFFQQzN3N04ydG5ZOGU4a2wycmZzVjRUVUN5eHhWT08zMGJyaFlCbkZTVFBMcGpiOW5IdTFNS3NnQ3N0dTR2bzJyR3BMOTNucFVDT3pHcWRLWHdkbGJaZXFDRWoxUHcyM2tfYjhWY2pVYnItUHVIU29iMzlGdzU0QXAycEhuVFhadzVVXzlVV0hmdml2T3padE52U0F3UlBmWVJRYk80Um4tM05NZDdjUS1JbTZuX2JCM2Z0dnB3SllRNFZQdzBKWjBPWGtmQQ?oc=5",
@@ -54,15 +180,6 @@
       "fecha": "2026-12-04T18:22:07+00:00",
       "resumen": "",
       "id": "e653b5ed0935e766"
-    },
-    {
-      "titulo": "Colombia impulsa avances en inteligencia artificial con impacto en empresas y pymes",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpmdkpkYk5icHBOUWpqUG5XVHhVTEY1a1NxcXRrSWE2eHV6dkZyTVZkQnUtSHN2S3FPNnB5NVRoRkEyeDk5VjJWVUF2QWdGb3VVcFNaSFhjc2ZVWTAzcXdJblRSd2xqQmxLcktQZk9uVDI5cVRTOGtRZHVfelRrbkpHSU1vTnFWV3htOHE4X29yQ2ZkOUVFQnh5cUpJaGZqNmI4N0FEbnFqWDQyVmR5cGZB?oc=5",
-      "fuente": "BusinessCol.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-04T18:20:14+00:00",
-      "resumen": "",
-      "id": "0afd3d805ca2d56e"
     },
     {
       "titulo": "Un grupo español lidera la transformación digital del sector farmacéutico en Colombia con inteligencia artificial",
@@ -74,15 +191,6 @@
       "id": "b7a372fd7f6ed19c"
     },
     {
-      "titulo": "Inteligencia artificial, microcredenciales y empleabilidad: las tendencias que transformarán la educación superior en 2027",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQTlENnUxT2JVNDdtSWV0OHFHOC1sUU9ETDUxVGxHNVJ3dUpYV3preEVqR0xZWkRWaXVMcTZ1WG5vc3ZIVHBxQ2wydWxGOXNpclBTd0dhcTE5OFFWWjdpYUpmNHAzVFI1aDlSYXJJNGZ0MmZoOF9YNURELVRicklkbWZydDNIdVY2QktQS2h5N2lFbE9rQlRMV3ZxcUpUWF9pSVpaVUpFOTAtY2xkcXVmNmg1SkFhZWZLWXVuNUlmLXprbUFudHJ0d3U0eXROY0g1RHBOM0szSE5aUUFOZU5FWFFFRWZzeHhNLW9kRWR6YXhpTHRuSkl3VjF2Nzk3V2PSAYQCQVVfeXFMTUtFVlIwWk9pMWZpVEE2bVFfaTgwSDFtUDRoNXdvLWIwN0pmQjkxd2R3b2FsSU0waWthNUwxT3FSVUxrclY0Rm1qdmpZYUNkVXJEekFEMGloNDNWT1VycXlOVFpwODhVQVE1cmhtMzh2b3V3bEhSVVlBT0lZci1hYXNEcWRsMS1SelM5SVlXV25sY0F5TXh6UHFKNmVqNlR0Z2V3TDlka2dCTTRMbWFucHBSY0hJYmJSekd5clRydVBjRlVwUC16dEZiRUJ6QWlZSUp6RG92RnRGWXQtUmppS3ZwazdnVmF2cHA1R290cHdKTFEtb0hWUkdoUy1wRUtsSHJ6SkE?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T17:10:46+00:00",
-      "resumen": "",
-      "id": "e2809802b17df1b4"
-    },
-    {
       "titulo": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
       "url": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
       "fuente": "Xataka",
@@ -92,85 +200,13 @@
       "id": "30b4464aed7c3d3b"
     },
     {
-      "titulo": "Hertie School 2027: becas para estudiar una maestría en Alemania",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTdQYWVCUDNMVi1OMW9GOTBvT2h2andHaFhYMXhyZTdKeFBmOEVjc05Mc2E2cHBLblAwMnR3WlhXaC1ScExBWHg2U2JRRWg5YTNtejE5dnpjUm9KRnlRNzJTaFJnOTlJUmR5RllYS1VwX2NNbkdqZ2hHeTV1YnNIRVQyMzZDbUFRQWhCNWFQWnl5NEpRcWFER0psMmNFdVdYWWNrYUJn?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T16:48:10+00:00",
-      "resumen": "",
-      "id": "63d79015363a9b87"
-    },
-    {
-      "titulo": "Este walkie-talkie funciona por WiFi para que los niños hablen sin móvil ni tarjeta SIM",
-      "url": "https://www.xataka.com/seleccion/este-walkie-talkie-funciona-wifi-ninos-hablen-movil-tarjeta-sim",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-04T16:46:19+00:00",
-      "resumen": "Durante la campaña navideña, el primer teléfono móvil suele colarse en muchas cartas de niños que aún no tienen edad para gestionar el acceso libre a internet o redes sociales. Entre un juguete tradicional sin utilidad real y un smartphone con control parental, empiezan a ganar t",
-      "id": "22e14596a3300e1f"
-    },
-    {
-      "titulo": "De las universidades a distancia a las universidades inteligentes: Claudio Rama",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0R6YldMMUtPQ0pqMUdtWEFkaHBsZDRqMUV2ZC0zZUVxbFl0TG5jVkNKeGFsZHJGOVVrTjZIcnRjNUJ1NG1pc1lmbTR3Q21heTYtaXZSZGRuelFkQVdkejV2Mi02ZEc4bzROanZmRVJINmVNd0x0SXpZcEVwcHg0RFp2SDM1SGdZYVV1cWIyVHlRa0ljbHZvVmg0Vm5qajd6VWxudTAzTDMxTXpvMDdr?oc=5",
-      "fuente": "El Observatorio de la Universidad Colombiana",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T16:36:41+00:00",
-      "resumen": "",
-      "id": "37188ea2b23b29e1"
-    },
-    {
-      "titulo": "Así son televisores con tecnología SQD-Mini LED, 'smartphones' con NXTPAPER y más en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS292T05Dd21rczBNSVlqNTdHN3B0cUlwR2ZrRHVNS01hVmdRSldFalVyV1pKN2JCZDZZc2dSWlBKY1VQZmF6ZzdnOWlyaVdTbWVDQjc2cUpFWVlDYTZManRfeU1XVXU3YjlpSnU3TGIxLUUzdUFxeU1YSnNvME5uclRoMjI1SENRcXpxdTdvRHlGZlFYWHBfSnR5czF4bTdEUzhXby05LXdCVWFOcXU0a9IBtgFBVV95cUxORFhpOVlUWTV5eWFFa25QZGJhWlpFbmZsZ0VJY0J4cnFkaEJzcmdCQ0hVVGc1d0RXUnZCT0tyUFhuU0pqU3ZfWk5zNWFxMXNIVFdNZEFYTzhVN2taZ1ZFV0NfdTE1T3dLeXhDaEZoMGRQRlFjS3NMd1NUaVVYc3FUUnhyVWFUQzhvRkh3X1FWTUU2OVJvV1Fod0t4QjBuQTFRb1ZUOVAwalhrblB2TGJST1ByeTRCZw?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-04T16:01:49+00:00",
-      "resumen": "",
-      "id": "91fb1075db74323a"
-    },
-    {
-      "titulo": "Grupo Argos, Eafit, EIA y CES entregaron becas de pregrado a jóvenes de Antioquia con Generación A",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaXZ2b3Baa3I1UW9YX0hfSkFCaTlsQ2VhRGlIdC16d1VwTmVHUHJ0VlozX0lUcXdGeGdUd2taSGhMSGFaUERrTFB0SWdLbzJLa04tMk1PeG5yZm9JUWRpLXo4UXdNekVBSUVMckluUm5JVzlHWFp6M1NZOUJiaW5xUXI3YWp1QndwckNyWkU5cEpvc0NSTU9Yb3d6ZTNiOTRnQzV0enlPcVg1U3ZmeGJWSG1la1BRWXZsR3NTcFI3bVk2WFpyYVA40gHMAUFVX3lxTE1ueVRLZUVVSi1vd1VpM1NXODhmMFhORHhEbFdHS3ZGbDg3RlVVa1Nmc0NwbTBCOE11dGpiQVUyNUwxbzhEdmQtOFc5cGpCYWI2eVJTOGcyaTFyYmdHTV9CVUZBT29zS0YwNXl2YlFRbWhxaVBBcmUzWjVLYlI1eVp2QlV6MG1yX3N4QUI3c2tQeGpEU3lzYUlzeFQ1ZUYtSzZ5QTgyUGU1M2steFVESlJOVlhLellqSXQyelpIV2dwZUtNN1ByLWx6WkdWNg?oc=5",
-      "fuente": "Valora Analitik",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T16:00:00+00:00",
-      "resumen": "",
-      "id": "cfea6ce6b347ba8d"
-    },
-    {
-      "titulo": "¿Se acaba la Matrícula Cero? Así funcionará Matrícula FIRME, el nuevo modelo para estudiar en universidades públicas",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUjZNaU1MdDNGQmxEY3AzYkZ4ZWhPNWdNdk10RkhEUGhDa0JuUXBDdTQ3NEk2RmJ1NlBQRHZXY2FDMDduRkFBYnROcjRod0c5TGIzdXV0aUhpNkVQMzlwcjlYOVFxeW1feGpKcF9TUWZtdW5halFEZEhtU20xa09CZlB1LXpvRW1IcVdnckZWaXNueVJ4Y05iYllsbE5IckZtRGpVMzd3UGFRVlpPN1dKbi0zV0Z0NGxrdjg5MWFrdFk1bkVMVTc1MHZKc01rUXF4cWFNM3pPOUZ3MjV3SlhLaG05VlV2dmNkVjMzYjlweG9iUQ?oc=5",
-      "fuente": "Publimetro Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T15:40:13+00:00",
-      "resumen": "",
-      "id": "e4876780508841ed"
-    },
-    {
-      "titulo": "Colombia entra en convocatoria mundial de 100 becas Medtronic: estudiantes podrán recibir hasta US$10.000 para estudios en tecnología de salud",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRm1wRVRlRDA3WlZYNzRNTzhSTzZjUGhkZkJlYlRFS09keW0xX2xjV3JTVG1yemt5RlhTMHpoTWdVcnlieFE2Y1M1X2Y1cFF5MHlLYmxTLU10RFAyZXJjNGJYQU9FSVZsNFp0Zk8zaVRBY1B6MkhaQ1FOOGI3THlvRVRvcFgzMlZZVXd3WmFRRU1uYnpENXYzcGpyZm5UQkR1VjBDR083czNnMmtQVGstNHFuLWdSUUhxT1pTal9VWmN2RUpBYjB3dmN4cXktVGdKOWNCeFdGMy1WbjRnZWxIS0hTaU9yRUxNSGdSRjFNWlE3Y3dZVmNR0gH8AUFVX3lxTE1jU3hxX1ltYmJ5S1FKQm1UNWJQcjROcFYtU1VKYkdhdE9yNjVYLWpURkNrdFNaMlBUT0pOSHRQemc2dlMxeGFEZ2tUQ0lVRUtQOHgtLWlrSDJFVDcyZ0p5a0RmQjc1b2dEOVg5N3ZEcTd2VEpzbERpb0hTdlFSQzJOTEZhSmp6cGF4V3pXajBIUmxjSnZBMWNyQzBLcGpNcUJIMkQ5MDZSZ1ZQMVVVZlRqY0s1YjhlNloxVF9XTmNVeG1ybXoxWFI1SHZveFhnckdzUTRJWm1URjRNWVRmaGxqVlp3WWREeXlLVjBON3B0TU9vZmJwOGIwdGdUTQ?oc=5",
-      "fuente": "río noticias",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-04T14:22:13+00:00",
-      "resumen": "",
-      "id": "3499bb9d3f83ab46"
-    },
-    {
-      "titulo": "ICETEX recibe proyectos de desarrollo rural en cinco departamentos",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX2dQdnZUZHRKeXVSQ2dMMmY3OVpaM3R3QklmTDhPU2RYaFVRTjgyZzBqYnFhblBCVjZnWnFtbU1UT0JIekRDeGV1bjVwUFdmUEdxQUFYMk52a2xUZEFFTThzVXBId0FoS0xuOWRMLWlSY3lfVWdQdktsMjRFNmt5YzVGcWtkUl9OQjdHa25FdmtNQ2lXRXpkNTlaRHQzYXFqVW9yaEVsLUFZLWM?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T13:51:44+00:00",
-      "resumen": "",
-      "id": "cdd00fe534039280"
-    },
-    {
-      "titulo": "El Banco de Inglaterra pidió prepararse ante la amenaza de la computación cuántica contra la ciberseguridad",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTzJ5Z1J1dDB6YkhseWN4cXNYcEl5UzdaVlExRURFMzNScFlZMmtjUUdpV0x3SlJBeHowbzY5QUZuTXhqeW1QRTdtWDltN2MxT2tUS2NDNzZQSDJtcElBOTBLRW50RzUyaTB3cWhrR2R0bExreDZEQ0R5MHA2SGVHMDA0YWd1bU1UWHdtMDBjbWZtdkRnTUNqaGJ5RTYtUWJvYmJLUTlqanBfNWhhTXhOeHZtRHJwSEx6bnNZeFFRNFYxa09TZzNqVVNXeXBOaUhsc19IU01UcXVLUGVndHdwTVZ0RdIB_gFBVV95cUxNR2pOOE4wdnZ3RXBhYzBadC1jVzNtUDVXWDhhZTBlYTM5V2tXTjdSQ2RlME04T0pySGlCel9Kai1yVmFCcHlaajBEb0V0N2Y4Z3ZYR2p2TlctSFgwZHlvYjlJcVd1VzdxMEQ2V3ljTG5NM2p6WVVTaTVCdUVNUTlvLVprWGxNazFyd3ZqRzlkU0g4cTJjR0ZFcGNlaG4teWdTVGNQbktJWFVMYzJoNmxUd1lOb3RPZE9IX2Rsa0MtcUdidFhYWXpZZC1kYk9kQ1JxOW5kU0hwZDJHOFgwVDZTbHZVeHoxSG5CZllGYUx0R0llNUQ3OWdibkFWNHd0UQ?oc=5",
-      "fuente": "Infobae",
+      "titulo": "Centros de datos en Colombia: inversión de EE. UU.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanB0dG9qdlpMY2JBVktHM1dwZWxaRG1kOERrcUpIQS1lU1ZTOG5TMEw5b0FpRGh4dUV5eVQ1SEZPSVRXNU5sOHV6WVBMc1Z0QVh1TnhaU3dJT3B4cVRfVjM0UUFseEdTN004MWNBMWl2d2MwaU50M2dyOHg4aEJoOTdQTQ?oc=5",
+      "fuente": "Impacto TIC",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-04T13:23:00+00:00",
+      "fecha": "2026-12-04T16:05:00+00:00",
       "resumen": "",
-      "id": "782a6b1177d5591e"
+      "id": "546431981e966955"
     },
     {
       "titulo": "Reforma tributaria de Colombia: IVA del 19% a la nube",
@@ -180,33 +216,6 @@
       "fecha": "2026-12-04T13:06:49+00:00",
       "resumen": "",
       "id": "b2bff7b1e9f09db4"
-    },
-    {
-      "titulo": "Back Market liquida este MacBook Pro por 672 euros, con garantía de dos años y devolución hasta el 31 de enero",
-      "url": "https://www.xataka.com/seleccion/back-market-liquida-este-macbook-pro-672-euros-garantia-dos-anos-devolucion-31-enero",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-04T13:03:19+00:00",
-      "resumen": "Han pasado unos meses desde que Apple subió el precio de los MacBook y desde entonces las ofertas han escaseado. Por ello, viene bien mirar con buen ojo a los reacondicionados de tiendas como Back Market, ya que suelen tener precios bastante atractivos. El MacBook Pro M1 es un bu",
-      "id": "d50abb3b584ec8b2"
-    },
-    {
-      "titulo": "Esta Navidad, 18 jóvenes cumplieron el sueño de acceder a la educación superior gracias a Generación A, el fondo educativo de Grupo Argos y las universidades EIA, EAFIT y CES",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRTRKeDJSdXlNWDc3aGRfT3NHc3ZsNTNKNmdTQWZsbGRQR2Ftb2dfZVpFNnk0MzFwOXJxM1BKVW5ETnFBMUFVamdmcjFDMGxfMXkwUDl5Y3lDV2t6cFFKRkZwaWFQYkdtS2tYTkE5M3pFeEtINW5FWmhodTdLUkEzZXd6NXBqVGIwVEp5R2cxTTB3Z1ZQSWx0Mk1kempHaXliRHJ5Y1kzbVp3N1R0UGdRdzJSS1lWQUJDZ0RnSFFWY0ZSUjdHNmZ0OGIxMExvRWh3YVBmUFpldVRHUlVhM3liNTBReDBVRlQxRkxxTGZHUVBhM2FoMGladEtNWkpibVlQRDdDbHV5dkEyZlo3RUFNUnFGWV9RRk1sYXpRR19TUFZFVmd3TUV5SWRtM09CVUxlYWc?oc=5",
-      "fuente": "Grupo Argos",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T04:43:14+00:00",
-      "resumen": "",
-      "id": "cd6415ffee5453cc"
-    },
-    {
-      "titulo": "El PIB de la educación crece 4,8 %, pero se reducirá la población joven",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNEhNUEdVQ0VsZGJSRmN6VUYwaDF1ckY4bG5ZWVJHY2oxSFJxeDhkLUo0b1dXd0NMeDBiUFRBeE9PRXNnRGtpQ1FpMlJZYnF6Z2Y2VW9rSWRYX0l4ZFFxaDljOHNuNVpMT2U0VmRObEJfaXR1cHAtNkdpN1Njck1PbXF4WjV1WDB3cU93UE9lUDM0SzNRVlNnUUZLQk5OektUQlpqVldyNWktOFk?oc=5",
-      "fuente": "Diario del Cauca",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T03:15:32+00:00",
-      "resumen": "",
-      "id": "f6a22e58df4ada95"
     },
     {
       "titulo": "Tigo Movistar presenta caída masiva en Colombia: usuarios reportan fallas en internet y datos móviles",
