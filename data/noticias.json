@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T14:01:56-05:00",
+  "actualizado": "2026-12-05T18:57:05-05:00",
   "ventana_horas": 48,
   "total": 20,
   "categorias": [
@@ -17,14 +17,14 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 4
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 51
+      "items": 53
     },
     {
       "fuente": "Xataka",
@@ -42,18 +42,63 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 6
+      "items": 5
     }
   ],
   "noticias": [
     {
+      "titulo": "La IA creará 19 millones de empleos y eliminará 18 millones hacia 2032, según el WEF",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPenRHYkJGY3JZYlFVc0Z2YUJWZU56amNlTFF0Zk5KOU8tWEZrN3dndExETnRneFNaOFlXdFFDZDRkaEQ3c2NHLTB5OS1NNGlyMEd4c3FDZDBRakpzbU0zbllpVFJFWW4xNjRsZl9EeGVkQkp6WUV3VlB6UzBlMmRIM01JcWxVY2lvMXFQTUo5MEwxTG9vMldGaF9xaXd3aUljVlJ6T2h2dXhwSktHN1ktSkxtd3NBczdDa0dF?oc=5",
+      "fuente": "diariodelsur.com.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-05T23:07:01+00:00",
+      "resumen": "",
+      "id": "17a8899b597d05dd"
+    },
+    {
+      "titulo": "Universidad de Antioquia ocupó el segundo lugar entre las instituciones con mayor investigación en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQnpuZHZJNExXa3RqSTd5RGh4a1BvS3hJQzFjcExqYlpRc2RqaC1yTnQzY0FTQW9NMXp5cDNvV0NFWms5d2ZZTVhYdlI5T29TNC02U1JIMm1lY1UxNmdka3UybTBzLWlmeW9Pek83ZHQ1VFZyTkJKV0plck4xQ3pSbERBcU9vbFo5TmZBc0J5U3lvRUVJODR6QkdnZmVMd2pySWtrRlVEZF9vV2xiakxUNEIxbGdlY09uT1RBRlo4YV91Y2VjNkJydWdWeE44UGRTUnA5bFc4QWF1QQ?oc=5",
+      "fuente": "IFM Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-05T22:30:00+00:00",
+      "resumen": "",
+      "id": "56418e197338e3da"
+    },
+    {
+      "titulo": "Matrícula FIRME reemplazará a Matrícula Cero: qué cambia para los estudiantes de universidades públicas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLU15YVprb245QU1Db21RSERXUHllNjAyZ3BlTUpXczVoRVVuZ0Z5Y1pnVHVEamZ1ZWNGY3hFcVF6REM3VEhUcTI0YzVFbVF4dDZobU5KbjdRc1RqOGdNc3R3SkEzc2JwVDhscFdGVVJNQW5MSlJTQjZ6Z0pmRTJCZGt1X3EzU2syaGsycEp5TjFLYWNoeExpMWlQRDRveWtVQ0lRQ2s2Sk5ES3k5RWV0cDdVUTNhaGdPVWI5SVgxZlQyT0FUNkhjZG5ydUV1aG5acWlkMzltcTE3b1p5TjJfeFJGYlY?oc=5",
+      "fuente": "Vanguardia",
+      "categoria": "Educación",
+      "fecha": "2026-12-05T22:10:00+00:00",
+      "resumen": "",
+      "id": "ddf4411489892b2c"
+    },
+    {
+      "titulo": "La inteligencia artificial revive la historia de Ernesto Cortissoz",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPazBnRWJyZWhQbEw3QVRPeUlsVWNFMUdwZUZIUnJlRHYtcnhzTWMyOFduaG1JVjlpQklzNE1Rd0UzZjZvQUV3RFk2NEh4MWlaTWVCV0kwYW9nUGo5ci1pbXl5UGNIb1VoMFd3ak5VMUdQY2t5TV9iLUEwX3F6Z0tIbGxkLUZuUVNnYVFsTkk5MEFPZm0tdUU0UG5GZ0t0TXoteWdDWHhQdm9palJWSldUaDg4Ykk0WjBCLUZQMWFMU2JHRjVPU1I0dXBmZk0?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-05T21:59:54+00:00",
+      "resumen": "",
+      "id": "3664d0aba64af6d2"
+    },
+    {
+      "titulo": "Ministerio de Educación reconoce a estudiantes, instituciones y proyectos destacados en evento nacional realizado en Barranquilla",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbVdXUFpvZXZtTFdmQW5tWGdSTml3aEEwbWlSaXJ6ODlNaWJISWxndUUzMkYxeTFHX1NSbHhVekhFWnZ0bUxFRk9YV3ZNbndMU3BWU19jTFRva0lWbDIwTmxxNVV5bEpVOUJfcTB4aU5YM2pTRG9maE9YZTB5ZkZianNTcm13QmpweVlFblNKM3ZEdDJSaldJU0RsV1ZkcVZxcjJ6cm1uWXI3UHdJR3lWZ2Y0ZjRuZ1UwWXhvVlc0ZnJrWERFanZzV19NellhQXZNdkJybDhHUjZUZWlGeG5Z0gHfAUFVX3lxTE9tV1dQWm9ldm1MV2ZBbm1YZ1JOaXdoQTBtaVJpcno4OU1pYkhJbGd1RTMyRjF5MUdfU1JseFV6SEVadnRtTEVGT1hXdk1ud0xTcFZTX2NMVG9rSVZsMjBObHE1VXlsSlU5Ql9xMHhpTlgzalNEb2ZoT1hlMHlmRmJqc1NybXdCanB5WUVuU0ozdkR0MlJqV0lTRGxXVmRxVnFyMnpybW5ZcjdQd0lHeVZnZjRmNG5nVTBZeG9WVzRmcmtYREVqdnNXX016WWFBdk12QnJsOEdSNlRlaUZ4blk?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Educación",
+      "fecha": "2026-12-05T19:45:45+00:00",
+      "resumen": "",
+      "id": "49b951efde4462b2"
+    },
+    {
       "titulo": "Estos son los estudiantes, colegios y universidades que destacó Mineducación en 2026",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjFES3VUMHlCOFJxeW1nR0Rxc1BNYlFMcVJiQkozSUZsWEN5M3pxdktfNEQ0YkFJLVh4TGFXQnhSN21CWFZEWHlJV1NCUWxNWW5LaTVQSFk4b1dIUVFrXzc5ZC00dDl0Q05YaGpsNHFZS1VPUHp0YUN2VVNhNXVaVy1LcWM0Umk2YzVIVkpZTDZaRnJ5WnBQSFpfTEdpRThRemxsOUp3MTg3VnV2ODVMZDdoazR0ZEZKeXRIZG4xMUPSAdQBQVVfeXFMUHhSdWZ1aTZOMmIzOWRQeGFzYWt5am9mWVVmNWpGM2hlMkZfOXFkRDlIeXNwS2Z4MGdRa09UbDZJb3NYaVItT0EtcS14SzBDM08tTzJOMGhmSEgxZmlkS25ITS01Vy0xY0IwdEZUNmJyT0pDNnBwd25GakFrbHFkVU41MTV2TjlGWXcwT2o2WV9xb20tSy1uaG1GYmNkV2hWNW5ZbjFwSk9RZDBuMTkxcXBVM2NyNm1fQ2hOMzF5RW9Bc0ZiTjhpckxFTXRzUjBiX1BiZGI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFJ1ZnVpNk4yYjM5ZFB4YXNha3lqb2ZZVWY1akYzaGUyRl85cWREOUh5c3BLZngwZ1FrT1RsNklvc1hpUi1PQS1xLXhLMEMzTy1PMk4waGZISDFmaWRLbkhNLTVXLTFjQjB0RlQ2YnJPSkM2cHB3bkZqQWtscWRVTjUxNXZOOUZZdzBPajZZX3FvbS1LLW5obUZiY2RXaFY1blluMXBKT1FkMG4xOTFxcFUzY3I2bV9DaE4zMXlFb0FzRmJOOGlyTEVNdHNSMGJfUGJkYtIB1AFBVV95cUxQeFJ1ZnVpNk4yYjM5ZFB4YXNha3lqb2ZZVWY1akYzaGUyRl85cWREOUh5c3BLZngwZ1FrT1RsNklvc1hpUi1PQS1xLXhLMEMzTy1PMk4waGZISDFmaWRLbkhNLTVXLTFjQjB0RlQ2YnJPSkM2cHB3bkZqQWtscWRVTjUxNXZOOUZZdzBPajZZX3FvbS1LLW5obUZiY2RXaFY1blluMXBKT1FkMG4xOTFxcFUzY3I2bV9DaE4zMXlFb0FzRmJOOGlyTEVNdHNSMGJfUGJkYg?oc=5",
       "fuente": "El Espectador",
       "categoria": "Educación",
       "fecha": "2026-12-05T18:36:46+00:00",
       "resumen": "",
-      "id": "98888069755b3fba"
+      "id": "39b69041c1ea4125"
     },
     {
       "titulo": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
@@ -74,13 +119,40 @@
       "id": "7849255287a223a2"
     },
     {
+      "titulo": "Entre tecnología, recreación y prevención: las apuestas por la niñez en los santanderes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanJObFVzWEdtVUh0eWRTejRwdEt4NzhUa2NxbzRpWXFYd3k3MEdfVFNEMXNXcTExWkIyLU1taUJwNDExc3h5aV9RMnNBYm1PTDhkSXFOSVdrZF9hUmVmRENSRHBkaVJrTklpMVlIZUNHZWRaYloyTWFfRXpYdFYwbG1zOWJlVjlvajVEZmJrR3Q4Wm5xRFcwQ2IyeHhwdFptdkdiZ3NVSHRMQjk0b0pkYkgxSQ?oc=5",
+      "fuente": "La Opinión Cúcuta",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-05T15:12:25+00:00",
+      "resumen": "",
+      "id": "e5ff864941060abe"
+    },
+    {
+      "titulo": "HONOR Robot Phone: ¿cuándo llega a Colombia y cuál será su precio?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlJlczlWS2FVSTFqVkk0V0tydGFfQVp0aXNiXzNOOFFtZ1ZvYzlWcUVtZ1JpQjZWeGdqU2ZPWk5TNGpVaXowa3VfOThBZEUtcklvNHJ2alNCcmx6NGhFb3ZHcE40RkN6a3NlZWpCVXZXcEdBd1dBa05IZGxWYjY2eHdEc3RRUHFQeFRGSEVFZ2NWTTZvVXV5NWt6djhfUQ?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-05T14:49:27+00:00",
+      "resumen": "",
+      "id": "89389974f547aac2"
+    },
+    {
       "titulo": "Educación superior en 2027: más allá de la cobertura, el reto es la pertinencia",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSkRPeS05XzhPNW9pR08zOE5CUEt2a2Y0bXFYcE5CNTFaSU82SlZVSHk3RXRJYkh0UWlIanNLV09RRzgyeTNEdTJnX0xxRUY1bFM5cF9YWk11bDRmdnJJeFhGUEREcEV1ZWtrTDI3RUUtNmJpLXZfYzFKOTF6UkZ0RjdJaVNjQ2drNUNDMVlRaHVQd2JTX3hPWFA5M205LTVyUDRNTDZwVmpDUE03VHcxMVJjeWZ1ckllWTd6UXl5WmZ0UE1IbElvY192QklSejAyUmtWZWp2MldYUGRsZ2U0dFp6bGnSAeQBQVVfeXFMT0pET3ktOV84TzVvaUdPMzhOQlBLdmtmNG1xWHBOQjUxWklPNkpWVUh5N0V0SWJIdFFpSGpzS1dPUUc4MnkzRHUyZ19McUVGNWxTOXBfWFpNdWw0ZnZySXhYRlBERHBFdWVra0wyN0VFLTZiaS12X2MxSjkxelJGdEY3SWlTY0NnazVDQzFZUWh1UHdiU194T1hQOTNtOS01clA0TUw2cFZqQ1BNN1R3MTFSY3lmdXJJZVk3elF5eVpmdFBNSGxJb2NfdkJJUnowMlJrVmVqdjJXWFBkbGdlNHRaemxp?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYkJSS2FIcUdOUUNOZjFvbTBUTXdQYUdfR3BNd3ZFUjFlLUdVaXB0MU80bF9zaWFIT29uTU5MQ3hjeUhkXy1YN2hLNC1TWTFlNVRNdXM4V19Xay1XM0NWakNfZmwtdlI2dVFuaHhtVk13UXp1NzUxb2FBZlJuU1FQOXc0b0dpSUp0ekROdzlCNGttc1hOVFhYX09ZbnhpU3dpOGR3Z1d4ZVFiajV0eDdMZWIwNGpWcWp1Z2lpQm9faG15QVlVTGtZQ0VVbXZ2WXJGQ0thU0FSUHhNclVXR1NyMDBTY2zSAeQBQVVfeXFMT0pET3ktOV84TzVvaUdPMzhOQlBLdmtmNG1xWHBOQjUxWklPNkpWVUh5N0V0SWJIdFFpSGpzS1dPUUc4MnkzRHUyZ19McUVGNWxTOXBfWFpNdWw0ZnZySXhYRlBERHBFdWVra0wyN0VFLTZiaS12X2MxSjkxelJGdEY3SWlTY0NnazVDQzFZUWh1UHdiU194T1hQOTNtOS01clA0TUw2cFZqQ1BNN1R3MTFSY3lmdXJJZVk3elF5eVpmdFBNSGxJb2NfdkJJUnowMlJrVmVqdjJXWFBkbGdlNHRaemxp?oc=5",
       "fuente": "Noticias RCN",
       "categoria": "Educación",
       "fecha": "2026-12-05T14:46:31+00:00",
       "resumen": "",
-      "id": "133dd96d2c50e073"
+      "id": "c4a54d10c9d3b4bf"
+    },
+    {
+      "titulo": "Cartagena busca un turismo más seguro en el Gran Malecón del Mar; así funciona su nueva tecnología con 25 puntos inteligentes",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQnliOHF3THBDMm51ZlZNWTVzbzVUbS1PWGZ6U3o3OVZPdXhjaGNRdF9EN3g2NHVicXRxalhibWRhRWIxRlpQY2N3TFVadF9TZVY1ajRrVVdDU1huOGdIZmpXYU8xVHFFa0E1V1Vzb3lJVnRkSll4Y1N2MG9WYUlxbkhVZmlpdVJyQ21kNXVCS1FYaG5ZbWxzWmRsYTAwdUgxZE1iRkhRUWtpQ3JJamo2cmJlcE02QjZkdllCN00xSGNyYUYyUEY4Ym5Sb0tReS1ZVUw5MFlkVERCdDZtQjdfeERCWnVZNExBdWpuSGEwQTdZR0RnXzQxd0RTOTU0S3RYMDF4MXpMdnNWRkHSAZACQVVfeXFMUGQtQ3huSUFWalJ6NDVGeExoWk5oSnBCcTUzeXVmNVZldzRXbFg5YzJLWGVkNHNfZzNXMjJOdjdGVmJOejNsWWlKc3RFY2RyTWpqQ1VwOHRhaGRWV21xQzRfREVsR1ZpZkVZMVVyUi1aMGFtQ1BhUGRqUmxmZTk3UlJpc05uQXFUaWgxZGEzMGluMm5uc1FzM1JLeUMyTHJRT3lmR0lVNURSRWtoOTI5alhPUHVUSE5BMW5kSzR6NWxJRGczYVFmd0cxdWp0MVJmY2hDaU5lUUZZTXoxUnJhWGRLSVUydXFHRmVoUXlUbGJqY2VuUDVuVmNMN0JfSlI0ZlJKNVJhMDhpM2xRRlFScWs?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-05T14:03:45+00:00",
+      "resumen": "",
+      "id": "43161cfe6e63fa21"
     },
     {
       "titulo": "Matrícula Firme: Gobierno anuncia cambios en la política de gratuidad de la educación superior - El Diario",
@@ -110,33 +182,6 @@
       "id": "fe3edeee85140cb4"
     },
     {
-      "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
-      "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-05T11:00:26+00:00",
-      "resumen": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los riesgos de la inteligencia artificial es Bill Gates. Ya no es ta",
-      "id": "22347ce3056662d9"
-    },
-    {
-      "titulo": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
-      "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-05T10:00:00+00:00",
-      "resumen": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias medidas para hacerle frente en ese difícil equilibrio (a veces, c",
-      "id": "404e0935cfce0c5a"
-    },
-    {
-      "titulo": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
-      "url": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-05T09:00:26+00:00",
-      "resumen": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT, Gemini o Google, pero hay una larga lista de países que la usan m",
-      "id": "da5a7347391c4f51"
-    },
-    {
       "titulo": "Madrid prorroga la circulación de los coches sin etiqueta por la capital: \"Cumplirá por quinto año consecutivo con Europa\"",
       "url": "https://www.xataka.com/movilidad/madrid-prorroga-circulacion-coches-etiqueta-capital-cumplira-quinto-ano-consecutivo-europa",
       "fuente": "Xataka",
@@ -144,15 +189,6 @@
       "fecha": "2026-12-05T08:01:00+00:00",
       "resumen": "Otro año más y ya son cinco los años en los que Madrid cumple con el límite europeo de dióxido de nitrógeno de 40 microgramos por metro cúbico (µg/m³), según su previsión. El ayuntamiento de la capital española ha informado de los datos recopilados relativos a la calidad del aire",
       "id": "3e120d375d32c46a"
-    },
-    {
-      "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
-      "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-05T07:00:25+00:00",
-      "resumen": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía previsto, según cuentan desde The Information. Qué está pasan",
-      "id": "888df718882f8888"
     },
     {
       "titulo": "Cambiará la Matrícula Cero en Colombia: Así funciona el programa Matrícula FIRME",
@@ -164,24 +200,6 @@
       "id": "dcdff797fc726608"
     },
     {
-      "titulo": "Audio de presunta rehén sobre toma en el Éxito de Cartagena es falso: fue creado con inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYV9HbXN6Q1pxUms2LTZ6QlZPR042RmNoLURob2pQdUV3R3gyVnBFcFE0amFoaFRRZElhanZ6OERHN1dxVi16Nk0zZ1g1N3VFQ3JvNlBia0RtRUhmbXZlOS1xU3NUZjZaQm42aGxYUXpsRW5NVWw1UkJ1VG1LTWJFTDRFVmV3UnVBcXRrMDVISWxFTkxCX3VILXg4ZXBTSlV2X3hNUllTbmZrcHRzZGFCMC1IVHFrcnpqYW9RZWtXcElvb2pKdW43a0lNa3JmX0JXanEzVjZVNG00V040aUZsRlFtZmliWVh2?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-05T02:52:46+00:00",
-      "resumen": "",
-      "id": "919514a6d32a37cb"
-    },
-    {
-      "titulo": "Gobierno anunció la creación de ‘Matrícula Firme’ para reemplazar ‘Matrícula Cero’: hay opiniones divididas",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGdremVVN0kybkN3WVAtaXNMWlR0UGhyMzdKMFd2OVJVVEJYSDhjd1NrY2s5X24xb3RmZWQ5dVV6dlJjLXhRMFBfSDB6NkdzNnVOS3h5OEpvNzEtMHpDV3dGOHV0bER2a3dLLW53NnhrZGNxVHFUZklfdmdKWWZtWnVjTFQ0TVpoTklkUW5MaWRBaE5wZlZtcmh1ZVBTSTMxd3FWUDNmcGRmYlN3c3NEZlItLWx2a3JSaEtIN0dLblBIYmppSTAtOV9CdVJadEhPQ29kY0Mxd0JnWVJnNVZ3YdIB-wFBVV95cUxPX0xpNUNuSUgyaktvckV4d1RlTlFhZjdqU01uZWpVN19oc1JGb2dMMzlNeGk1QlhvT2dObHNNbHJ6Mm1UMWFMTkFpMGxyUW1LVUR2SmZuNlVjTi1Pb21ISldGR0kycXhzUUR6N1lPSzdPM29jb3kxUjNZZnQyN1JuSkFBYUxISzUtamZPWGU4dFJTNWVhb1VVSDlaelJBRXNLU3g5R09MRWxUaGdFZ3dCaUJuNFZaUWlEY0h1MWo3clNCQjVJMHhQT3RDM0JzZ2F1NEVZejNBRE1KNjdIM2xjUV95ZWw1SVlVRTFDQndpdkdpOHMwM2ZFMTNsQQ?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-05T02:15:00+00:00",
-      "resumen": "",
-      "id": "d039f5fe744faf02"
-    },
-    {
       "titulo": "Ingeniería de Sistemas de la UdeA renueva su acreditación en alta calidad por ocho años más",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPajZxSTQxU2xpMzJweTBHZ2Jrc01pRXlBYmpFSkhLRmRSWlR0S0MyWW90MTA4WXpqeDJDRmtBWlRFOUpQY3l5MEt0YmVDTF9iNW9lZU95MFNOY1ZPSDBBVVVuQ05yVmhtY1ZlNG9wcnZWVHdUY2F3V3lleUVlZFg5YnZnMy05ZUFsNVhDNTVyWnpUR0NTQi04R0MtUDM0b0NBVmZISEkwVGYyb1R0czh6RDIzeEVNX3otWDg3dnVyZEVETE5ObUpJZFpPYzc1OGtCMGZlM0hXNTVZMmZpSG5RMmY2a0NPMnY5TksxZElwdTZ5bUFETU9leDFJSWlRdnkxMTZtNGZPM0lGMk9Gck9sQmxkb3ZTb2FyRHZESGFzNWVtS1NPMlZSQXllUnl5anBWdHVIcTRnREM1SnZDdmtUemJhNnNWbFdrWHBnMmtnWkQ?oc=5",
       "fuente": "Universidad de Antioquia",
@@ -189,24 +207,6 @@
       "fecha": "2026-12-04T23:27:54+00:00",
       "resumen": "",
       "id": "a0282317abf15a0b"
-    },
-    {
-      "titulo": "MinEducación destaca el potencial educativo de la región Car",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMkVnVHNrd0o5QkFmck1lMXVRY01vV2xWZFVxbXI3bTlsZFRjRzlxNzgxUmlDZk1hSGZtWm1IQXlxTkppd2p1QjNDb0toUUx4Y3h3LTBseUREbEsyWklWSU0tZVIwVklKdlJTd2FfUTRqX3I5YVJJdWxOQ3UwSFE3clF5aWRPRDc4ZUh0ZWI0WXp1S2N5WWlMUm1lR0F3anpo?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T22:53:29+00:00",
-      "resumen": "",
-      "id": "ec19a96eb9969c1d"
-    },
-    {
-      "titulo": "Matrícula FIRME: las universidades públicas que podrían entrar al nuevo modelo de gratuidad",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3NjNU1WOXoxR1ZTZ1RfTWd4aGxhdGpfVnpiWS1fUTB2RmxPV0pFdmNfc1U2amtBcGFYWGJHWVM4aUtOQU51emh4aGtJX1BTWGd0aWhXdzJjN0pocVVSWkgyN3FDMHZMcnRrTzhaREp1Znc5ZXkzY1ZiaGZ5cDhNSUViX1RSSGlRM3c?oc=5",
-      "fuente": "Minuto30",
-      "categoria": "Educación",
-      "fecha": "2026-12-04T21:52:47+00:00",
-      "resumen": "",
-      "id": "3743839dd4e21929"
     },
     {
       "titulo": "Centros de datos en Colombia: inversión de EE. UU.",
