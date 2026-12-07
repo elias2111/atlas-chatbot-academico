@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-06T14:00:28-05:00",
+  "actualizado": "2026-12-06T19:02:20-05:00",
   "ventana_horas": 48,
-  "total": 19,
+  "total": 18,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,13 +12,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 5
+      "items": 4
     },
     {
       "fuente": "Google Noticias",
@@ -36,16 +36,61 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 48
+      "items": 47
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 8
+      "items": 6
     }
   ],
   "noticias": [
+    {
+      "titulo": "Ministerio de Educación y familia Santo Domingo cambian el destino de miles de estudiantes: Sellan histórica alianza",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMlNzcEV6MkNoWWc3Vld4MDl2NlJUakZ6Y21XcnZYbDV4TFlSU3JKck9idEtxZElCWnY3QnRkWXJIUkxjWlJNeVNyX21VU0Y5Q2VZdkp4eEdqM1lnODU5MVU1Mlc2cFFYNXNyXzZhWU5VZmhKVGpBTEZwX3ZRTnBRRFE0aVhfUzJzZjhFRjAySVBiUkpfZVZTTDBSb3BhSEhLLWFFbkRqSWd4Z0RFNWtGWmRHb2FfZURwOGVxS1dUR0dMTmhoYkVYX2dZUkpuZVNKNFBhYnJVLUh6aVRVaDNrOHdJS1dzX1NBUFE3LTJDS3IyMkFaTDdQag?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-06T23:14:24+00:00",
+      "resumen": "",
+      "id": "d8b0c94f5374ebc9"
+    },
+    {
+      "titulo": "YouTube evalúa desmonetizar canciones generadas íntegramente con inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnpydDdhZjNHUzN0dUJXNUFzT2NvZlM1SEVGVnRRY1JMNWM0TzdXRmJQMzloWUs5OVhhUmE1SFNRR3pveWcxcERlNTFPYjNLMzRYR1pMSUNoZ1BVUGxfOTNZSzZ3UXkxSURtX2I5UmRqdmJXZTY1U2dnX0JyUzAxNU14dWVfWi1FMTFES2RBbGhjM2syZ1FINFdXSGNCYWxpZTRWMkUwb2F5TGdZcV9pWHJ4TExjRXYzOUh1MFN3?oc=5",
+      "fuente": "HSB Noticias",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-06T23:13:11+00:00",
+      "resumen": "",
+      "id": "09559b543166d4f1"
+    },
+    {
+      "titulo": "Plantean multiplicar por diez la inversión privada en ciencia y tecnología en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNTBGVjFmUDBQeFFsM3Y2cmw2SFpQRXVRNU9lLTdFdlpIUTFQc3IxZmFYWGdtQmI1RV9XaU5GdFRYd2NJV2pPaGZuZzhzSkdGZ2l3S0FKZVNlM2NNa3g5cGpNU3ctd05ZeUstX2E3ZWlsd2wxTFBYdlc1T18ycHliMGRQWGZVeFNhalhJczFmdF9mM3pRUW5BRTd5bUtaMVBqdEZpNUdtdmFLaG1VM3N4YUpFU01TQy1xVUZj?oc=5",
+      "fuente": "HSB Noticias",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-06T22:49:41+00:00",
+      "resumen": "",
+      "id": "53851bb968371d1e"
+    },
+    {
+      "titulo": "Fin de una era para el Icfes: nueva ley cambiaría para siempre la prueba Saber 11 que presentan miles de estudiantes cada año",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNT0FSWHRIdDFkdm5xOFpSTG5paTJleGw2WlZ5dXppMER5MjQzRGJpazJyNlMyX211cFNBQWZUYlB2NkMxdDVncHY4WU9YbzBia0pCUk1pdWpzc0U0UDJQcEdZZ3FFUVBuSUNFbEhCaUtmdDZJVWZNMnIyRlNjYW45NWRmVFJvMmJQNF9sTWpqTDRmNmJSYkFsX0ZYdGNmX0lqSm0tOXRBaml3akVBX3oxejRaX0FQaUxsMTRvZ3lFNXZ1R094YnE4RTNubmpBQ0NMUUtNQXlmcHNnNXpyRERiOUhZTk1WVmYtR3JmZFd1SjJNbTdZVG1tYnNCYTlXRWFFLUZWdg?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-06T22:44:44+00:00",
+      "resumen": "",
+      "id": "5573b0a69c7dabc3"
+    },
+    {
+      "titulo": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
+      "url": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-06T20:00:23+00:00",
+      "resumen": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene que ver precisamente con su capacidad para desenvolverse en e",
+      "id": "e5a6dbf37510abeb"
+    },
     {
       "titulo": "Ministerio de Educación contrató comisionista de bolsa para tramitar la custodia de su archivo con dinero público: $42.741 M",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XeUZBSzh0ajJNenNfZnZyaUdSQmFGSWwyc1lqSGladDljVzdHNDZDbXQ2VTh2QU41V05SVkU3SnpTN293UXFQSnFZbjNRbXJzZnBzLXBlV256bElCeUtrbFdIbDY1WkNMRUtxdldn?oc=5",
@@ -63,6 +108,24 @@
       "fecha": "2026-12-06T18:39:59+00:00",
       "resumen": "",
       "id": "17717be949d51485"
+    },
+    {
+      "titulo": "Proyecto de acuerdo abrirá nuevos créditos para educación superior en Medellín",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41bEY4UXJfMlRSc1hTR3I4TG5tdG9aQnpIWXAxd093QVI3WF9JX2U5ckd2QVk0LU9Jbk1obm4xbFIxaEdZNjhpejI0NUdFVmVxNFhnc254V2RkNVI2TVU0VnU1ODZuTFNKUllIdTN5Tjc5Zk1WX2RtbDgycw?oc=5",
+      "fuente": "Telemedellín",
+      "categoria": "Educación",
+      "fecha": "2026-12-06T18:15:50+00:00",
+      "resumen": "",
+      "id": "06b46bf09499ab6d"
+    },
+    {
+      "titulo": "Rectores que tejen liderazgo y transforman la educación regional",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVjUyWldoSHBlaVM1eHY1VEhmc0hVaUpjR25NTmRVQ3o0S0NiR01TR3JZZGlQdFl4R2Q4OTgtYW96bTRDOFZzNG9LaHZoeDhYb2RILTFobkJrNXZBeFVsSTFSSGkteWZzSGlkYTd5SVBRZEVoaWFVRWtCQzk5M3lJaVh3eEZibXl3NXZDWkNEQWFmSGRU?oc=5",
+      "fuente": "Página10",
+      "categoria": "Educación",
+      "fecha": "2026-12-06T17:07:57+00:00",
+      "resumen": "",
+      "id": "d3648ff428279ca1"
     },
     {
       "titulo": "Atlántico Lee, estrategia educativa del gobierno de Eduardo Verano, galardonada por el Ministerio de Educación Nacional — NoticiasBQ",
@@ -119,31 +182,13 @@
       "id": "64a5f192ae606858"
     },
     {
-      "titulo": "Este es el colegio de Caldas que brilló en la Noche de los Mejores en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVp1RTZiZjBWME9vNTQ0a3RIODhhMnJRUEdKbk5lMGkzVDlHU00zT1FHUlY3ZlE2MmgwLUh4RFZ3bmlWTXhYLVhweC1nYUE1cVZIcWpsUVR4TUk4dlNFSzlKZWd4QTc5aTBrNVRURkdDZ0xUcGIzdS13aEprT0kzTzREYm51VVlXbGItR2xqS282bFZaSDdzZkdNNk1BcGRoN1NlT3Y1VGhrV1g4TTVNS3h0MA?oc=5",
-      "fuente": "La Patria",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T13:47:43+00:00",
-      "resumen": "",
-      "id": "bf131cae8d0353df"
-    },
-    {
-      "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
-      "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-      "fuente": "Xataka",
+      "titulo": "Canadá analiza apagar portales oficiales tras detectar ciberataques impulsados por IA",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW9tT0Vob0FLQ0dCa3B1eGtOdklsWmp3dE9wSnVYUnNwSjN5b0RHMW1qZ19VeFpzeHdyMktrOHFMSWxHN3dTVFIzWmpjeUFhMXBlUTFQbi1Mamp6WEVOLXhpRUZLUVZhcmVtMmd0dUdrLXZYRU1pVnYwbUc5WjhUYlFaZmxmQmRCTVEwOVpzTWtIdkZVcmhOVkdSOVpsaHhRU0d0SVpkOTZVZndjb05NdE1jQmF6Ykh4eUE?oc=5",
+      "fuente": "HSB Noticias",
       "categoria": "Tecnología",
-      "fecha": "2026-12-06T13:02:20+00:00",
-      "resumen": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico, organizar el amigo invisible de cada año. Y hemos llegado a esa fec",
-      "id": "858d1ef60abcc34a"
-    },
-    {
-      "titulo": "Mínimo el bachillerato: proponen exigir educación media para ser congresista en Colombia y hasta modificar su sueldo según su formación",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMlZpWk1PVjFJRVlMVjNSWTNLMG9KdWd4dDdEdV85eTRJV200LWV3c2twZlBpbDM1M2dFWS1fR1pFX1NUblpURzZnTGxEaERqMjRJdlE1Uk9ScVpaSUhnR280R05xQzY2TUl2U0NBeDAxMEstemFJWTZtNmRsc1hPNmhBUzA5R19aNkN5QURwMWRjdDFvMkM2eFFnODVqb2hYbjVLaEhBYThyQ29tWGpISzdCeEE2Z2FWZU9EQ1Q4V2IyXy1fdmlTZFVsajIzaTF3VUFsMTVqU1lId2Znc215SWpESmxfSTBhcDlJREhkZ3JmdDZKWXVfTzhvVElwaEJPUFJ3Y2NDWEc0c2_SAaYCQVVfeXFMTzg0M0Q5UlNwQlY0NnhSenRnd3cxQnU2VDNEWW9jOUMzRnpKVE5rNWk3N0RaMTczQ3dseUt0WTBSVlhJYnZ6Wm1RbjI0VFVKU19XSmh2SmtJYm5rQm1NZnAyd2pKam4wa0ZrM3FkbXp1RE83RFYxODZPY0VrQmx4N0dMazJSS3hob0tRNUhLTU1mMENNMmpFLXdCa1hDa240Sjh4OVRmZFlkeWZzS1d5SUVIZHN1NUdCRkp4WEg1R3FMblRVeHZndW84T3N4NUFrSU9XdDdlWlFodXRYdVU1RGZtbFJ2bHRIQTJnWVo1SVliN1AzV2twdXRCX3R6RUE2Y05IMVNMc2N3cUxVM0tnc0V4dnRrZjJ2TzNXUG51d3cybEZtcW5R?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T12:53:00+00:00",
+      "fecha": "2026-12-06T13:26:01+00:00",
       "resumen": "",
-      "id": "082bdcc430641c00"
+      "id": "a27fd7c4f438c164"
     },
     {
       "titulo": "Movistar y Vodafone tienen un regalo para sus clientes: canales premium gratis en Navidad",
@@ -155,15 +200,6 @@
       "id": "d604985ebf59511c"
     },
     {
-      "titulo": "OpenAI tiene mala pinta",
-      "url": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-06T11:00:23+00:00",
-      "resumen": "Un reportaje del Financial Times arroja algo de luz sobre la situación económica de OpenAI. Las conclusiones deberían ser inquietantes para cualquier persona relacionada financieramente con la empresa. El punto de partida es una ronda de 20.000 millones de dólares aún inconclusa.",
-      "id": "f8ed5972d4194773"
-    },
-    {
       "titulo": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
       "url": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
       "fuente": "Xataka",
@@ -171,51 +207,6 @@
       "fecha": "2026-12-06T10:30:25+00:00",
       "resumen": "El Boletín Oficial de Aragón del 3 de diciembre recogía la luz verde gubernamental a los nuevos centros de datos de Amazon en la comunidad autónoma, que añade tres nuevos campus. Por si había alguna duda, está claro ya que Aragón es el bastión de Amazon Web Services en el sur de ",
       "id": "3d6f205e53401407"
-    },
-    {
-      "titulo": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
-      "url": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-06T10:02:23+00:00",
-      "resumen": "Hace casi tres años escribí aquí sobre el auge del segundo cerebro , el método de Tiago Forte para sacar de la cabeza todo lo que merece guardarse: \"capturar, organizar, destilar y expresar\". Pero el propio Forte, para entonces, ya había dejado de enseñarlo. A principios de 2023,",
-      "id": "6f63632d11b3cfbb"
-    },
-    {
-      "titulo": "Iván Ramírez y su apuesta por hacer despegar la innovación y la tecnología desde Bucaramanga",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTFBmZ2R2YWlOTnp3dllWdlZCdE8wcXJJeExGTkhXcnZEeU1DT0pieUFFeG9QVlFVOE5oeVZ6Mm5LcHB2S2NSbTRuWmVRMlZsYm5mRUtnd2l5c3RPSHRiazNSc0pveXdzdFhFbThheUhieHFzb2VSdjRkV01zLUhEMlVKd1FiNEtzMWoteWxrNXpQbHNYelZEdHlYeXE3Um1sbThRa0xHMmYwR3VhWXFZYnp1M2Nla1hlbEM0VlBFN2VFdHBHblA3RWVvZXJ3Umg2MTB1SFQxazVORWlZbWQxbWR3d1VObHlXYWRETUE4c0FuTVVfemczODl0UkxkX0ZfTDVFYnM5QdIBmwJBVV95cUxQdDEtb0dpT0dfOEN6ZWdjN3FLSWc2NGxIa2FNUTlDajdyNW1RaWQ2a0hvWFNCa3ZnV3dWenpfS09WX2RqdU1NbUgweWE4dzdjcy12UmVvRGRNWGFMejdYUjdWYW92dHhBZkU2RVFLVGhobEZEUHAwaHlvSE53S19fQ3pjMXB2Z2MzcDd5WUxfNTVlb3FaUENtNTd6bEtqb2pQNWhEeENYckN4V19ZTnRMNnNzUm91UmRzNVhpQU81bncyTk5TeTB0LVc1bkIyUXdkM3lPS2JtMmpIWlhhY2wzMlBUTHdxZnJ2b1VsbXZCdElLUklZbWhYd1RPQTFMbWFxN1RpWEJWeGMtaFVoY0ktaVZwYXV4S2ZJeEU0?oc=5",
-      "fuente": "EL PAÍS",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-06T09:30:00+00:00",
-      "resumen": "",
-      "id": "82a78519d0d37b71"
-    },
-    {
-      "titulo": "De las universidades a distancia a las universidades inteligentes: Claudio Rama",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0R6YldMMUtPQ0pqMUdtWEFkaHBsZDRqMUV2ZC0zZUVxbFl0TG5jVkNKeGFsZHJGOVVrTjZIcnRjNUJ1NG1pc1lmbTR3Q21heTYtaXZSZGRuelFkQVdkejV2Mi02ZEc4bzROanZmRVJINmVNd0x0SXpZcEVwcHg0RFp2SDM1SGdZYVV1cWIyVHlRa0ljbHZvVmg0Vm5qajd6VWxudTAzTDMxTXpvMDdr?oc=5",
-      "fuente": "El Observatorio de la Universidad Colombiana",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T06:37:30+00:00",
-      "resumen": "",
-      "id": "37188ea2b23b29e1"
-    },
-    {
-      "titulo": "La universidad privada pierde terreno frente a la pública, incluso en hogares de mayores ingresos: así cambió la matricula por nivel socioeconómico",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPQVgwMHBwbUhGU2NfZXBDR1k1RUR1VWg5alkyQjVVVjJhTjhyc055UExzYVM4NG9pc1U0eGxzcFNLeVV2czc5RjAyMkhFYnVpOHRBXzZJOU5mYlhBU283b21LMVRjbEZycHBBNU51UzNLOFlBOE00S0hESDc4WTVlYTFvelFUb1RWYzVQQU1RLTcyN082TVFlckg4cVRSbWpLcDRuSy1pd1Vuby1vcDNQLWNnNW1kc29RQW0tRzI1UWVPQVAyeXVGdGZzZFdqT0wyNDNkQUV4VmJWbVBRWHhBZU5KQl9ReDhxbEFha1liTmF1bGZZcWp5ZndEck1XM002d3NKMXlPTlJVR3NwdGM2UFpaVjY3ZjNCX0NHNjdn0gGjAkFVX3lxTE9ORWxUVGxwMmg0V3d6dnduSlhsTUoyTEpiTXVnMGxxUkFPS3BuaGJsRkVFbmhfQ3owSGZBa0JhODd1Q2NvTnlqTEUzclBXT1NaaWRxR1pydVcxMU00RjlCYTRjYjJINWlzOGljaGlqNTRnT01WU2txcDhaRm16WGs3VVhmZmU4OFYyTGRqV0RLYmtjSjFGNWhLV0FveTBycmdvdmdZVncyeHhGaWxFdnozc1lZMnFaUUtTYTB0WWV1RldSZEpCTkZYU1JLVGxXd1JfaVJqbGpCSUFBZEdzclB6aXFCRTMxdEpCNUhWLWFkWlJNcEJJV2hrUXB0UzdTLUpiWnY3dWhfNnNTMGxWWGdtUzRzMERNaEw3VXpxcGNsb25VSQ?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T04:01:00+00:00",
-      "resumen": "",
-      "id": "bfef16fd2c20a4f0"
-    },
-    {
-      "titulo": "Ingeniería de Sistemas de la UdeA renueva su acreditación en alta calidad por ocho años más",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPajZxSTQxU2xpMzJweTBHZ2Jrc01pRXlBYmpFSkhLRmRSWlR0S0MyWW90MTA4WXpqeDJDRmtBWlRFOUpQY3l5MEt0YmVDTF9iNW9lZU95MFNOY1ZPSDBBVVVuQ05yVmhtY1ZlNG9wcnZWVHdUY2F3V3lleUVlZFg5YnZnMy05ZUFsNVhDNTVyWnpUR0NTQi04R0MtUDM0b0NBVmZISEkwVGYyb1R0czh6RDIzeEVNX3otWDg3dnVyZEVETE5ObUpJZFpPYzc1OGtCMGZlM0hXNTVZMmZpSG5RMmY2a0NPMnY5TksxZElwdTZ5bUFETU9leDFJSWlRdnkxMTZtNGZPM0lGMk9Gck9sQmxkb3ZTb2FyRHZESGFzNWVtS1NPMlZSQXllUnl5anBWdHVIcTRnREM1SnZDdmtUemJhNnNWbFdrWHBnMmtnWkQ?oc=5",
-      "fuente": "Universidad de Antioquia",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-04T23:27:54+00:00",
-      "resumen": "",
-      "id": "a0282317abf15a0b"
     }
   ]
 }
