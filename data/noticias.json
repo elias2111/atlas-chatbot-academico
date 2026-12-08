@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-06T19:02:20-05:00",
+  "actualizado": "2026-12-07T19:16:07-05:00",
   "ventana_horas": 48,
-  "total": 18,
+  "total": 21,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 4
+      "items": 6
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 48
+      "items": 40
     },
     {
       "fuente": "Xataka",
@@ -36,177 +36,204 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 47
+      "items": 48
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 6
+      "items": 8
     }
   ],
   "noticias": [
     {
-      "titulo": "Ministerio de Educación y familia Santo Domingo cambian el destino de miles de estudiantes: Sellan histórica alianza",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMlNzcEV6MkNoWWc3Vld4MDl2NlJUakZ6Y21XcnZYbDV4TFlSU3JKck9idEtxZElCWnY3QnRkWXJIUkxjWlJNeVNyX21VU0Y5Q2VZdkp4eEdqM1lnODU5MVU1Mlc2cFFYNXNyXzZhWU5VZmhKVGpBTEZwX3ZRTnBRRFE0aVhfUzJzZjhFRjAySVBiUkpfZVZTTDBSb3BhSEhLLWFFbkRqSWd4Z0RFNWtGWmRHb2FfZURwOGVxS1dUR0dMTmhoYkVYX2dZUkpuZVNKNFBhYnJVLUh6aVRVaDNrOHdJS1dzX1NBUFE3LTJDS3IyMkFaTDdQag?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T23:14:24+00:00",
-      "resumen": "",
-      "id": "d8b0c94f5374ebc9"
-    },
-    {
-      "titulo": "YouTube evalúa desmonetizar canciones generadas íntegramente con inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnpydDdhZjNHUzN0dUJXNUFzT2NvZlM1SEVGVnRRY1JMNWM0TzdXRmJQMzloWUs5OVhhUmE1SFNRR3pveWcxcERlNTFPYjNLMzRYR1pMSUNoZ1BVUGxfOTNZSzZ3UXkxSURtX2I5UmRqdmJXZTY1U2dnX0JyUzAxNU14dWVfWi1FMTFES2RBbGhjM2syZ1FINFdXSGNCYWxpZTRWMkUwb2F5TGdZcV9pWHJ4TExjRXYzOUh1MFN3?oc=5",
-      "fuente": "HSB Noticias",
+      "titulo": "Cepal: solo 2 de 9 países financian su estrategia de IA",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDdHMkU5R0hscE9pdnF0TGZsNkFYMnVPQWtvb2R1RXNKUGpkNFpra2R5NnZjUGtyam4wMGNmZmYxRE13QjNGVGdXdUJ0R3BNVG5yc3pqdFRrRHBVbllraENYeDRBU0FOdVBSN1FlXzhyVDN0NXVSdjliYmpSVUp3UVZ1eGVMbldzT3ZscVl3?oc=5",
+      "fuente": "El Ecosistema Startup",
       "categoria": "Tecnología",
-      "fecha": "2026-12-06T23:13:11+00:00",
+      "fecha": "2026-12-07T23:06:39+00:00",
       "resumen": "",
-      "id": "09559b543166d4f1"
+      "id": "5962d589d58404f3"
     },
     {
-      "titulo": "Plantean multiplicar por diez la inversión privada en ciencia y tecnología en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNTBGVjFmUDBQeFFsM3Y2cmw2SFpQRXVRNU9lLTdFdlpIUTFQc3IxZmFYWGdtQmI1RV9XaU5GdFRYd2NJV2pPaGZuZzhzSkdGZ2l3S0FKZVNlM2NNa3g5cGpNU3ctd05ZeUstX2E3ZWlsd2wxTFBYdlc1T18ycHliMGRQWGZVeFNhalhJczFmdF9mM3pRUW5BRTd5bUtaMVBqdEZpNUdtdmFLaG1VM3N4YUpFU01TQy1xVUZj?oc=5",
-      "fuente": "HSB Noticias",
+      "titulo": "Colombia pondría impuestos a los servicios en la nube: ¿qué pasaría con las empresas y los emprendedores?",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYUVSRVJ2VFhEUGlNY2pTTGZDckJOUWUzZzJjcFMtYVBTcjdBT2V2emdOVmt2cUZCTjlyYXJ2ckM0Rko4YWVVV1NjYjQwNmp1Q1JwblZ6dHg1NHZ3VnVwckxWMFNKRW5zemE3Y3hNb3VWNWxOWkExSEl2UVZRR2wwVl9qdW5tSlQtUy1XenFUTmJNekVCT3F1ZVdtSWNFVHFFZzk2TG9kOVgwenBJenV1cTFRTGZ4bmRCdEVoM2dlUWl0bUs5c0JJSm5fMkVULXBYdWxONlBtVQ?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-07T22:37:20+00:00",
+      "resumen": "",
+      "id": "d0ada5d51ae29bca"
+    },
+    {
+      "titulo": "Lecornu promete inversión en educación en la recta final de las negociaciones presupuestarias en Francia",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRm94UFRaMnZYbUY5WnFHaU1zdUtxMjJucUtnbWJkTGJKaEdIUjZXbkRVQjV4ai1PbFU1Z3pvOGtIb29tTkJDWmM1M1piaVNJUVNseldHdy0wX2lURVNfQlViU0w2ZlMweFB2dlI4TEc2RFNnQzlVLTF1RG1nUU9nd3RKQ2J3c1pNN1EtcjI5ZmtvWEtCVDRlLTdEVkN4MUZIdkpDNkMwS21vQ0xQTjN1WUlNajZMU0N3RXZLV19ZYXE0R3BVU0RJOGRkUDk4cnFZdXVwUE53SFFYWlI3QWRpQW9rQ2FlRmxwLXfSAYQCQVVfeXFMTlpRMjlmSDl5V3QtR1ZMdHpZOHNSMUktZUVNSG4xZm8xSFY0YTcwd0I3UVVIbmVWNENtTmx6WmNURHE0T1dNZkwxNTdMbGVpRkdHbUFOX1hNZjZWLTJCa3kwaE8xNnU3ZXh2LWFHWDQzSWttUFBvcXlNNVRvVE9wb05BR185SWdxbmJqLVB5RldFNng3dWVLVUJ0bncxTjRhdG1LcUtaQzBYR01qN08xOVVMYW9pZTJjRnF3eV9UZU5SdmJydEZKX016YkoyOG5qTW8zY2hzUi1YdTdkY2VoV1VLdG1TVm1FbVlNUFlTZVF6UDBUWGxSUzFOTU1RRXo3S3hfQV8?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-12-07T22:11:00+00:00",
+      "resumen": "",
+      "id": "2c89ffb85cdea771"
+    },
+    {
+      "titulo": "Francia anuncia más becas y plazas universitarias para calmar protestas estudiantiles",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFJWXzJLc2NxaC01WHF4R1V4QjhEZkNYdno4TWQzN1VLdllaQ3pEUnBYNXBGZlBJRG9Ta2xaMzI1RzY5dlNLMWEtSzBNN0dMQ21CTVFEamt3ejhqNWt0OVVueTNma0czUlZxcUQ4Z3pwbWM1ejJHVWxfcWZlN3RSc2puVVB4MFZ1NHF3aGs3cDZOdzJ6dHFQNnpsczRNRDNzTEY4MUlhTWxENjhpNk9FbDFB?oc=5",
+      "fuente": "24-horas",
+      "categoria": "Educación",
+      "fecha": "2026-12-07T20:47:57+00:00",
+      "resumen": "",
+      "id": "8805b0b5e7216070"
+    },
+    {
+      "titulo": "¿Tu próxima entrevista de trabajo será con una inteligencia artificial?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmZrTTBhRGc4Z05KcDd5VTZDNDRGdmNtVUlaRWNhMmY3OW1VejZZOEJPV3FtcEE4VFlzRkoxTUlyVDRSZWhkY0w3TlFyblJmRjNXRzJIQmY5aTRHeS1mSHVoTmtVMnBYbWNUaXYxa2hfblQ4ZjFnT3ZDU0NwdEV0ZS05ajhJYmNBSXQ5a2gzbEpzTTVnTG5fRnVhT1BrRUZhVkR5bk5nQ1VhYzlNM3BtQXVFVGI0bEdubFE?oc=5",
+      "fuente": "Publimetro Colombia",
       "categoria": "Tecnología",
-      "fecha": "2026-12-06T22:49:41+00:00",
+      "fecha": "2026-12-07T20:03:13+00:00",
       "resumen": "",
-      "id": "53851bb968371d1e"
+      "id": "5be8ccc7ea596f85"
     },
     {
-      "titulo": "Fin de una era para el Icfes: nueva ley cambiaría para siempre la prueba Saber 11 que presentan miles de estudiantes cada año",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNT0FSWHRIdDFkdm5xOFpSTG5paTJleGw2WlZ5dXppMER5MjQzRGJpazJyNlMyX211cFNBQWZUYlB2NkMxdDVncHY4WU9YbzBia0pCUk1pdWpzc0U0UDJQcEdZZ3FFUVBuSUNFbEhCaUtmdDZJVWZNMnIyRlNjYW45NWRmVFJvMmJQNF9sTWpqTDRmNmJSYkFsX0ZYdGNmX0lqSm0tOXRBaml3akVBX3oxejRaX0FQaUxsMTRvZ3lFNXZ1R094YnE4RTNubmpBQ0NMUUtNQXlmcHNnNXpyRERiOUhZTk1WVmYtR3JmZFd1SjJNbTdZVG1tYnNCYTlXRWFFLUZWdg?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T22:44:44+00:00",
-      "resumen": "",
-      "id": "5573b0a69c7dabc3"
-    },
-    {
-      "titulo": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
-      "url": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
-      "fuente": "Xataka",
+      "titulo": "Negocios digitales e IA impulsan creación de empresas colombianas en EE. UU. al cierre de 2026",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQUFWeG5PMzFVYzQxTmpHZm1vbTNKM3piOWxPbzVKVEdaZk5zQ2tsdTBiUkV2YVNOWjh3TUtKa3d1Nk51eFYxcUhWUzg3UmNLd0J1eGF0V0NzeHg1NkRWS2VLbkhQWVdSQkp6cGlhVjM2V2FyTkJjNWliZEJYXzQxV3ZHZHN3bkNBby1rVTFTZHlaaUl3LTBILWUtUUNLV01mZUd3Sm91RENUZ0hxRHVqMmJ2cF9veVlhRV8wdDRheUlXSmR3c0wyRk1RUkVDRTREMzRuX3JQUm9JQdIB2gFBVV95cUxNQUFWeG5PMzFVYzQxTmpHZm1vbTNKM3piOWxPbzVKVEdaZk5zQ2tsdTBiUkV2YVNOWjh3TUtKa3d1Nk51eFYxcUhWUzg3UmNLd0J1eGF0V0NzeHg1NkRWS2VLbkhQWVdSQkp6cGlhVjM2V2FyTkJjNWliZEJYXzQxV3ZHZHN3bkNBby1rVTFTZHlaaUl3LTBILWUtUUNLV01mZUd3Sm91RENUZ0hxRHVqMmJ2cF9veVlhRV8wdDRheUlXSmR3c0wyRk1RUkVDRTREMzRuX3JQUm9JQQ?oc=5",
+      "fuente": "Portafolio.co",
       "categoria": "Tecnología",
-      "fecha": "2026-12-06T20:00:23+00:00",
-      "resumen": "Durante los últimos años hemos visto a robots humanoides caminar por instalaciones industriales, manipular piezas y trasladar cajas de un lugar a otro. Buena parte de las expectativas que rodean a esta tecnología tiene que ver precisamente con su capacidad para desenvolverse en e",
-      "id": "e5a6dbf37510abeb"
-    },
-    {
-      "titulo": "Ministerio de Educación contrató comisionista de bolsa para tramitar la custodia de su archivo con dinero público: $42.741 M",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XeUZBSzh0ajJNenNfZnZyaUdSQmFGSWwyc1lqSGladDljVzdHNDZDbXQ2VTh2QU41V05SVkU3SnpTN293UXFQSnFZbjNRbXJzZnBzLXBlV256bElCeUtrbFdIbDY1WkNMRUtxdldn?oc=5",
-      "fuente": "Mas Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T18:50:34+00:00",
+      "fecha": "2026-12-07T19:58:25+00:00",
       "resumen": "",
-      "id": "8ddfcd64902de8bb"
+      "id": "06cb8a07d6e7a560"
     },
     {
-      "titulo": "Promueven UdeC y Universidad de Córdoba la formación de vocaciones científicas",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iM3Rwb0JLTDRwS0RKbURjMmJkRjZqbmZRUmhsUTBhMFBtZktEV0lBSXotc2VSX0RiczNuVHVkeDhWN08wMnEzWHdSNEtnejQ?oc=5",
-      "fuente": "El Comentario",
-      "categoria": "Educación",
-      "fecha": "2026-12-06T18:39:59+00:00",
+      "titulo": "Más allá de los chips: el negocio de preparar a Colombia para la era de la IA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3FUS3dhaW9iTWhNN0YzZTVScnBjeXRPTHowSk16bWViYWtuZGtmdVVuWVBjLU1jYlVBcVFCMjkwMGZWNXNiM2FDMkduNndyS2xuM0RkUWhCS0dwV1pBaHhHNTA2eC1xc0lfTFIwX1E3bUxOMW9POEMtMGNha1N3MGxsT1dnQ3pQbGJDQ3g1UDZ0ZWJjSlhjVC00bVhQSXZvNFBweHBud0ZuLUNOVTBFTUItQzJoUXdk?oc=5",
+      "fuente": "Forbes Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-07T19:55:57+00:00",
       "resumen": "",
-      "id": "17717be949d51485"
+      "id": "12670bd743142723"
     },
     {
-      "titulo": "Proyecto de acuerdo abrirá nuevos créditos para educación superior en Medellín",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41bEY4UXJfMlRSc1hTR3I4TG5tdG9aQnpIWXAxd093QVI3WF9JX2U5ckd2QVk0LU9Jbk1obm4xbFIxaEdZNjhpejI0NUdFVmVxNFhnc254V2RkNVI2TVU0VnU1ODZuTFNKUllIdTN5Tjc5Zk1WX2RtbDgycw?oc=5",
-      "fuente": "Telemedellín",
+      "titulo": "Presidente Abelardo De La Espriella le cumple a los beneficiarios del ICETEX: cerca de 11.000 han logrado acuerdos de pago con la entidad",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQldweVJ4ZFlsMWJMeUxSNnVXWkh1VV8wX3JSRzFvWTV3Yk16TkJ6bno3U0lUNHRaMElfX0VMTWhwWmFJOTdKdHRYVFVrdHdOenhRT3pOaEVGUnVleEZOOWpUZ19XMzBrVFQwTWdSZ0dzbFlleDEzUmZrWExPYWprZ3VhMEwzX1RkSTByUXpnb2F0ZG5KMzdhRDlhOWpTNHZvdW11c0l5VVJyNUtzc3BSUlhxYlRGamIzRnFYSzZyRmFDeEthNHVpYVp5bHF5WFhOVG9NdA?oc=5",
+      "fuente": "ICETEX",
       "categoria": "Educación",
-      "fecha": "2026-12-06T18:15:50+00:00",
+      "fecha": "2026-12-07T19:54:20+00:00",
       "resumen": "",
-      "id": "06b46bf09499ab6d"
+      "id": "efe011d0d6c2d99d"
     },
     {
-      "titulo": "Rectores que tejen liderazgo y transforman la educación regional",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVjUyWldoSHBlaVM1eHY1VEhmc0hVaUpjR25NTmRVQ3o0S0NiR01TR3JZZGlQdFl4R2Q4OTgtYW96bTRDOFZzNG9LaHZoeDhYb2RILTFobkJrNXZBeFVsSTFSSGkteWZzSGlkYTd5SVBRZEVoaWFVRWtCQzk5M3lJaVh3eEZibXl3NXZDWkNEQWFmSGRU?oc=5",
-      "fuente": "Página10",
+      "titulo": "El gobierno de Francia anuncia 100.000 nuevas becas y 60.000 plazas universitarias adicionales para contener las protestas estudiantiles",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZzJaNjdTWWFMUDl6SVFlSTRqcUJlS280Umt6ZFhQb0pfeFZ6eE1EZG5Kc09TTEdOT1hLMDVHdmtZdEtySWtwLUhvbTFQUjlUU1BmcXJxX1RkekI2c2t4aU5jNC1wbndHdzA0SmgxQTVoVEQ4QUp3a2M5ZE11Y3ZMaVRqNlRwRmExMUx2aWoySTNaWFlYT1FieW1IaVFfNGxRTVBIUGhZSlNnLUFjV1FWRXlhcTlDdVlnQmJMWXJUeEhDdXhzQU9OOS1EV25jc1MwdThZcmQwZHQ5VlJlQUdoVUpGQXFkUjNXc3UtXzJpaVJRZ0lZSjYzeFhjTlphc3pqQ1E?oc=5",
+      "fuente": "El Nacional",
       "categoria": "Educación",
-      "fecha": "2026-12-06T17:07:57+00:00",
+      "fecha": "2026-12-07T19:51:04+00:00",
       "resumen": "",
-      "id": "d3648ff428279ca1"
+      "id": "752aa8f937147a6e"
     },
     {
-      "titulo": "Atlántico Lee, estrategia educativa del gobierno de Eduardo Verano, galardonada por el Ministerio de Educación Nacional — NoticiasBQ",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xVnR0SDJtLWZrMUFGTnZ1bXVjQ2tmeC0tS1RRMzZzR1BJT0xZQnNiblNsNC1rVHU3QUc4?oc=5",
+      "titulo": "ITM, segunda mejor institución de Colombia y primera de Antioquia por resultados en Saber Pro y Saber TyT",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPckNSb0VwckQ0SXV5S1Z6NGsxMmFSM08wX1F6Rk9tektFaTZIRzJGZW84R0VFUFp6U0lEQm4xcGRIR3NoemtoMHNMbEdsMVRtOGwwZm1adjN2LWw5UHZmbkE3U2p0TmJhb0JUS24tUkJtZmctc2hSYkl5OWxtTEVVS05fWTFibkx2QnBodWl4WDdLVzF4aGl1bEJzMlktSV8weEFXV01HZ3EyajA1WkVmNGE2VzdoWlpZU2FoeGs5aHN6X3BFajVMMEVCREI0UU4yckNLag?oc=5",
+      "fuente": "Minuto30",
+      "categoria": "Educación",
+      "fecha": "2026-12-07T19:37:39+00:00",
+      "resumen": "",
+      "id": "d3685acab39074bc"
+    },
+    {
+      "titulo": "Ya está disponible en Colombia el avanzado smartphone motorola signature 27",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVR1UFJfQmczV3BnVXlVWm02dnJ3eXZpREpmQ2M4bTJMSE03R0dOTllBbHBoM0FabUpaWGRldTJLN1FtcmlvV2hlcU9LYndhWWdzMUw0M3IxS1dqaG1HUHYwRkNtZ09wRm1Rdll5bnpFb1gwczRQSlFWVy1Hd2VWLVVpdDBJU1B6UzlGX1k0UTVfTU5xTXBTSGVBUUJRd0xO?oc=5",
+      "fuente": "El Norte",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-07T19:27:53+00:00",
+      "resumen": "",
+      "id": "185608ce2de1c7f4"
+    },
+    {
+      "titulo": "Ministerio de Educación Nacional reconoce a Barranquilla por su política pública de bilingüismo en la Noche de la Excelencia Educativa 2026 — NoticiasBQ",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1PT1YtdG1EVVNTc25MaHRVM0liMlNTeUtNSDRoYUh6UlQtTlNHWDI0THRhN3QxQmRTSUZr?oc=5",
       "fuente": "Howl.Link",
       "categoria": "Educación",
-      "fecha": "2026-12-06T16:32:09+00:00",
+      "fecha": "2026-12-07T18:59:41+00:00",
       "resumen": "",
-      "id": "d545f09ea97d608c"
+      "id": "49137ec03a96241a"
     },
     {
-      "titulo": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
-      "url": "https://www.xataka.com/energia/parques-eolicos-marinos-gigantescos-estan-mitad-oceano-mantenerlos-infierno-solucion-pasa-enviar-robots",
-      "fuente": "Xataka",
+      "titulo": "Ola de ataques con drones en Colombia: ilegales desafían la estrategia del gobierno con tecnología",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzFLRWhka2dIaTlaUldzZUVTVGdPVmZ1OC1pdVpYb1FHOEVqNW50Y2lqekFLOHExeXlSVDRKZU9vaGJZamNFVzVwNFF2bkM2Wm1WOWhZZXdGMmcwQTVZQWU1VDdGOHpscm5OektTLTRaYVpZaXlkX0dBejJzeDRmYy04b2J5RDVadEMtNA?oc=5",
+      "fuente": "Yahoo",
       "categoria": "Tecnología",
-      "fecha": "2026-12-06T16:30:26+00:00",
-      "resumen": "La energía eólica marina va viento en popa. Y no es un decir. Según las previsiones, Europa pasará de los 39 GW que tiene a día de hoy a 73 GW en los próximos tres años, por lo que es una tecnología que está creciendo con mucha fuerza. Sin embargo, lo que hace de esta energía un ",
-      "id": "b1a2ba6a8320fa60"
+      "fecha": "2026-12-07T18:27:09+00:00",
+      "resumen": "",
+      "id": "0365ea33c1061568"
     },
     {
-      "titulo": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
-      "url": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-06T15:30:21+00:00",
-      "resumen": "Hace poco que un paper resonó con fuerza en el sector de la IA. Y no es fácil que esto ocurra porque se publican miles de ellos todos los meses. Se trataba de un ensayo en el que una IA (GPT-6 Astra) era capaz de mejorar a otra IA (el modelo Qwen3.5-0.8B, de Alibaba). Para alguno",
-      "id": "3eb66d6470759dde"
-    },
-    {
-      "titulo": "ITM se consolida como líder educativo al ser premiado por el Ministerio de Educación Nacional",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSG1LaXlkb0xhdDV4MWpXNU9PQ09XRC1KckpYTjFaVnVSbWEyeFcxQ1dud3lhZGtpSUtZOEk1Wl9vd0xXTWoyZGZPaGZKd0ZpbDVWc3kxc1RnOVFnYkNwWmtpNWxLVEQ4RmRXX0tqcERNZXQ5V1BWQUtjNlc2clZwX1NXV2hOTTN5ZW43MmpPOU1hOUdyZUU3OGJBdlYwdUQ1RW40dGRiTExHMnVSRHpINURmazFLc2FqV2tHSlZoUE9vSVZEcHJZ?oc=5",
-      "fuente": "IFM Noticias",
+      "titulo": "Con 586 jóvenes impactados y más de 30 universidades por jornada, culminó la primera fase de las Ferias Universitarias Rurales de Cali",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNejZVTHo3UlNVX1E3ejZGSVhiaXY0b0ZiMXdyREZDcVRLWG45Z1l3MTk1MHRXcm9HZWtKTzZ2ZDYzNnRScHVmTWVPUU1zRkZDUzdCbGlkRGxIdlNXQ0lqTFNxU2kzeUEwaGRBMEVxUnl0VVViY0swRW1nWE1tamJTMEdjeF9xVEhDTFVHVTVWQTZaNkJoTlZ2MnhPMFotQWVNbmw1YmJSY3ZrODU2Tm5LRTNmeHB5bnlkTjNpS0xHY2M4M0d5Sk9XN29WQkJLakNVaUxpRFNJc0IwRWszRmFfOXNIZHZYcGYzMzBCZExfWmNQZGVLaVJHMjNvbmNBTWo1WDU3dmE4M1FUTFk?oc=5",
+      "fuente": "Alcaldía de Santiago de Cali",
       "categoria": "Educación",
-      "fecha": "2026-12-06T15:30:00+00:00",
+      "fecha": "2026-12-07T17:45:00+00:00",
       "resumen": "",
-      "id": "86228cda4a6c8171"
+      "id": "4c0a50a947621b6d"
     },
     {
-      "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-      "fuente": "Xataka",
+      "titulo": "Vicepresidente José Manuel Restrepo entrega 1.500 becas de inglés con Inteligencia Artificial en Medellín",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSklWVHhtbDdKTFNGUUdZbmotOWQ1M3YtM2VtY1JPT1oteFFYWGJMZUFNQzRkcUUtWnlWRzdqY3UtWGcyakhUdHJUTnpNRktEVEwxUG9iR2FDTVVYREhldWxqQUlrYVZMZTBPNlc1X19rUFBDbjJJTnFzV29WblF4cW1uSlZDVE4xb25hUS1YQ2NmYTJsQU1tdXF5Zko1enBJZElucmhmSE9qWFNpdlgzLTRzY0M2MFI3eFhNYlhoQmxnWEhaN25HampKVnZBdnp0UE9jYmxpbw?oc=5",
+      "fuente": "ABC Economía",
       "categoria": "Tecnología",
-      "fecha": "2026-12-06T14:30:25+00:00",
-      "resumen": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando deliberadamente la evolución de sus modelos más potentes de inteligenc",
-      "id": "740d288df744999b"
-    },
-    {
-      "titulo": "Galicia quiere producir más energía eólica con un 86% menos de aerogeneradores",
-      "url": "https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-06T14:00:27+00:00",
-      "resumen": "El desarrollo de la tecnología y la apuesta por las renovables han conseguido que las instalaciones sean cada vez mejores y más eficientes . Es lo que ocurre con los aerogeneradores, cuya potencia actual no tiene nada que ver con la de los primeros parques que empezaron a constru",
-      "id": "64a5f192ae606858"
-    },
-    {
-      "titulo": "Canadá analiza apagar portales oficiales tras detectar ciberataques impulsados por IA",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNW9tT0Vob0FLQ0dCa3B1eGtOdklsWmp3dE9wSnVYUnNwSjN5b0RHMW1qZ19VeFpzeHdyMktrOHFMSWxHN3dTVFIzWmpjeUFhMXBlUTFQbi1Mamp6WEVOLXhpRUZLUVZhcmVtMmd0dUdrLXZYRU1pVnYwbUc5WjhUYlFaZmxmQmRCTVEwOVpzTWtIdkZVcmhOVkdSOVpsaHhRU0d0SVpkOTZVZndjb05NdE1jQmF6Ykh4eUE?oc=5",
-      "fuente": "HSB Noticias",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-06T13:26:01+00:00",
+      "fecha": "2026-12-07T17:41:36+00:00",
       "resumen": "",
-      "id": "a27fd7c4f438c164"
+      "id": "cabbddac8cdde8d2"
     },
     {
-      "titulo": "Movistar y Vodafone tienen un regalo para sus clientes: canales premium gratis en Navidad",
-      "url": "https://www.xataka.com/telecomunicaciones/movistar-vodafone-tienen-regalo-para-sus-clientes-canales-premium-gratis-navidad",
+      "titulo": "Francia creará 60.000 puestos en educación superior y ampliará las ayudas a 100.000 estudiantes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFSMGl0ZnBraGlzRHlEWXZ5NzVRME1McHdUMGF0YWtCbGVaYkpqZnBtMC01Rm04V0h1MENxMC0yUXdvTjJWNkpWSlk2TmtYekhTWkloOTROZklBbldoZWZmdTlMZnpuemp1Z3VyZFJSVmZUa3c3Q2o2ZGhtVHMxNHJKcVJHazZYNjRheEdKZUlnamFQNktvR0V3Y1gydTRZYlhRcGtvLXZYV3UzNEp6NzFnRFUwbnUwcHNXRzh3?oc=5",
+      "fuente": "ABC Economía",
+      "categoria": "Educación",
+      "fecha": "2026-12-07T17:35:54+00:00",
+      "resumen": "",
+      "id": "a8266ffcded6f548"
+    },
+    {
+      "titulo": "MinCiencias proyecta movilizar $2 billones en 2027 con cuenta transversal para impulsar ciencia y tecnología en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcHpCS093bUtyTE1zUG1yWnllRlQzcHFvTVBSWDVxcGQtbEtGcldxZ0pQbURPSU5JbmZ6WXcxQjEyZWQ4VlFLWnBlZnVDeGFjTlFqSzZ3OEFTZmlabGFlNU1sRFJHeWJfLXJzQ01iVWtSVERtNUd5SmNPcndJbnhkbnlHbHVaZVp5cUk3SGxTclNNdnhjaUx4RThLRVFVTlRGLUZEMlNfRURkeGIxNFRHM1ZKRTN2YVhiY2lEdnhLMzZzYjRwRERqSGUxT3JyYzVDU19pTVk2U0tKRjgxd1V0bU5n?oc=5",
+      "fuente": "BusinessCol.com",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-07T17:33:44+00:00",
+      "resumen": "",
+      "id": "e63f22a5db4fd4f4"
+    },
+    {
+      "titulo": "La demanda de energía de centros de datos llega en pleno El Niño",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWm1wdFgtWVdQY3pVM0pGZ3dLek55RGJqTzRkWmNHdHhvakUzTEd5NkpJX0k1OHZzV3pzZ0o0V3VlMUQ3cjFRVHdKTGg0ODVoSnlTV1NlYmhiMlRsTVBYc1EwQ3pITzhQX2dBVTBWc2ZUM1BMVEEwVXgzSjBEZ1lOTzN4WGNER1c0X3FBVTZTMjBoSTBoNWQtb3JDZWdDMDItVG41LTVtcV9yMks4?oc=5",
+      "fuente": "Impacto TIC",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-07T16:59:57+00:00",
+      "resumen": "",
+      "id": "422ff3dcc55f26e5"
+    },
+    {
+      "titulo": "Entre el trabajo y lo personal, tengo media vida en mi portátil y móvil. Estas son las tres herramientas que uso para protegerlos",
+      "url": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
       "fuente": "Xataka",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-06T11:30:21+00:00",
-      "resumen": "Diciembre, mes de la Navidad y mes de los regalos (no sé muy bien en qué orden). Y hace años que los operadores aprovechan estas fechas para obsequiar a sus clientes de diferentes maneras. Algunos, como Lowi o Simyo, optan por regalar bonos de hasta 100 GB de datos, mientras que ",
-      "id": "d604985ebf59511c"
+      "fecha": "2026-12-07T11:16:24+00:00",
+      "resumen": "Entre mi vida personal y lo que manejo a la hora de trabajar, mis dispositivos están llenos de información importante. Es una mezcla curiosa: tengo guardadas desde fotos de mis sobrinos a facturas o datos bancarios. Siempre pienso que esto es bueno y malo a la vez , puesto que es",
+      "id": "8e8492c900f0e452"
     },
     {
-      "titulo": "Amazon quiere triplicar el consumo eléctrico de Aragón con sus centros de datos, pero solo tiene el enchufe del 18%",
-      "url": "https://www.xataka.com/energia/amazon-quiere-triplicar-consumo-electrico-aragon-sus-centros-datos-solo-tiene-enchufe-18",
-      "fuente": "Xataka",
+      "titulo": "Wärtsilä: datacenters de EE.UU. frenan térmicas en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGRnMUxIMmlDNEZxbmRrcWVXRVFSMzdvOWNfZWtNWFdiRFl4SmNvTUp2STh0NFB0SnR2NlZGM0xvdU85eGlrakZWbEF2WVpTVjJUM3hHUXlEVFlYYmplcnZDM2FweU5UNmV2XzBsbHljdjh0M0s0Z1FVUmJGa2J5d0VSa0wwbnhWMDdnX2dhNXZpdw?oc=5",
+      "fuente": "El Ecosistema Startup",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-06T10:30:25+00:00",
-      "resumen": "El Boletín Oficial de Aragón del 3 de diciembre recogía la luz verde gubernamental a los nuevos centros de datos de Amazon en la comunidad autónoma, que añade tres nuevos campus. Por si había alguna duda, está claro ya que Aragón es el bastión de Amazon Web Services en el sur de ",
-      "id": "3d6f205e53401407"
+      "fecha": "2026-12-07T10:21:25+00:00",
+      "resumen": "",
+      "id": "909756f13205c996"
+    },
+    {
+      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-06T12:47:30+00:00",
+      "resumen": "",
+      "id": "5b4fcc020141ec3d"
     }
   ]
 }
