@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T01:02:30-05:00",
+  "actualizado": "2026-12-08T17:11:30-05:00",
   "ventana_horas": 48,
   "total": 21,
   "categorias": [
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 5
+      "items": 1
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 41
+      "items": 45
     },
     {
       "fuente": "Xataka",
@@ -42,117 +42,171 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 8
+      "items": 13
     }
   ],
   "noticias": [
     {
-      "titulo": "Restricción de visas, recortes y amenazas: la batalla de Trump contra las universidades en Estados Unidos que aleja a los estudiantes extranjeros",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQd1FzV1dQSEZfa2hob2k1Z2FCN2d6Q0dSNHZia0otZk9jWDJGTUVJbENLSkZjbnV4NE13dVhMVnlfQnRQd2JDakk1dlM1Zm5WRGRhVU1qcXlPUG5uZkRvN3kzeEwyUnkzT3RaajZ4NFFuU2pGS1laSU1UcFRwRk8weGhncTBydjl5aEhoVGRCU0N6LUlhdS11akt3VGJJc3B3Qkt1ajdzTk5JVnZIYVpBRU53ZExKWDRkZGNsQVdyaVZUcEEzMlJCNzBYX3hON2g5U3BXRVlVOE1Bc2ZoQ2lQcVdaWmg1ZVlsc2cybWdjYTI1OWFzenZPMWJtbk9YYW1kSGVBUXBEVWFqMXhsTXFGVG41NGxfYkpfMmxOa0xnWGJ3RnBDSHU00gGnAkFVX3lxTFB3UXNXV1BIRl9raGhvaTVnYUI3Z3pDR1I0dmJrSi1mT2NYMkZNRUlsQ0tKRmNudXg0TXd1WExWeV9CdFB3YkNqSTV2UzVmblZEZGFVTWpxeU9Qbm5mRG83eTN4TDJSeTNPdFpqNng0UW5TakZLWVpJTVRwVHBGTzB4aGdxMHJ2OXloSGhUZEJTQ3otSWF1LXVqS3dUYklzcHdCS3VqN3NOTklWdkhhWkFFTndkTEpYNGRkY2xBV3JpVlRwQTMyUkI3MFhfeE43aDlTcFdFWVU4TUFzZmhDaVBxV1paaDVlWWxzZzJtZ2NhMjU5YXN6dk8xYm1uT1hhbWRIZUFRcERVYWoxeGxNcUZUbjU0bF9iSl8ybE5rTGdYYndGcENIdTQ?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-08T03:45:00+00:00",
-      "resumen": "",
-      "id": "188fc52754a64604"
-    },
-    {
-      "titulo": "Colegio Los Comuneros rechaza cambio de rectora y pide frenar decisión de la Secretaría de Educación",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUU5KWXNXLTlxeHpxaGxydjdWODdwTmd6VzlyVzY5TUlIVkkzTTM5ZHlDdnV2SnJwTnNLLUM5ZTBpaFJKd3VjdjZ6S2hCVHFybWU4Xzh3NzJMbFhFNGdabWt6MmNOaDYzcktKbkpNemJfQlpwMFQ0VXl6ZUxUc2xWVl9yS3Z6N25xRjJQYU83ZkJ5RWotVDMzcS0wZGZCbzVPQ3BGc3NaNklaSVZnTXo5Mjl5c0RHVnlwblpIWUdjRm5yRnVJZkN5VDExd3haaTBuRE01Vmw4OThKUzZSUnfSAfgBQVVfeXFMUGtCNDNvd2FmN29CbTBmSEQybzViRTlCLU4xVVcycFNBRTkwdmJCdHUtQXVVRkhPZkloUmJWZS1oZlltaVBDVVdzN2xvRVA4WXZublNieDRheThzcjVhVHZ3MjRnMFBZbWNLaklaWGlsVWlnMV9UOElCZVRzQVN2RnhlaTQyOVZIZ2VpU1FFaHBaRkkxRU5UUW1XWmdlcndEVjhBMDNnWmh1dGZjSXJCVm9WWC1DWnRvZmRfejN3eW5yWG5UVXJra1FLVVVWVDRvQ2xTZGlzdFAyMW1FQ016aVZua3JRVVMxMnZhTzA4WXhfbXd3d0habW4?oc=5",
+      "titulo": "OpenAI pone como ejemplo a Colombia y el buen uso de la IA tras el terremoto de 7.4",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRFJ1bmRjZWU3cjBZeDg1dXg3VnpqMmVCRmQ5cHFqa0lnSnNPV0k2SzU2SHZ2NmMxYUJmaU9HdzFvZXBVVXpzT3ByMXpJWWJaQlVtODhhMXlEVXdnZ2FROGF0UzBOaTVfQjRHVEZ5d1N3VjNMdHJmX3p4b0h5TEszM2o0bXFkaTZCejFBbS1XLXdCenUtek9UdzdTVWZ2VlJaakZyN2FNMmhnXzNkWmp1eFJfakVUWHUtaVBjY3A2RVJSQdIB3AFBVV95cUxOeGVwbG9YVzVfbnhNbHp3RXdMeTFsUV96WHdPY2lIMGpLd0dTaURSZ2wzY0tWV3kxODQ2QURGdm5RMGRFVWZEUW0tUHFyMjRyaG9ocE1yQUxiaWNIVlZyRUtuX1V0cEloTW5scE9LLUUtT1ZMbnFvYWVfTktheHNHZ0J4ZEpIUlhSNFR4a2FXYnk0bzM5N1BpVkhPdjVDcUtMNWdBZDlEcS0wZWVMSUZfWGp4WDlqNEJmTlltVS1zOXhJVVMwb1RpX1JPNm9OV1dWd3JwQjJEU24zdGZv?oc=5",
       "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-08T03:36:00+00:00",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T21:46:00+00:00",
       "resumen": "",
-      "id": "3a29af4c02ba745c"
+      "id": "172259b208764252"
     },
     {
-      "titulo": "Intelcia, grupo de CX: 5 decisiones de IA para 2027",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQREd0MDhiNGg1QjM3Wm5OSTBIQTExMm8wV0FOdS10TTRBRTh1MUxyYTRFSHRRb1BBR3lzNUhjbzA3YWtPdWVabkt6VHR5UGhZeXQwTkdaeFFOVFhPc000Rm95cXI0bWZaOE0xNW5LanVjZVZ1a3M3dHdOY1NRR0s2RGdLVms4aGc?oc=5",
+      "titulo": "Meta lanza en España Muse, su agente de IA gratuito capaz de realizar compras, gestionar correos y reservar viajes",
+      "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T21:40:01+00:00",
+      "resumen": "Si seguimos de cerca las novedades en inteligencia artificial desde Europa , probablemente estemos familiarizados con una situación: descubrir un producto interesante y tener que esperar semanas o incluso meses para poder utilizarlo. Lo hemos visto con Apple y también con OpenAI ",
+      "id": "0f5c5814175ffb19"
+    },
+    {
+      "titulo": "Universidad del Tolima recibe reconocimiento internacional en México",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRWxoLWxwdHBKdkd0Y091aGRGRzNwYklNUmJYN0dXNzRIelNsNzc0NXA5dWRNa2xNdHlCZWI0RVdhb3I1RU53SDRSQ2ZBUTgtcWJXYjA2TDRpTkZFN1dDTmt5c3Qtdjk3Nldfbkdpc2RuY2NockFrRkYwY2hoU3NsQ0oxLTN0bGJfZnhqVUdoOVlUaGxXZVM2MmRMaU9HRkl0X1cw?oc=5",
+      "fuente": "El Cronista",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T20:56:08+00:00",
+      "resumen": "",
+      "id": "20ead03717cafe53"
+    },
+    {
+      "titulo": "Participación de estudiantes de UTS en encuentro internacional en Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUnVVTWsxZS0tQ2RicFhkYVJnU29ZNUxZN3Y3S3liVTJYT1lFdUJ1cUxLRjZ2YXE4TlJMb1U4TG9kVnpTWjlJUnk1S1l0cDNXczJBaU1vQkdtVmVkOUxNY0IwNGtLWXJ1U0hvUDF4TU9aM0Q4SWpFdlduVDI4UHVtRDVmM3JhLWR5ckV3TTRCOFl2ZWNNVlF6MjY5WEhTVU41Qm1jZ21Eb0preVRLYTMxZWRtb1ZIWk1XMnY1bjA3X2NESDNRd3JaaU5RUGNDVXpIekE?oc=5",
+      "fuente": "Vanguardia",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T20:44:00+00:00",
+      "resumen": "",
+      "id": "d3f5472ed39e9f7b"
+    },
+    {
+      "titulo": "Cuatro tendencias de IA que mejorarán la operación financiera en 2027",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZE00WlVjTjVZNy1KcHRjM0RKZFp4Ykd2eTBLbThGT0lBT05uU2t6b05BcEdiY3pCVkJqWVVTUTJHaTZVWHItUXE2OEV3d0tES2VCZnlpQk1NTkhJcUFrc1pocFVBZ1o2YldUOU1CVnR1LTZiOUU5bjlUNjhlcmRicEFMU1dPcXZNN1hwbEVTZ1JnX0czTFJpUVJoRXJtOHl2UmV4dA?oc=5",
+      "fuente": "Portal ERP",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T20:23:41+00:00",
+      "resumen": "",
+      "id": "1ad6f7a1f911a86c"
+    },
+    {
+      "titulo": "Paloma Valencia: Colombia debe adoptar la IA o quedar atrás",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVEhaWTY3QVZNUnNlM09ORHkyTHdub3ZmX3RxRElsRjlsUTFqektvUmdRekMzRTFOUkhUVlZyeWtJQXhVZXNxeXIxQl9lbkpVcXNmdV90TTEyRlBuLUMzT0RzbFkycmFtTmVWWUV2aW82cjJRMlJYYjcxcXVpeFZLMzZQU2l6bUpmMHUzYlFRS2RzWWc?oc=5",
       "fuente": "El Ecosistema Startup",
       "categoria": "Tecnología",
-      "fecha": "2026-12-08T03:07:04+00:00",
+      "fecha": "2026-12-08T20:21:56+00:00",
       "resumen": "",
-      "id": "f58d746e70d8af9d"
+      "id": "d7b1ffafa6273359"
     },
     {
-      "titulo": "Más allá de internet: ¿cómo puede la tecnología transformar la salud y la educación?",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2dNczJFTDBhcE9xdE1yTDFlajdfeEdqYVhfaV9uNjRfZEpTV3JwSzV6UmItc0lIVmRGQmFDM0hwb0tpdG1Oem1ULXA1RGVaclhSQkFxZTk2UldOZDBHVmZrbTl1eUlkWDQ5a3pKd3JFRnctM1d2eWE5MUc0ajIzbm9GeldLMWtvWmIyYlRmVGdFTUg5Zmt4VVlyaHI3MHdIdHB6UEl3bGMzQ2VDb0htMWhRX1lCNkF5bkhrZjB2a0MwOUhpOVlkYnl3?oc=5",
-      "fuente": "Publimetro Colombia",
+      "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+      "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-08T01:15:35+00:00",
-      "resumen": "",
-      "id": "3ff66c8bddd860ad"
+      "fecha": "2026-12-08T20:00:26+00:00",
+      "resumen": "Cuando ChatGPT llegó al público en noviembre de 2022 , era difícil imaginar hasta qué punto la inteligencia artificial iba a cambiar la industria tecnológica en poco más de cuatro años. Hemos visto cómo Nvidia se convertía en uno de los grandes protagonistas del sector , cómo las",
+      "id": "0fbfb1fe03102e20"
     },
     {
-      "titulo": "LA INTELIGENCIA ARTIFICIAL SE ABRE PASO EN LAS COMPRAS NAVIDEÑAS DE COLOMBIA: EL 53 % LA UTILIZARÍA PARA ELEGIR REGALOS, PERO LOS CONSUMIDORES QUIEREN MANTENER EL CONTROL",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQaDZQQTYtaUZCaWxHMmh5WVEtS0UxWF9ReXQwRW9BQ3UtQ043UVhaZ3RhTXh2NjRERmhUTkM1a3NZUFlQVTlkNkhyMmE1TnNmRTNqeUVwd1l2a1FfV0w5RjJMUDFoNVNHRGZqRjhfTlNsbVI4QlFxTXN2Z084Vkl4QXNQSmhuWjY3aVc2SnRMS1ZxOXFZaGJhQXNuY0drdkN4UDFZU2dvc2pCNlFkbzBkMGpINHh3X19sbi15c0F1VGVCcjhzcDJWb2RaTWN3aTJIa2VsRlM4eWdhWHNjeU9nNWUxTU9ydGFpZ1RWM0k2YjVpRWZfWUZwdzN5eEdVdXFYM3ZVNGRYX0gxekI3NDJXQ0ZjQ1Ayd29oN0laTnlVTjRFTEp3LUltbWVQbWZ1ZWpC?oc=5",
-      "fuente": "DDC",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-08T00:33:39+00:00",
-      "resumen": "",
-      "id": "fab6ed1c24053b8b"
-    },
-    {
-      "titulo": "Contribuye UdeC a evaluar avances en sustentabilidad de 17 universidades",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EZjl6SzJCWHMxaVN1WjJvMkItanVoeUQ4eGdDVEtMSU1nbHZuZmNQV0djazZ6elpYY3lZRmhBUGg4R2pFeVZNWDRGQWZHTVk?oc=5",
-      "fuente": "El Comentario",
+      "titulo": "'Tienen que seguir': Ministra de Educación avisa a profesores de Colombia por periodo de transición con servicio vital",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZUhHX2VxcEN6c2R1Vm9xdkp5a1VoU0xhMHBBTU5uYlBJS3ZCbV9XMTdTdW1tU2NMNms0ZGFSdUp3b3VSZk1tbmk3MHI2eW1IRENudExLemNSQWx3N0l2WGVib0FlVlJjeFNIQ1RhcmJXYThmbVVFam43TFBBRWxDRFZyQkFXemlYV09HNjVCT3ZPa3Z3Vk1SMXFWb1F6TXBLcEhrUTgxOTc5X3A0ak9XQXFyTXRBaUJpYnJNWDVkdEVfR1lFdkNzaVdJU0F2ekFud21rV1loMzUteEk4ZG04SXpQejVLU1UySVYyOEpPVFB0SjJhbjhoeA?oc=5",
+      "fuente": "RED+ Noticias",
       "categoria": "Educación",
-      "fecha": "2026-12-08T00:31:21+00:00",
+      "fecha": "2026-12-08T19:25:33+00:00",
       "resumen": "",
-      "id": "bb1ecf7dd236028e"
+      "id": "0645b8f009f47658"
     },
     {
-      "titulo": "Jóvenes de Montelíbano y Tierralta se graduaron como técnicos con el programa Becas Educar para el Trabajo",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMEw4UlA2TzNfdVBwT0kxd0QwRnVsa2RjVWRLQUhLOEdCYnZDbEFFYXN4U0Z6QzM0elZjNHRVUFFPaEROeUhRNWVuTkF3YXFMWlhJZmVNaG1UY1NEQkpTbFJnOXEyU1Nnc2kxREZrcUpMU01zZTBmZmxiemtZMmIyWnF1UUtSd25vU05sUmJ5bWRUY3FWcHZWa3pfSmUwYlM5VVZDVGV0TmVBckMwYk5ZRUktNDRXb0NWd3BuZ0FXN1VYR2JBTkh6d3NpN2E0RTVvV0hHNm1Ld0ZDNXVtMDJiTVZwbzg1VndIMVJXUjRFWUFIZGtUX2I2QUZ2d3pQd3d2QVE?oc=5",
+      "titulo": "Bogotá otorga becas universitarias a los estudiantes con mejores puntajes en pruebas Saber 11 de 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHTDVYbjNIYVZ5ZTVMZnZzQ1g0U09tZElMc1VWYWpTZ29aeGVtSUtQbUxNWW1DY2g0emgydUJOY1J6bFo0RDBQLVRKRExOZm8wZEZmNnJkNkdpRDM4WnJ5cUlKNXFCTG9BbFdFb0psYjB3ZHBTZ0lMZHNhWQ?oc=5",
+      "fuente": "Noticias Día a Día",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T19:11:46+00:00",
+      "resumen": "",
+      "id": "ce1e040cabcf017f"
+    },
+    {
+      "titulo": "Ministerio de Educación otorgó acreditación de alta calidad a la Escuela Superior de Administración Pública",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXZNTzN1NW5wT3ltV3AxZE1IYkQ4UU1ZYzlfNFJLamZ4eWVxQmZYRFhfc2FlbGRiLVlISHJmMGlvSzFFcXc4cWtIRUk2czZWT2VXNHduOUcxNjkyMlNtOFdnNXFpMW51bk8yUl95YzBvWndNdHpnejBGZnJYQkd5bFhkTWdRUG9HNklzODUyT0RFWW5NYkFDV2xFUWMtSkZBMlNDZERSNGhiLUV1dlNXbk44aHNEZw?oc=5",
+      "fuente": "IFM Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T18:56:32+00:00",
+      "resumen": "",
+      "id": "1f5f506828327fd7"
+    },
+    {
+      "titulo": "Solo el asteroide que extinguió a los dinosaurios destruyó la biosfera más rápido que la humanidad",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/solo-asteroide-que-extinguio-a-dinosaurios-destruyo-biosfera-rapido-que-humanidad",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-08T18:00:20+00:00",
+      "resumen": "Hace 66 millones de años, un asteroide de unos diez kilómetros de diámetro impactó contra la península de Yucatán. En cuestión de semanas, una nube de polvo fino de roca pulverizada envolvió la Tierra, bloqueando la luz solar y deteniendo la fotosíntesis en todo el planeta, marca",
+      "id": "7daa418e4137fc89"
+    },
+    {
+      "titulo": "La Gobernación de Córdoba graduó a más de 1.800 estudiantes del programa Becas para Educar",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdWVJSjlvLWduanRNNnVqRnZSQVN1UUpNNTRLVmxxMHVSMDU2Y3FNdVF6S0NEQXl0MXFYa1V3SFZ4U3pYZWhLcjdkS01HTzRVYjlWX0hOTGNzamR4dl9vaWlqZWYzQUduQ3JjM2dDNmswTndGX1BfM3N0WWYxaDlTU1FwSk82NS04T2lfOHR6LXVjWDlpU1pKTkZQZ2lZbzM5S1ZiN2IzRzJXaGRwbGNLQW1MbkJCV1J4QmZjSzZpYWhwbmNEVEh3VTNnci1iVHlJZ05RS3hQZnc2VVZZTTgwby1rMUc4NFVLbS04?oc=5",
       "fuente": "ELHERALDO.CO",
       "categoria": "Educación",
-      "fecha": "2026-12-08T00:07:46+00:00",
+      "fecha": "2026-12-08T16:21:08+00:00",
       "resumen": "",
-      "id": "8c0d9f9a76307612"
+      "id": "dca60ef246e2b7ab"
     },
     {
-      "titulo": "Los mejores estudiantes de Montería emprendieron su viaje a Madrid y Roma",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTN6Qm9HY2VldkhhcHB5a3R5RGFMcmFyVW5rNmllRDczNGRXdnVYeTZ6dS10SXgyRmJWcW1WQ2pVb2wwdzBKR0xKMk5mZTJ6QjNVb0ZRYXZXX01jM0EtTzRIZlVPdV9xSGh3M0FTUjlpX0pOenpHV1ZiRWs1bDIxdXktQUlwQ2NUQmRIaUpXRFI3MkkwNDRkaDZ1VDJoVWxSVGYwVzUyM0EtYnl6WHZ4Uzh5T2FLMld5TjZaQk85ei1CVDBSSU5wQzd1dDM1TnJXOWVPRHVR?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "categoria": "Educación",
-      "fecha": "2026-12-08T00:02:14+00:00",
-      "resumen": "",
-      "id": "2de2e45211343a97"
+      "titulo": "No hay rap entre los tops del año de Spotify: más que una decadencia, es la invasión de música pensada solo para tener de fondo",
+      "url": "https://www.xataka.com/musica/no-hay-rap-tops-ano-spotify-que-decadencia-invasion-musica-pensada-solo-para-tener-fondo",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T15:30:21+00:00",
+      "resumen": "La canción más escuchada del mundo en 2026, según los omnipresentes resultados del Wrapped de Spotify, salió en 2022. A su alrededor hay temas rescatados de 1983 y 1998. Y como anti-dato relevante, y tal y como señalaba la cuenta especializada de X RapTV , ni una sola canción de ",
+      "id": "2bc175bfbc03237d"
     },
     {
-      "titulo": "Uno de cada dos consumidores usará inteligencia artificial para sus compras de fin de año",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ1l5U3YzNi04WGx5TkUwYTlUMFRpaUhkaUc4NEhFVUEwM3U2SjZoY1U1NUx1RXhiZ3Jzd0lZTzZHUGhrZDNMUGprS1VaNV9BY1hUZUs5MEMtU29ZZzZFSnZuWW84TW5iSm1EUnlmQVJnSkZrT2NHdUpCOTA1N09ObHBEZTVmTF9XbGpoMGY5blQ5NC1wV0hfZWdyRVN3dXh4UmJpS3lHM19JV0hYSUdtS01MQ1NXRmlnejVNTDUzOXFnc21URDdrdnN3UFpVQ2NzMEFWMHc3T3FOLUNkY09ZRFJB0gH2AUFVX3lxTE9MTlBWSEZucFZLZ3RLWkVOS2I1SV9faGFfaV9BNTlGVXBqLURPZ1ZHVlM5QlAwblcwV2VKem9uRExLZ0JfQ0dtVmo2clRJY1djQlMwbjVFal9IaG1fQ0FUQWJGd2F3NnJaSUNyMGsyQ0RrMFl0YVVsczZlTmQ5dkJuU2RzNjAzdldyRDEyT2tFajFETmFNNmNJSXN5MjA3WkpLNG4xamJETENJX3JKV1NHclcyclBGbDZ5NDlVNFluVmZMc2NWQXZibnlmcHFNNjZ0a2xMR2hncGI3Ymh5ajFVb0FYSFk3WUNmYW96QnR6Y29NSzhMQQ?oc=5",
+      "titulo": "De casas sobre el agua a las aulas digitales: educación en pueblos palafíticos del Magdalena",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZzM2RmozOFJPZkxzdWRZVFRMVVZCTEg0bmJCT0dkQW5mcnVpSHNjUVNOT2NrQzdvd2VHRDQ5eGkzVE11WnhBekZOVHRwUS1rd2lPWTJLbE0wVjllY25tUWFnckJtdzQwRmhlVUdPd01KMzhnRVNBZUtfbmRNOFBja1ZBM2hfd1NabGl1UExIVFhFZkZ1NTJxdXdCT2tkZUcxMGdwcFhHeVpuNzFOWUlVbzhFbmROSFVRSTI4QUU5RE5kUmRjNUtwa1U1SzV0TTYtZHpNWE0wQklteFXSAe8BQVVfeXFMTWV1S0RXMk1ycldIRTc5Zll1NVJSWHNpY3NMVlhJMGR6bTBqSnVtdUZpa0s3T1JjczF5WURyUGo2WFVzQU02RExRa3hMR1ZJcWtPU0dYTlZycXlya0VocVhmX1JvUnFubnhXOWRrSFd1UGRLS1VaMy1NR3NMNzVPcnF1MEpDSV83YmZUdUQxb3dwX0tzQWVGem1KT1R4bU5XUFZ1eDBFZTkyV3VRRzBFeTNQWWluMEhnRXpHa2Q5LUZzM3MyV3BXUXRtU3ZqQWNHejlZZDdHM1NWeEh0ZDhNMXdpNURUSnN1OFpHZkRjYTg?oc=5",
       "fuente": "El Espectador",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T23:22:02+00:00",
-      "resumen": "",
-      "id": "d792d0e6e79a3576"
-    },
-    {
-      "titulo": "Celulares iPhone 18 Pro y Galaxy S26 como los reyes en ventas de la gama media en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdks0Sy0yTjFSSEdLMUlmUFJZeVVQOHBhcktfdjZEV1Z4UXZzQzEyVjYtSUVJTzI2R0dEb1cwVEtxSmV1SHExVjBIZHpwRnB2XzBmOVNBd2hkVFlBMWxfZ1FWazg0ZGNRUTQySDRVSUVnNHJLN1NXWTBVMG1xM21CYno3ZDMxb19OOHJRQjA3OXUwdndtSjVEMUt6N0JNZmh6S2hvNWtsaEFGM3NVOVhqU1d0a0hOQ0U?oc=5",
-      "fuente": "Colombia.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T23:10:42+00:00",
-      "resumen": "",
-      "id": "6ed9a57c4899b752"
-    },
-    {
-      "titulo": "Cepal: solo 2 de 9 países financian su estrategia de IA",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDdHMkU5R0hscE9pdnF0TGZsNkFYMnVPQWtvb2R1RXNKUGpkNFpra2R5NnZjUGtyam4wMGNmZmYxRE13QjNGVGdXdUJ0R3BNVG5yc3pqdFRrRHBVbllraENYeDRBU0FOdVBSN1FlXzhyVDN0NXVSdjliYmpSVUp3UVZ1eGVMbldzT3ZscVl3?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T23:06:39+00:00",
-      "resumen": "",
-      "id": "5962d589d58404f3"
-    },
-    {
-      "titulo": "Presidente Abelardo De La Espriella le cumple a los beneficiarios del ICETEX: cerca de 11.000 han logrado acuerdos de pago con la entidad",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMzZJSEFycHBnNXRHMmFLWGpJZkhJTWFEaVhObWFHazBZZDdOOHNvNEhOUXlFV1U1bi1BbnQyMVhQYjNmYXVSUU9hUEdPR2ZPemtDdHlOV3pTcjMydUk3dFA2SFhwMzlzcVYwdDA0cjB0NFdfUnFKU3N3TUM5VXIzbVVCVVZwbFFfQ00wOEhPTDBLYTBWTVBCQXRTbm1saWRDV2JvWmNFWlMyc1ZjSko4TkNGM0Z3Z2RuTlJ3dTNpZ0lJQ2c5bFNiOXNDa1lJM2k5NE9vc29NQXQ?oc=5",
-      "fuente": "ICETEX",
       "categoria": "Educación",
-      "fecha": "2026-12-07T22:59:02+00:00",
+      "fecha": "2026-12-08T15:16:34+00:00",
       "resumen": "",
-      "id": "922a8d2146e1910a"
+      "id": "fc6fffd58da4c9c8"
+    },
+    {
+      "titulo": "Estudio detecta el auge de una nueva generación de emprendedores gracias a la IA",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc1YzRUVpdllyTWgwY0ZzS3NGU0lMcU42b3J2OWN2UjFWLWlIdHg2YjRMU2lwUWpKa0JxdzRyc1FtUVFTZFd2ZTJPSFNQeUVCX2p6dVlVNmRqaHppbV9EMlRSYUI1dTN0NkRXNzJzUzBXd0V2MGFlSU8zS3Z0TDdGakxWZnJyTW9WSmdzcUFlS3Znd3lSLTFFb3JScXBueTZrckZvZlUxcWtfZWMyb1UtdUxrWVpBdWxQT0FNQW4yTWxJSTR5YUs4alN30gHAAUFVX3lxTE9mck9Mb045LUROTVV2ZWVWYlgzWmpzRmVJLVZjdVNRZ0RpVXZCcGotTVFMZ0ROUG5FSXJKQ1FZZE52RUFUYVlNM0V5RmdBRlhjNW9fMnVsRWNxVXo2azM2eXM5VFY5RFlRQlV2MmVRRHVJQ3p3N3ZkbDZER2NSMkVOZnZuQXV5RERPNzMwSFp3WUVuRW5PdXJucnh1X0lmT3JvLTlydEZMUzQ3cUx6ZTR2aE9ydmFKZWhKQnlabVFDYQ?oc=5",
+      "fuente": "Diario El Mundo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T15:10:13+00:00",
+      "resumen": "",
+      "id": "996a788f69f377d5"
+    },
+    {
+      "titulo": "Resultados Saber Pro 2026: ¿cuándo salen y cómo consultarlos paso a paso en el ICFES?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXRIYjdpT1AtV2tmY201ZE0wLU8zM3VnLUxXSXNCc3hzNG9OVXJYRXd5S19PN2dTTFFScTV0ZW1PSkdXMEhlUG5ZVUdOU0ZYY2tSemFmdGxsSURrZzdYVHkyV29rZ21hWWJETjdieHdLeVhqc3pLMHBhUXJmU251MGdYLU1vOHRvRERWVzBkRW93a0N0Z3AxbWw0cnkzMEN6TmJ6VDd5cHo5WVl6UU1peGJPdUx0OC1PRy000gG7AUFVX3lxTE5ES2tpRVRfZmFWUTdfTjJrZXRsSDEyVDJEUGVCa3FSZ1kzNzRrSGc4WTFzSWJDNmtFbU1qWWhTbjR1LXVHeUJXODZQMWJVZGphWFFxM3lPcTg1cXdDOVhvY2hPVEJLdjhKRnc3WVQ3Y3BjOThXOGdCVVUwSWlCbG11UU9jZVhvWEVvVjF5NUVuX1RQZ1lJcXVybkJPZzYtdmFLMjlhZU9GRWxqcjlZa0ZrekdvazgyN3ZEblk?oc=5",
+      "fuente": "La FM",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T14:52:21+00:00",
+      "resumen": "",
+      "id": "dca869c5319616bb"
+    },
+    {
+      "titulo": "El negocio de venderles inteligencia artificial a los abogados",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3N0UEdkRzZEeUIzZXY0NU1oU2ViMFVfWEVSMG1SLXBxS29SbVZiZFl3N2I4Y1NXZW5wVDhvVnpwOUhwTUxKMmJRY196aWRoc3djSGlYSTNKOW9YWGUweVc2OWJGZ1A5MzdYeWJyWkhiX1hjZmxXU1pFS1hrM0x4QmpsSUFUc2lYVmNOVW5YTnMza0VCWEtTLTI3dldmU1ItaFMw?oc=5",
+      "fuente": "Forbes Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T14:04:17+00:00",
+      "resumen": "",
+      "id": "56b5ea7a55d26316"
+    },
+    {
+      "titulo": "Francia ha decidido pasar de Windows a Linux: cuánto ahorraría España si abrazara el software libre en la administración",
+      "url": "https://www.xataka.com/legislacion-y-derechos/francia-ha-decidido-pasar-windows-a-linux-cuanto-ahorraria-espana-abrazara-software-libre-administracion",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-08T10:30:19+00:00",
+      "resumen": "En un movimiento de soberanía (o chovinismo), el Gobierno de Francia anunció esta primavera que la DINUM , su dirección interministerial de lo digital, abandonará Windows y pasará sus ordenadores a Linux , y que todos los ministerios deben presentar antes del otoño un plan para r",
+      "id": "0193ea10538306c5"
     },
     {
       "titulo": "Colombia pondría impuestos a los servicios en la nube: ¿qué pasaría con las empresas y los emprendedores?",
@@ -164,42 +218,6 @@
       "id": "d0ada5d51ae29bca"
     },
     {
-      "titulo": "Lecornu promete inversión en educación en la recta final de las negociaciones presupuestarias en Francia",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRm94UFRaMnZYbUY5WnFHaU1zdUtxMjJucUtnbWJkTGJKaEdIUjZXbkRVQjV4ai1PbFU1Z3pvOGtIb29tTkJDWmM1M1piaVNJUVNseldHdy0wX2lURVNfQlViU0w2ZlMweFB2dlI4TEc2RFNnQzlVLTF1RG1nUU9nd3RKQ2J3c1pNN1EtcjI5ZmtvWEtCVDRlLTdEVkN4MUZIdkpDNkMwS21vQ0xQTjN1WUlNajZMU0N3RXZLV19ZYXE0R3BVU0RJOGRkUDk4cnFZdXVwUE53SFFYWlI3QWRpQW9rQ2FlRmxwLXfSAYQCQVVfeXFMTlpRMjlmSDl5V3QtR1ZMdHpZOHNSMUktZUVNSG4xZm8xSFY0YTcwd0I3UVVIbmVWNENtTmx6WmNURHE0T1dNZkwxNTdMbGVpRkdHbUFOX1hNZjZWLTJCa3kwaE8xNnU3ZXh2LWFHWDQzSWttUFBvcXlNNVRvVE9wb05BR185SWdxbmJqLVB5RldFNng3dWVLVUJ0bncxTjRhdG1LcUtaQzBYR01qN08xOVVMYW9pZTJjRnF3eV9UZU5SdmJydEZKX016YkoyOG5qTW8zY2hzUi1YdTdkY2VoV1VLdG1TVm1FbVlNUFlTZVF6UDBUWGxSUzFOTU1RRXo3S3hfQV8?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T22:11:00+00:00",
-      "resumen": "",
-      "id": "2c89ffb85cdea771"
-    },
-    {
-      "titulo": "¿Cuánto gana un congresista en Colombia? Proponen modificar sus salarios en función a la formación académica q",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUjhURDM0NzU2S0xBdmRmYWZ2WnJ6UDBDeDlzYkZrRHZDWW5kd1J4YmpMVF94ZmlFazhqR3BjX2ZhZTFZU0lZODhTa1JJdW5HZHJUQmUzM1lJXzBVNERNa3JYdFE4bGxYdm1lMk4ySlh1Wm5BTzRaU3Z4dFM3QVB5V0wxemZNSjIxRmtyZWVpWXFITG00c09hdlJPR1JRUm9nLWxScVpkQmhEMW1lTjY5TEpESm1YSWt4QkoxRkF0R3MybGpDd3dXWHItNWxRNkljb0d0dmhWSDFNNmw2WXlPVWxkeVNvZjk5RnJ0cVB3ZHNrUnJOdXfSAYoCQVVfeXFMTU13MlR6UHJtdjN3bGt0V2NDUUJSQjFJcTh0RjN3UFhpM0hUWjNCaWx2RzlxNkFVU3pXX1IyQ05zelo5dlJIaFowVzVETFc1UjFQXzJaSTZoX2VmVzNhN2hjSzBGR1dLaEY0aXpVWXNuMGo0aDFDSE81NTRySENER09ITldOak50TkpraWl0VWJvMWVoYlU4ZWJoSHdIc2xJa1RlUXdYZ29ZTnVmMVM4LVNCTTZjeDFsRkQxWVZ6SHFYbUtHT2tzallxOXN5MDRCSzZ1X21USG5qTjdjOHQzaUs1ZHdNODJULWtHYWw4TlA3RDBuNnQ0V3hfV29Bc0h4UXZDaFRIenZ4clE?oc=5",
-      "fuente": "AS Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T22:08:06+00:00",
-      "resumen": "",
-      "id": "17fbf1c9d6218785"
-    },
-    {
-      "titulo": "¿Tu próxima entrevista de trabajo será con una inteligencia artificial?",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmZrTTBhRGc4Z05KcDd5VTZDNDRGdmNtVUlaRWNhMmY3OW1VejZZOEJPV3FtcEE4VFlzRkoxTUlyVDRSZWhkY0w3TlFyblJmRjNXRzJIQmY5aTRHeS1mSHVoTmtVMnBYbWNUaXYxa2hfblQ4ZjFnT3ZDU0NwdEV0ZS05ajhJYmNBSXQ5a2gzbEpzTTVnTG5fRnVhT1BrRUZhVkR5bk5nQ1VhYzlNM3BtQXVFVGI0bEdubFE?oc=5",
-      "fuente": "Publimetro Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T20:03:13+00:00",
-      "resumen": "",
-      "id": "5be8ccc7ea596f85"
-    },
-    {
-      "titulo": "Negocios digitales e IA impulsan creación de empresas colombianas en EE. UU. al cierre de 2026",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQUFWeG5PMzFVYzQxTmpHZm1vbTNKM3piOWxPbzVKVEdaZk5zQ2tsdTBiUkV2YVNOWjh3TUtKa3d1Nk51eFYxcUhWUzg3UmNLd0J1eGF0V0NzeHg1NkRWS2VLbkhQWVdSQkp6cGlhVjM2V2FyTkJjNWliZEJYXzQxV3ZHZHN3bkNBby1rVTFTZHlaaUl3LTBILWUtUUNLV01mZUd3Sm91RENUZ0hxRHVqMmJ2cF9veVlhRV8wdDRheUlXSmR3c0wyRk1RUkVDRTREMzRuX3JQUm9JQdIB2gFBVV95cUxNQUFWeG5PMzFVYzQxTmpHZm1vbTNKM3piOWxPbzVKVEdaZk5zQ2tsdTBiUkV2YVNOWjh3TUtKa3d1Nk51eFYxcUhWUzg3UmNLd0J1eGF0V0NzeHg1NkRWS2VLbkhQWVdSQkp6cGlhVjM2V2FyTkJjNWliZEJYXzQxV3ZHZHN3bkNBby1rVTFTZHlaaUl3LTBILWUtUUNLV01mZUd3Sm91RENUZ0hxRHVqMmJ2cF9veVlhRV8wdDRheUlXSmR3c0wyRk1RUkVDRTREMzRuX3JQUm9JQQ?oc=5",
-      "fuente": "Portafolio.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T19:58:25+00:00",
-      "resumen": "",
-      "id": "06cb8a07d6e7a560"
-    },
-    {
       "titulo": "La demanda de energía de centros de datos llega en pleno El Niño",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWm1wdFgtWVdQY3pVM0pGZ3dLek55RGJqTzRkWmNHdHhvakUzTEd5NkpJX0k1OHZzV3pzZ0o0V3VlMUQ3cjFRVHdKTGg0ODVoSnlTV1NlYmhiMlRsTVBYc1EwQ3pITzhQX2dBVTBWc2ZUM1BMVEEwVXgzSjBEZ1lOTzN4WGNER1c0X3FBVTZTMjBoSTBoNWQtb3JDZWdDMDItVG41LTVtcV9yMks4?oc=5",
       "fuente": "Impacto TIC",
@@ -209,15 +227,6 @@
       "id": "422ff3dcc55f26e5"
     },
     {
-      "titulo": "Entre el trabajo y lo personal, tengo media vida en mi portátil y móvil. Estas son las tres herramientas que uso para protegerlos",
-      "url": "https://www.xataka.com/seleccion/trabajo-personal-tengo-media-vida-mi-portatil-movil-estas-tres-herramientas-que-uso-para-protegerlos",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-07T11:16:24+00:00",
-      "resumen": "Entre mi vida personal y lo que manejo a la hora de trabajar, mis dispositivos están llenos de información importante. Es una mezcla curiosa: tengo guardadas desde fotos de mis sobrinos a facturas o datos bancarios. Siempre pienso que esto es bueno y malo a la vez , puesto que es",
-      "id": "8e8492c900f0e452"
-    },
-    {
       "titulo": "Wärtsilä: datacenters de EE.UU. frenan térmicas en Colombia",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGRnMUxIMmlDNEZxbmRrcWVXRVFSMzdvOWNfZWtNWFdiRFl4SmNvTUp2STh0NFB0SnR2NlZGM0xvdU85eGlrakZWbEF2WVpTVjJUM3hHUXlEVFlYYmplcnZDM2FweU5UNmV2XzBsbHljdjh0M0s0Z1FVUmJGa2J5d0VSa0wwbnhWMDdnX2dhNXZpdw?oc=5",
       "fuente": "El Ecosistema Startup",
@@ -225,15 +234,6 @@
       "fecha": "2026-12-07T10:21:25+00:00",
       "resumen": "",
       "id": "909756f13205c996"
-    },
-    {
-      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-06T12:47:30+00:00",
-      "resumen": "",
-      "id": "5b4fcc020141ec3d"
     }
   ]
 }
