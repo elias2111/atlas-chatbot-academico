@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T19:16:07-05:00",
+  "actualizado": "2026-12-08T01:02:30-05:00",
   "ventana_horas": 48,
   "total": 21,
   "categorias": [
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 6
+      "items": 5
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 40
+      "items": 41
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 48
+      "items": 50
     },
     {
       "fuente": "Google Noticias",
@@ -47,6 +47,96 @@
   ],
   "noticias": [
     {
+      "titulo": "Restricción de visas, recortes y amenazas: la batalla de Trump contra las universidades en Estados Unidos que aleja a los estudiantes extranjeros",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQd1FzV1dQSEZfa2hob2k1Z2FCN2d6Q0dSNHZia0otZk9jWDJGTUVJbENLSkZjbnV4NE13dVhMVnlfQnRQd2JDakk1dlM1Zm5WRGRhVU1qcXlPUG5uZkRvN3kzeEwyUnkzT3RaajZ4NFFuU2pGS1laSU1UcFRwRk8weGhncTBydjl5aEhoVGRCU0N6LUlhdS11akt3VGJJc3B3Qkt1ajdzTk5JVnZIYVpBRU53ZExKWDRkZGNsQVdyaVZUcEEzMlJCNzBYX3hON2g5U3BXRVlVOE1Bc2ZoQ2lQcVdaWmg1ZVlsc2cybWdjYTI1OWFzenZPMWJtbk9YYW1kSGVBUXBEVWFqMXhsTXFGVG41NGxfYkpfMmxOa0xnWGJ3RnBDSHU00gGnAkFVX3lxTFB3UXNXV1BIRl9raGhvaTVnYUI3Z3pDR1I0dmJrSi1mT2NYMkZNRUlsQ0tKRmNudXg0TXd1WExWeV9CdFB3YkNqSTV2UzVmblZEZGFVTWpxeU9Qbm5mRG83eTN4TDJSeTNPdFpqNng0UW5TakZLWVpJTVRwVHBGTzB4aGdxMHJ2OXloSGhUZEJTQ3otSWF1LXVqS3dUYklzcHdCS3VqN3NOTklWdkhhWkFFTndkTEpYNGRkY2xBV3JpVlRwQTMyUkI3MFhfeE43aDlTcFdFWVU4TUFzZmhDaVBxV1paaDVlWWxzZzJtZ2NhMjU5YXN6dk8xYm1uT1hhbWRIZUFRcERVYWoxeGxNcUZUbjU0bF9iSl8ybE5rTGdYYndGcENIdTQ?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T03:45:00+00:00",
+      "resumen": "",
+      "id": "188fc52754a64604"
+    },
+    {
+      "titulo": "Colegio Los Comuneros rechaza cambio de rectora y pide frenar decisión de la Secretaría de Educación",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUU5KWXNXLTlxeHpxaGxydjdWODdwTmd6VzlyVzY5TUlIVkkzTTM5ZHlDdnV2SnJwTnNLLUM5ZTBpaFJKd3VjdjZ6S2hCVHFybWU4Xzh3NzJMbFhFNGdabWt6MmNOaDYzcktKbkpNemJfQlpwMFQ0VXl6ZUxUc2xWVl9yS3Z6N25xRjJQYU83ZkJ5RWotVDMzcS0wZGZCbzVPQ3BGc3NaNklaSVZnTXo5Mjl5c0RHVnlwblpIWUdjRm5yRnVJZkN5VDExd3haaTBuRE01Vmw4OThKUzZSUnfSAfgBQVVfeXFMUGtCNDNvd2FmN29CbTBmSEQybzViRTlCLU4xVVcycFNBRTkwdmJCdHUtQXVVRkhPZkloUmJWZS1oZlltaVBDVVdzN2xvRVA4WXZublNieDRheThzcjVhVHZ3MjRnMFBZbWNLaklaWGlsVWlnMV9UOElCZVRzQVN2RnhlaTQyOVZIZ2VpU1FFaHBaRkkxRU5UUW1XWmdlcndEVjhBMDNnWmh1dGZjSXJCVm9WWC1DWnRvZmRfejN3eW5yWG5UVXJra1FLVVVWVDRvQ2xTZGlzdFAyMW1FQ016aVZua3JRVVMxMnZhTzA4WXhfbXd3d0habW4?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T03:36:00+00:00",
+      "resumen": "",
+      "id": "3a29af4c02ba745c"
+    },
+    {
+      "titulo": "Intelcia, grupo de CX: 5 decisiones de IA para 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQREd0MDhiNGg1QjM3Wm5OSTBIQTExMm8wV0FOdS10TTRBRTh1MUxyYTRFSHRRb1BBR3lzNUhjbzA3YWtPdWVabkt6VHR5UGhZeXQwTkdaeFFOVFhPc000Rm95cXI0bWZaOE0xNW5LanVjZVZ1a3M3dHdOY1NRR0s2RGdLVms4aGc?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T03:07:04+00:00",
+      "resumen": "",
+      "id": "f58d746e70d8af9d"
+    },
+    {
+      "titulo": "Más allá de internet: ¿cómo puede la tecnología transformar la salud y la educación?",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ2dNczJFTDBhcE9xdE1yTDFlajdfeEdqYVhfaV9uNjRfZEpTV3JwSzV6UmItc0lIVmRGQmFDM0hwb0tpdG1Oem1ULXA1RGVaclhSQkFxZTk2UldOZDBHVmZrbTl1eUlkWDQ5a3pKd3JFRnctM1d2eWE5MUc0ajIzbm9GeldLMWtvWmIyYlRmVGdFTUg5Zmt4VVlyaHI3MHdIdHB6UEl3bGMzQ2VDb0htMWhRX1lCNkF5bkhrZjB2a0MwOUhpOVlkYnl3?oc=5",
+      "fuente": "Publimetro Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T01:15:35+00:00",
+      "resumen": "",
+      "id": "3ff66c8bddd860ad"
+    },
+    {
+      "titulo": "LA INTELIGENCIA ARTIFICIAL SE ABRE PASO EN LAS COMPRAS NAVIDEÑAS DE COLOMBIA: EL 53 % LA UTILIZARÍA PARA ELEGIR REGALOS, PERO LOS CONSUMIDORES QUIEREN MANTENER EL CONTROL",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQaDZQQTYtaUZCaWxHMmh5WVEtS0UxWF9ReXQwRW9BQ3UtQ043UVhaZ3RhTXh2NjRERmhUTkM1a3NZUFlQVTlkNkhyMmE1TnNmRTNqeUVwd1l2a1FfV0w5RjJMUDFoNVNHRGZqRjhfTlNsbVI4QlFxTXN2Z084Vkl4QXNQSmhuWjY3aVc2SnRMS1ZxOXFZaGJhQXNuY0drdkN4UDFZU2dvc2pCNlFkbzBkMGpINHh3X19sbi15c0F1VGVCcjhzcDJWb2RaTWN3aTJIa2VsRlM4eWdhWHNjeU9nNWUxTU9ydGFpZ1RWM0k2YjVpRWZfWUZwdzN5eEdVdXFYM3ZVNGRYX0gxekI3NDJXQ0ZjQ1Ayd29oN0laTnlVTjRFTEp3LUltbWVQbWZ1ZWpC?oc=5",
+      "fuente": "DDC",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T00:33:39+00:00",
+      "resumen": "",
+      "id": "fab6ed1c24053b8b"
+    },
+    {
+      "titulo": "Contribuye UdeC a evaluar avances en sustentabilidad de 17 universidades",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EZjl6SzJCWHMxaVN1WjJvMkItanVoeUQ4eGdDVEtMSU1nbHZuZmNQV0djazZ6elpYY3lZRmhBUGg4R2pFeVZNWDRGQWZHTVk?oc=5",
+      "fuente": "El Comentario",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T00:31:21+00:00",
+      "resumen": "",
+      "id": "bb1ecf7dd236028e"
+    },
+    {
+      "titulo": "Jóvenes de Montelíbano y Tierralta se graduaron como técnicos con el programa Becas Educar para el Trabajo",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMEw4UlA2TzNfdVBwT0kxd0QwRnVsa2RjVWRLQUhLOEdCYnZDbEFFYXN4U0Z6QzM0elZjNHRVUFFPaEROeUhRNWVuTkF3YXFMWlhJZmVNaG1UY1NEQkpTbFJnOXEyU1Nnc2kxREZrcUpMU01zZTBmZmxiemtZMmIyWnF1UUtSd25vU05sUmJ5bWRUY3FWcHZWa3pfSmUwYlM5VVZDVGV0TmVBckMwYk5ZRUktNDRXb0NWd3BuZ0FXN1VYR2JBTkh6d3NpN2E0RTVvV0hHNm1Ld0ZDNXVtMDJiTVZwbzg1VndIMVJXUjRFWUFIZGtUX2I2QUZ2d3pQd3d2QVE?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T00:07:46+00:00",
+      "resumen": "",
+      "id": "8c0d9f9a76307612"
+    },
+    {
+      "titulo": "Los mejores estudiantes de Montería emprendieron su viaje a Madrid y Roma",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTN6Qm9HY2VldkhhcHB5a3R5RGFMcmFyVW5rNmllRDczNGRXdnVYeTZ6dS10SXgyRmJWcW1WQ2pVb2wwdzBKR0xKMk5mZTJ6QjNVb0ZRYXZXX01jM0EtTzRIZlVPdV9xSGh3M0FTUjlpX0pOenpHV1ZiRWs1bDIxdXktQUlwQ2NUQmRIaUpXRFI3MkkwNDRkaDZ1VDJoVWxSVGYwVzUyM0EtYnl6WHZ4Uzh5T2FLMld5TjZaQk85ei1CVDBSSU5wQzd1dDM1TnJXOWVPRHVR?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Educación",
+      "fecha": "2026-12-08T00:02:14+00:00",
+      "resumen": "",
+      "id": "2de2e45211343a97"
+    },
+    {
+      "titulo": "Uno de cada dos consumidores usará inteligencia artificial para sus compras de fin de año",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZ1l5U3YzNi04WGx5TkUwYTlUMFRpaUhkaUc4NEhFVUEwM3U2SjZoY1U1NUx1RXhiZ3Jzd0lZTzZHUGhrZDNMUGprS1VaNV9BY1hUZUs5MEMtU29ZZzZFSnZuWW84TW5iSm1EUnlmQVJnSkZrT2NHdUpCOTA1N09ObHBEZTVmTF9XbGpoMGY5blQ5NC1wV0hfZWdyRVN3dXh4UmJpS3lHM19JV0hYSUdtS01MQ1NXRmlnejVNTDUzOXFnc21URDdrdnN3UFpVQ2NzMEFWMHc3T3FOLUNkY09ZRFJB0gH2AUFVX3lxTE9MTlBWSEZucFZLZ3RLWkVOS2I1SV9faGFfaV9BNTlGVXBqLURPZ1ZHVlM5QlAwblcwV2VKem9uRExLZ0JfQ0dtVmo2clRJY1djQlMwbjVFal9IaG1fQ0FUQWJGd2F3NnJaSUNyMGsyQ0RrMFl0YVVsczZlTmQ5dkJuU2RzNjAzdldyRDEyT2tFajFETmFNNmNJSXN5MjA3WkpLNG4xamJETENJX3JKV1NHclcyclBGbDZ5NDlVNFluVmZMc2NWQXZibnlmcHFNNjZ0a2xMR2hncGI3Ymh5ajFVb0FYSFk3WUNmYW96QnR6Y29NSzhMQQ?oc=5",
+      "fuente": "El Espectador",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-07T23:22:02+00:00",
+      "resumen": "",
+      "id": "d792d0e6e79a3576"
+    },
+    {
+      "titulo": "Celulares iPhone 18 Pro y Galaxy S26 como los reyes en ventas de la gama media en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdks0Sy0yTjFSSEdLMUlmUFJZeVVQOHBhcktfdjZEV1Z4UXZzQzEyVjYtSUVJTzI2R0dEb1cwVEtxSmV1SHExVjBIZHpwRnB2XzBmOVNBd2hkVFlBMWxfZ1FWazg0ZGNRUTQySDRVSUVnNHJLN1NXWTBVMG1xM21CYno3ZDMxb19OOHJRQjA3OXUwdndtSjVEMUt6N0JNZmh6S2hvNWtsaEFGM3NVOVhqU1d0a0hOQ0U?oc=5",
+      "fuente": "Colombia.com",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-07T23:10:42+00:00",
+      "resumen": "",
+      "id": "6ed9a57c4899b752"
+    },
+    {
       "titulo": "Cepal: solo 2 de 9 países financian su estrategia de IA",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDdHMkU5R0hscE9pdnF0TGZsNkFYMnVPQWtvb2R1RXNKUGpkNFpra2R5NnZjUGtyam4wMGNmZmYxRE13QjNGVGdXdUJ0R3BNVG5yc3pqdFRrRHBVbllraENYeDRBU0FOdVBSN1FlXzhyVDN0NXVSdjliYmpSVUp3UVZ1eGVMbldzT3ZscVl3?oc=5",
       "fuente": "El Ecosistema Startup",
@@ -56,11 +146,20 @@
       "id": "5962d589d58404f3"
     },
     {
+      "titulo": "Presidente Abelardo De La Espriella le cumple a los beneficiarios del ICETEX: cerca de 11.000 han logrado acuerdos de pago con la entidad",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMzZJSEFycHBnNXRHMmFLWGpJZkhJTWFEaVhObWFHazBZZDdOOHNvNEhOUXlFV1U1bi1BbnQyMVhQYjNmYXVSUU9hUEdPR2ZPemtDdHlOV3pTcjMydUk3dFA2SFhwMzlzcVYwdDA0cjB0NFdfUnFKU3N3TUM5VXIzbVVCVVZwbFFfQ00wOEhPTDBLYTBWTVBCQXRTbm1saWRDV2JvWmNFWlMyc1ZjSko4TkNGM0Z3Z2RuTlJ3dTNpZ0lJQ2c5bFNiOXNDa1lJM2k5NE9vc29NQXQ?oc=5",
+      "fuente": "ICETEX",
+      "categoria": "Educación",
+      "fecha": "2026-12-07T22:59:02+00:00",
+      "resumen": "",
+      "id": "922a8d2146e1910a"
+    },
+    {
       "titulo": "Colombia pondría impuestos a los servicios en la nube: ¿qué pasaría con las empresas y los emprendedores?",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYUVSRVJ2VFhEUGlNY2pTTGZDckJOUWUzZzJjcFMtYVBTcjdBT2V2emdOVmt2cUZCTjlyYXJ2ckM0Rko4YWVVV1NjYjQwNmp1Q1JwblZ6dHg1NHZ3VnVwckxWMFNKRW5zemE3Y3hNb3VWNWxOWkExSEl2UVZRR2wwVl9qdW5tSlQtUy1XenFUTmJNekVCT3F1ZVdtSWNFVHFFZzk2TG9kOVgwenBJenV1cTFRTGZ4bmRCdEVoM2dlUWl0bUs5c0JJSm5fMkVULXBYdWxONlBtVQ?oc=5",
       "fuente": "ENTER.CO",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-07T22:37:20+00:00",
+      "fecha": "2026-12-07T22:42:40+00:00",
       "resumen": "",
       "id": "d0ada5d51ae29bca"
     },
@@ -74,13 +173,13 @@
       "id": "2c89ffb85cdea771"
     },
     {
-      "titulo": "Francia anuncia más becas y plazas universitarias para calmar protestas estudiantiles",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFJWXzJLc2NxaC01WHF4R1V4QjhEZkNYdno4TWQzN1VLdllaQ3pEUnBYNXBGZlBJRG9Ta2xaMzI1RzY5dlNLMWEtSzBNN0dMQ21CTVFEamt3ejhqNWt0OVVueTNma0czUlZxcUQ4Z3pwbWM1ejJHVWxfcWZlN3RSc2puVVB4MFZ1NHF3aGs3cDZOdzJ6dHFQNnpsczRNRDNzTEY4MUlhTWxENjhpNk9FbDFB?oc=5",
-      "fuente": "24-horas",
+      "titulo": "¿Cuánto gana un congresista en Colombia? Proponen modificar sus salarios en función a la formación académica q",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUjhURDM0NzU2S0xBdmRmYWZ2WnJ6UDBDeDlzYkZrRHZDWW5kd1J4YmpMVF94ZmlFazhqR3BjX2ZhZTFZU0lZODhTa1JJdW5HZHJUQmUzM1lJXzBVNERNa3JYdFE4bGxYdm1lMk4ySlh1Wm5BTzRaU3Z4dFM3QVB5V0wxemZNSjIxRmtyZWVpWXFITG00c09hdlJPR1JRUm9nLWxScVpkQmhEMW1lTjY5TEpESm1YSWt4QkoxRkF0R3MybGpDd3dXWHItNWxRNkljb0d0dmhWSDFNNmw2WXlPVWxkeVNvZjk5RnJ0cVB3ZHNrUnJOdXfSAYoCQVVfeXFMTU13MlR6UHJtdjN3bGt0V2NDUUJSQjFJcTh0RjN3UFhpM0hUWjNCaWx2RzlxNkFVU3pXX1IyQ05zelo5dlJIaFowVzVETFc1UjFQXzJaSTZoX2VmVzNhN2hjSzBGR1dLaEY0aXpVWXNuMGo0aDFDSE81NTRySENER09ITldOak50TkpraWl0VWJvMWVoYlU4ZWJoSHdIc2xJa1RlUXdYZ29ZTnVmMVM4LVNCTTZjeDFsRkQxWVZ6SHFYbUtHT2tzallxOXN5MDRCSzZ1X21USG5qTjdjOHQzaUs1ZHdNODJULWtHYWw4TlA3RDBuNnQ0V3hfV29Bc0h4UXZDaFRIenZ4clE?oc=5",
+      "fuente": "AS Colombia",
       "categoria": "Educación",
-      "fecha": "2026-12-07T20:47:57+00:00",
+      "fecha": "2026-12-07T22:08:06+00:00",
       "resumen": "",
-      "id": "8805b0b5e7216070"
+      "id": "17fbf1c9d6218785"
     },
     {
       "titulo": "¿Tu próxima entrevista de trabajo será con una inteligencia artificial?",
@@ -99,105 +198,6 @@
       "fecha": "2026-12-07T19:58:25+00:00",
       "resumen": "",
       "id": "06cb8a07d6e7a560"
-    },
-    {
-      "titulo": "Más allá de los chips: el negocio de preparar a Colombia para la era de la IA",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3FUS3dhaW9iTWhNN0YzZTVScnBjeXRPTHowSk16bWViYWtuZGtmdVVuWVBjLU1jYlVBcVFCMjkwMGZWNXNiM2FDMkduNndyS2xuM0RkUWhCS0dwV1pBaHhHNTA2eC1xc0lfTFIwX1E3bUxOMW9POEMtMGNha1N3MGxsT1dnQ3pQbGJDQ3g1UDZ0ZWJjSlhjVC00bVhQSXZvNFBweHBud0ZuLUNOVTBFTUItQzJoUXdk?oc=5",
-      "fuente": "Forbes Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T19:55:57+00:00",
-      "resumen": "",
-      "id": "12670bd743142723"
-    },
-    {
-      "titulo": "Presidente Abelardo De La Espriella le cumple a los beneficiarios del ICETEX: cerca de 11.000 han logrado acuerdos de pago con la entidad",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQldweVJ4ZFlsMWJMeUxSNnVXWkh1VV8wX3JSRzFvWTV3Yk16TkJ6bno3U0lUNHRaMElfX0VMTWhwWmFJOTdKdHRYVFVrdHdOenhRT3pOaEVGUnVleEZOOWpUZ19XMzBrVFQwTWdSZ0dzbFlleDEzUmZrWExPYWprZ3VhMEwzX1RkSTByUXpnb2F0ZG5KMzdhRDlhOWpTNHZvdW11c0l5VVJyNUtzc3BSUlhxYlRGamIzRnFYSzZyRmFDeEthNHVpYVp5bHF5WFhOVG9NdA?oc=5",
-      "fuente": "ICETEX",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T19:54:20+00:00",
-      "resumen": "",
-      "id": "efe011d0d6c2d99d"
-    },
-    {
-      "titulo": "El gobierno de Francia anuncia 100.000 nuevas becas y 60.000 plazas universitarias adicionales para contener las protestas estudiantiles",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZzJaNjdTWWFMUDl6SVFlSTRqcUJlS280Umt6ZFhQb0pfeFZ6eE1EZG5Kc09TTEdOT1hLMDVHdmtZdEtySWtwLUhvbTFQUjlUU1BmcXJxX1RkekI2c2t4aU5jNC1wbndHdzA0SmgxQTVoVEQ4QUp3a2M5ZE11Y3ZMaVRqNlRwRmExMUx2aWoySTNaWFlYT1FieW1IaVFfNGxRTVBIUGhZSlNnLUFjV1FWRXlhcTlDdVlnQmJMWXJUeEhDdXhzQU9OOS1EV25jc1MwdThZcmQwZHQ5VlJlQUdoVUpGQXFkUjNXc3UtXzJpaVJRZ0lZSjYzeFhjTlphc3pqQ1E?oc=5",
-      "fuente": "El Nacional",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T19:51:04+00:00",
-      "resumen": "",
-      "id": "752aa8f937147a6e"
-    },
-    {
-      "titulo": "ITM, segunda mejor institución de Colombia y primera de Antioquia por resultados en Saber Pro y Saber TyT",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPckNSb0VwckQ0SXV5S1Z6NGsxMmFSM08wX1F6Rk9tektFaTZIRzJGZW84R0VFUFp6U0lEQm4xcGRIR3NoemtoMHNMbEdsMVRtOGwwZm1adjN2LWw5UHZmbkE3U2p0TmJhb0JUS24tUkJtZmctc2hSYkl5OWxtTEVVS05fWTFibkx2QnBodWl4WDdLVzF4aGl1bEJzMlktSV8weEFXV01HZ3EyajA1WkVmNGE2VzdoWlpZU2FoeGs5aHN6X3BFajVMMEVCREI0UU4yckNLag?oc=5",
-      "fuente": "Minuto30",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T19:37:39+00:00",
-      "resumen": "",
-      "id": "d3685acab39074bc"
-    },
-    {
-      "titulo": "Ya está disponible en Colombia el avanzado smartphone motorola signature 27",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVR1UFJfQmczV3BnVXlVWm02dnJ3eXZpREpmQ2M4bTJMSE03R0dOTllBbHBoM0FabUpaWGRldTJLN1FtcmlvV2hlcU9LYndhWWdzMUw0M3IxS1dqaG1HUHYwRkNtZ09wRm1Rdll5bnpFb1gwczRQSlFWVy1Hd2VWLVVpdDBJU1B6UzlGX1k0UTVfTU5xTXBTSGVBUUJRd0xO?oc=5",
-      "fuente": "El Norte",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T19:27:53+00:00",
-      "resumen": "",
-      "id": "185608ce2de1c7f4"
-    },
-    {
-      "titulo": "Ministerio de Educación Nacional reconoce a Barranquilla por su política pública de bilingüismo en la Noche de la Excelencia Educativa 2026 — NoticiasBQ",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1PT1YtdG1EVVNTc25MaHRVM0liMlNTeUtNSDRoYUh6UlQtTlNHWDI0THRhN3QxQmRTSUZr?oc=5",
-      "fuente": "Howl.Link",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T18:59:41+00:00",
-      "resumen": "",
-      "id": "49137ec03a96241a"
-    },
-    {
-      "titulo": "Ola de ataques con drones en Colombia: ilegales desafían la estrategia del gobierno con tecnología",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzFLRWhka2dIaTlaUldzZUVTVGdPVmZ1OC1pdVpYb1FHOEVqNW50Y2lqekFLOHExeXlSVDRKZU9vaGJZamNFVzVwNFF2bkM2Wm1WOWhZZXdGMmcwQTVZQWU1VDdGOHpscm5OektTLTRaYVpZaXlkX0dBejJzeDRmYy04b2J5RDVadEMtNA?oc=5",
-      "fuente": "Yahoo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T18:27:09+00:00",
-      "resumen": "",
-      "id": "0365ea33c1061568"
-    },
-    {
-      "titulo": "Con 586 jóvenes impactados y más de 30 universidades por jornada, culminó la primera fase de las Ferias Universitarias Rurales de Cali",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNejZVTHo3UlNVX1E3ejZGSVhiaXY0b0ZiMXdyREZDcVRLWG45Z1l3MTk1MHRXcm9HZWtKTzZ2ZDYzNnRScHVmTWVPUU1zRkZDUzdCbGlkRGxIdlNXQ0lqTFNxU2kzeUEwaGRBMEVxUnl0VVViY0swRW1nWE1tamJTMEdjeF9xVEhDTFVHVTVWQTZaNkJoTlZ2MnhPMFotQWVNbmw1YmJSY3ZrODU2Tm5LRTNmeHB5bnlkTjNpS0xHY2M4M0d5Sk9XN29WQkJLakNVaUxpRFNJc0IwRWszRmFfOXNIZHZYcGYzMzBCZExfWmNQZGVLaVJHMjNvbmNBTWo1WDU3dmE4M1FUTFk?oc=5",
-      "fuente": "Alcaldía de Santiago de Cali",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T17:45:00+00:00",
-      "resumen": "",
-      "id": "4c0a50a947621b6d"
-    },
-    {
-      "titulo": "Vicepresidente José Manuel Restrepo entrega 1.500 becas de inglés con Inteligencia Artificial en Medellín",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSklWVHhtbDdKTFNGUUdZbmotOWQ1M3YtM2VtY1JPT1oteFFYWGJMZUFNQzRkcUUtWnlWRzdqY3UtWGcyakhUdHJUTnpNRktEVEwxUG9iR2FDTVVYREhldWxqQUlrYVZMZTBPNlc1X19rUFBDbjJJTnFzV29WblF4cW1uSlZDVE4xb25hUS1YQ2NmYTJsQU1tdXF5Zko1enBJZElucmhmSE9qWFNpdlgzLTRzY0M2MFI3eFhNYlhoQmxnWEhaN25HampKVnZBdnp0UE9jYmxpbw?oc=5",
-      "fuente": "ABC Economía",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T17:41:36+00:00",
-      "resumen": "",
-      "id": "cabbddac8cdde8d2"
-    },
-    {
-      "titulo": "Francia creará 60.000 puestos en educación superior y ampliará las ayudas a 100.000 estudiantes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVFSMGl0ZnBraGlzRHlEWXZ5NzVRME1McHdUMGF0YWtCbGVaYkpqZnBtMC01Rm04V0h1MENxMC0yUXdvTjJWNkpWSlk2TmtYekhTWkloOTROZklBbldoZWZmdTlMZnpuemp1Z3VyZFJSVmZUa3c3Q2o2ZGhtVHMxNHJKcVJHazZYNjRheEdKZUlnamFQNktvR0V3Y1gydTRZYlhRcGtvLXZYV3UzNEp6NzFnRFUwbnUwcHNXRzh3?oc=5",
-      "fuente": "ABC Economía",
-      "categoria": "Educación",
-      "fecha": "2026-12-07T17:35:54+00:00",
-      "resumen": "",
-      "id": "a8266ffcded6f548"
-    },
-    {
-      "titulo": "MinCiencias proyecta movilizar $2 billones en 2027 con cuenta transversal para impulsar ciencia y tecnología en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcHpCS093bUtyTE1zUG1yWnllRlQzcHFvTVBSWDVxcGQtbEtGcldxZ0pQbURPSU5JbmZ6WXcxQjEyZWQ4VlFLWnBlZnVDeGFjTlFqSzZ3OEFTZmlabGFlNU1sRFJHeWJfLXJzQ01iVWtSVERtNUd5SmNPcndJbnhkbnlHbHVaZVp5cUk3SGxTclNNdnhjaUx4RThLRVFVTlRGLUZEMlNfRURkeGIxNFRHM1ZKRTN2YVhiY2lEdnhLMzZzYjRwRERqSGUxT3JyYzVDU19pTVk2U0tKRjgxd1V0bU5n?oc=5",
-      "fuente": "BusinessCol.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-07T17:33:44+00:00",
-      "resumen": "",
-      "id": "e63f22a5db4fd4f4"
     },
     {
       "titulo": "La demanda de energía de centros de datos llega en pleno El Niño",
