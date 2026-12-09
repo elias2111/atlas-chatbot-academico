@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-08T17:11:30-05:00",
+  "actualizado": "2026-12-08T22:32:43-05:00",
   "ventana_horas": 48,
-  "total": 21,
+  "total": 22,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -36,16 +36,52 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 50
+      "items": 49
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 13
+      "items": 11
     }
   ],
   "noticias": [
+    {
+      "titulo": "Ministra de Educación gestionará recursos para mejorar infraestructura del colegio San Nicolás de Tolentino",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT0tZTElFaktpcWhEUjR6S2swbXAzakRYdmI2ZS1GWVpvMkEtc3R2ckpFOE5fWW11dEJUY2oyeGZyUlJHWjBsRGwzMVhubE01VWhjREVObEt2dDZoV0diZ0NZa0VBbExCbE13YjNXSGFFbDZBSXRrcHVoMGVPY0FoOHlnRjlTTHBhV0pvY0RWdEJYVFotNTRTMnQ5Tk9WZHpNb0NWRGpWY2U0dVN5dGRXYmpJZ2xoNEtyVExtaG5RRVpnX2I3UzlNWXRyXzJQVUZ4dHAteGFtVjRSTXdELXlF0gHnAUFVX3lxTFBJd29sZ29qR21DMjhabWhDOTB3cmpIRWY5UHp2bVNVWjE1TWFieDJNMGlKbE4xWUhDU2xRSmJQRnhUeWplYndMbjg0NEJoQTFWRVFOMGJ6ck9RT1RDOWhaZGh4ZW5JZ2x1Z2RmdURGWjgwc254WV9JZWlMUXJERTBfVVJ2Ml90NWlqT1h0YktUaDllXzdPZ21yZnBhemdsSTAtYjRmcE05VDJjZHFHbmtGUkRZd2l2X1M1OWtKVGF1YTdpNDR6NzJmMlNLOTE0OHdRbVFyRGh5d0V6WVREdjJJWkNvaG5Qdw?oc=5",
+      "fuente": "Emisora Atlántico 1070 AM",
+      "categoria": "Educación",
+      "fecha": "2026-12-09T03:12:00+00:00",
+      "resumen": "",
+      "id": "afbcf22ceb9c2e94"
+    },
+    {
+      "titulo": "LG y Faber-Castell impulsan la creatividad infantil en Colombia con 2.000 kits escolares y tecnología Micro RGB",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qOXpKM21IYVFNWTBTTTZ2MG4zdGFrbG9LdThOcG53TXBua3djWXh6c08tVU9CcVpSazFpUVZMUFVia2xzVUo5NVhPeWVLOHFVYWpn?oc=5",
+      "fuente": "portalgeek.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-09T01:57:15+00:00",
+      "resumen": "",
+      "id": "7e11e7812382e69a"
+    },
+    {
+      "titulo": "[sistema no operativo] E5. Data centers en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ1VhajBHV2UtSElOWkFoZU94OTlfTUlFZkhxUlBsQm5zdXhvTlZzM29jLWIzRURGRGhpTTlJcmhPTlJLZkZ5OUszTi1jRDRiSWhmT0tlSkNrbVcyYUtSMnhzNFdEUTMxd0RLWWNHajl6TW94el8wb2xha1R6N1V5LWpuWC1kaGN0bElYcEdR?oc=5",
+      "fuente": "Cerosetenta",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-09T01:33:19+00:00",
+      "resumen": "",
+      "id": "96f7df23c0029411"
+    },
+    {
+      "titulo": "Líderes financieros analizaron cómo la inteligencia artificial está transformando la tesorería empresarial en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVnJNMzJzU3J1UFV6V2xhdThzWUhTVjREc0hoU2hFTkI3aXJnRUxGVmVZc1NfU29aOHktSGxVV2duMU8xQWZJX0lUY2tUNjJrcUh5bTFZeWxUSHhHUWF1dnl1aUJINDlabldjRkZhaUxWU3ZkY1lzTEZVeVZ3bnlmLWJsa1oxa0oxemxWNlJ3QVhiQmhFOFNsa29pT0dYcHJCQUU4WWYzdUZKUGFpdjNFOTdJdnctSFBoRVFnV1RfWXdTcWFLb3VrYVNLNWF4WFBJQmpTSjVpZV94UmJYa1ZJQlpwdXBuV3VNVEtub2Z0bTJUazlGU1ZzcHduQjNuZTg?oc=5",
+      "fuente": "La Nota Económica",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-09T00:00:26+00:00",
+      "resumen": "",
+      "id": "495c45ef89b5dd75"
+    },
     {
       "titulo": "OpenAI pone como ejemplo a Colombia y el buen uso de la IA tras el terremoto de 7.4",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRFJ1bmRjZWU3cjBZeDg1dXg3VnpqMmVCRmQ5cHFqa0lnSnNPV0k2SzU2SHZ2NmMxYUJmaU9HdzFvZXBVVXpzT3ByMXpJWWJaQlVtODhhMXlEVXdnZ2FROGF0UzBOaTVfQjRHVEZ5d1N3VjNMdHJmX3p4b0h5TEszM2o0bXFkaTZCejFBbS1XLXdCenUtek9UdzdTVWZ2VlJaakZyN2FNMmhnXzNkWmp1eFJfakVUWHUtaVBjY3A2RVJSQdIB3AFBVV95cUxOeGVwbG9YVzVfbnhNbHp3RXdMeTFsUV96WHdPY2lIMGpLd0dTaURSZ2wzY0tWV3kxODQ2QURGdm5RMGRFVWZEUW0tUHFyMjRyaG9ocE1yQUxiaWNIVlZyRUtuX1V0cEloTW5scE9LLUUtT1ZMbnFvYWVfTktheHNHZ0J4ZEpIUlhSNFR4a2FXYnk0bzM5N1BpVkhPdjVDcUtMNWdBZDlEcS0wZWVMSUZfWGp4WDlqNEJmTlltVS1zOXhJVVMwb1RpX1JPNm9OV1dWd3JwQjJEU24zdGZv?oc=5",
@@ -78,7 +114,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUnVVTWsxZS0tQ2RicFhkYVJnU29ZNUxZN3Y3S3liVTJYT1lFdUJ1cUxLRjZ2YXE4TlJMb1U4TG9kVnpTWjlJUnk1S1l0cDNXczJBaU1vQkdtVmVkOUxNY0IwNGtLWXJ1U0hvUDF4TU9aM0Q4SWpFdlduVDI4UHVtRDVmM3JhLWR5ckV3TTRCOFl2ZWNNVlF6MjY5WEhTVU41Qm1jZ21Eb0preVRLYTMxZWRtb1ZIWk1XMnY1bjA3X2NESDNRd3JaaU5RUGNDVXpIekE?oc=5",
       "fuente": "Vanguardia",
       "categoria": "Educación",
-      "fecha": "2026-12-08T20:44:00+00:00",
+      "fecha": "2026-12-08T20:46:27+00:00",
       "resumen": "",
       "id": "d3f5472ed39e9f7b"
     },
@@ -99,6 +135,15 @@
       "fecha": "2026-12-08T20:21:56+00:00",
       "resumen": "",
       "id": "d7b1ffafa6273359"
+    },
+    {
+      "titulo": "Educación superior e inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTItRnF2Uld1VmUyLVdlZW1lVEFSMHVhMy1CY2NYTWd4dm1UYmdqejNRTGdGQmRXN2xZM0VzajRHYjh2SENzejIyZ252MjBXaGVueER3LTBya051SFZnVlNsY3UwTHl2dF9lODNqZjRmOTNUc254dzR2WDcwdmFQRVlKZw?oc=5",
+      "fuente": "La Opinión Cúcuta",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-08T20:21:24+00:00",
+      "resumen": "",
+      "id": "f2726aa57fc8891b"
     },
     {
       "titulo": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
@@ -155,15 +200,6 @@
       "id": "dca60ef246e2b7ab"
     },
     {
-      "titulo": "No hay rap entre los tops del año de Spotify: más que una decadencia, es la invasión de música pensada solo para tener de fondo",
-      "url": "https://www.xataka.com/musica/no-hay-rap-tops-ano-spotify-que-decadencia-invasion-musica-pensada-solo-para-tener-fondo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-08T15:30:21+00:00",
-      "resumen": "La canción más escuchada del mundo en 2026, según los omnipresentes resultados del Wrapped de Spotify, salió en 2022. A su alrededor hay temas rescatados de 1983 y 1998. Y como anti-dato relevante, y tal y como señalaba la cuenta especializada de X RapTV , ni una sola canción de ",
-      "id": "2bc175bfbc03237d"
-    },
-    {
       "titulo": "De casas sobre el agua a las aulas digitales: educación en pueblos palafíticos del Magdalena",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZzM2RmozOFJPZkxzdWRZVFRMVVZCTEg0bmJCT0dkQW5mcnVpSHNjUVNOT2NrQzdvd2VHRDQ5eGkzVE11WnhBekZOVHRwUS1rd2lPWTJLbE0wVjllY25tUWFnckJtdzQwRmhlVUdPd01KMzhnRVNBZUtfbmRNOFBja1ZBM2hfd1NabGl1UExIVFhFZkZ1NTJxdXdCT2tkZUcxMGdwcFhHeVpuNzFOWUlVbzhFbmROSFVRSTI4QUU5RE5kUmRjNUtwa1U1SzV0TTYtZHpNWE0wQklteFXSAe8BQVVfeXFMTWV1S0RXMk1ycldIRTc5Zll1NVJSWHNpY3NMVlhJMGR6bTBqSnVtdUZpa0s3T1JjczF5WURyUGo2WFVzQU02RExRa3hMR1ZJcWtPU0dYTlZycXlya0VocVhmX1JvUnFubnhXOWRrSFd1UGRLS1VaMy1NR3NMNzVPcnF1MEpDSV83YmZUdUQxb3dwX0tzQWVGem1KT1R4bU5XUFZ1eDBFZTkyV3VRRzBFeTNQWWluMEhnRXpHa2Q5LUZzM3MyV3BXUXRtU3ZqQWNHejlZZDdHM1NWeEh0ZDhNMXdpNURUSnN1OFpHZkRjYTg?oc=5",
       "fuente": "El Espectador",
@@ -171,33 +207,6 @@
       "fecha": "2026-12-08T15:16:34+00:00",
       "resumen": "",
       "id": "fc6fffd58da4c9c8"
-    },
-    {
-      "titulo": "Estudio detecta el auge de una nueva generación de emprendedores gracias a la IA",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc1YzRUVpdllyTWgwY0ZzS3NGU0lMcU42b3J2OWN2UjFWLWlIdHg2YjRMU2lwUWpKa0JxdzRyc1FtUVFTZFd2ZTJPSFNQeUVCX2p6dVlVNmRqaHppbV9EMlRSYUI1dTN0NkRXNzJzUzBXd0V2MGFlSU8zS3Z0TDdGakxWZnJyTW9WSmdzcUFlS3Znd3lSLTFFb3JScXBueTZrckZvZlUxcWtfZWMyb1UtdUxrWVpBdWxQT0FNQW4yTWxJSTR5YUs4alN30gHAAUFVX3lxTE9mck9Mb045LUROTVV2ZWVWYlgzWmpzRmVJLVZjdVNRZ0RpVXZCcGotTVFMZ0ROUG5FSXJKQ1FZZE52RUFUYVlNM0V5RmdBRlhjNW9fMnVsRWNxVXo2azM2eXM5VFY5RFlRQlV2MmVRRHVJQ3p3N3ZkbDZER2NSMkVOZnZuQXV5RERPNzMwSFp3WUVuRW5PdXJucnh1X0lmT3JvLTlydEZMUzQ3cUx6ZTR2aE9ydmFKZWhKQnlabVFDYQ?oc=5",
-      "fuente": "Diario El Mundo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-08T15:10:13+00:00",
-      "resumen": "",
-      "id": "996a788f69f377d5"
-    },
-    {
-      "titulo": "Resultados Saber Pro 2026: ¿cuándo salen y cómo consultarlos paso a paso en el ICFES?",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXRIYjdpT1AtV2tmY201ZE0wLU8zM3VnLUxXSXNCc3hzNG9OVXJYRXd5S19PN2dTTFFScTV0ZW1PSkdXMEhlUG5ZVUdOU0ZYY2tSemFmdGxsSURrZzdYVHkyV29rZ21hWWJETjdieHdLeVhqc3pLMHBhUXJmU251MGdYLU1vOHRvRERWVzBkRW93a0N0Z3AxbWw0cnkzMEN6TmJ6VDd5cHo5WVl6UU1peGJPdUx0OC1PRy000gG7AUFVX3lxTE5ES2tpRVRfZmFWUTdfTjJrZXRsSDEyVDJEUGVCa3FSZ1kzNzRrSGc4WTFzSWJDNmtFbU1qWWhTbjR1LXVHeUJXODZQMWJVZGphWFFxM3lPcTg1cXdDOVhvY2hPVEJLdjhKRnc3WVQ3Y3BjOThXOGdCVVUwSWlCbG11UU9jZVhvWEVvVjF5NUVuX1RQZ1lJcXVybkJPZzYtdmFLMjlhZU9GRWxqcjlZa0ZrekdvazgyN3ZEblk?oc=5",
-      "fuente": "La FM",
-      "categoria": "Educación",
-      "fecha": "2026-12-08T14:52:21+00:00",
-      "resumen": "",
-      "id": "dca869c5319616bb"
-    },
-    {
-      "titulo": "El negocio de venderles inteligencia artificial a los abogados",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3N0UEdkRzZEeUIzZXY0NU1oU2ViMFVfWEVSMG1SLXBxS29SbVZiZFl3N2I4Y1NXZW5wVDhvVnpwOUhwTUxKMmJRY196aWRoc3djSGlYSTNKOW9YWGUweVc2OWJGZ1A5MzdYeWJyWkhiX1hjZmxXU1pFS1hrM0x4QmpsSUFUc2lYVmNOVW5YTnMza0VCWEtTLTI3dldmU1ItaFMw?oc=5",
-      "fuente": "Forbes Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-08T14:04:17+00:00",
-      "resumen": "",
-      "id": "56b5ea7a55d26316"
     },
     {
       "titulo": "Francia ha decidido pasar de Windows a Linux: cuánto ahorraría España si abrazara el software libre en la administración",
