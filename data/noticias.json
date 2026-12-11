@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T23:04:34-05:00",
+  "actualizado": "2026-12-11T04:05:03-05:00",
   "ventana_horas": 48,
   "total": 18,
   "categorias": [
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 55
+      "items": 54
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,34 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 51
+      "items": 48
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 5
+      "items": 6
     }
   ],
   "noticias": [
+    {
+      "titulo": "La OCDE ubica a los adultos colombianos con el menor uso de IA entre sus miembros: 18 % en 2024 y una inversión de 0,06 % del PIB",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pTW15aXRMM0xwSW1WYmpOS2ZwTFlPU2psVTZLQW5xNW5zTzVnWXpaM2FpSDJSS3JfU1NWSEhYNEpWVENlMFFCQzQ2ZlVDd1BJTmdPVVBiM0xBVU9pZ0tOTXowdw?oc=5",
+      "fuente": "Mas Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-11T05:53:24+00:00",
+      "resumen": "",
+      "id": "7f84831de50c6087"
+    },
+    {
+      "titulo": "Bogotá otorgó becas a estudiantes con los puntajes más altos en las pruebas Saber 11 de 2026",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdDgzSUpCb1hENTNrNU5MUVlJajRRNlZPLXlpNGs5UjR0blBLZ28ySWpRV2tWcHBMd09CQVoyX0NQakppdzRhRXlERl8xc3l3dFZ0OUZScG9PLU05MkxBdmZWVGFvZEV5NXY1aEl2UG1DSjJSXzRJUC1pX2JSZGFsOTNoSkJ5UUc1ejNsMXNHYVk4LWVXWEhnWnZrbFpDNXNRXzJYejM2bmJGOHRudTFuYlN0N1R5QQ?oc=5",
+      "fuente": "Bogota.gov.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-11T04:16:23+00:00",
+      "resumen": "",
+      "id": "1bdf56a84084a53f"
+    },
     {
       "titulo": "Mineducación multa con $ 787 millones a la Fundación San José y dos directivos por expedir títulos universitarios irregulares",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMWtxNkY3MV85ZG9vV1lQdjUySjlQeWtuNnJ1TXZ6UmhPdjdHU3hOa2sxaC1OUGpDSTd3em45RUprRTQ1cnhoWkxoSzhOcno2bm04bmk1bGcxVmVkS1FpYzVCeU82eDVJWU1ZTUlwNHlXWl9aWktxd3VTTDBHWF9jZG9BbVVyRFFwdG4yMk50dFBOMHhxX2hUZ1VoemlVSmdCVHdOME9jTU1mekNwd3NCUkRVTTFEUmQyNDFNSUVJTTFsMG1zcXpxTGJWQWpZRmVScExXNFVJcWNVOS1QNlh2bHQxMHowTWk4T0FIa3FBYno3TzRvbGllRkRnOUlxZw?oc=5",
@@ -63,6 +81,15 @@
       "fecha": "2026-12-11T01:01:14+00:00",
       "resumen": "",
       "id": "4680f56dac6561c5"
+    },
+    {
+      "titulo": "Universidad Alexander von Humboldt de Armenia entre las 10 mejores de Colombia en 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0lDemV6RXF6ZG1NM1dNMGtGYXROdklTSGRFS3h2akZJeXk2OGF6Q3c4Q192VVZDSkRid20xRFlTVHlySnA3bkRidUc2SHdhYmZYb1Q0VU1mT1lVdHRXSXhhZ1hrc0prUXZzRlQ4dk1tODVveTc1VkVIb0hIeDFwOExORFN4amJ3ZkQzZWJvbG9sRmVjUnQ0dGR2N1ZSUFdDLWJUNE5IOTlmNFJ6RmpKNWhCWFJNaHFHNjVERDlSZllITW9J?oc=5",
+      "fuente": "El Quindiano",
+      "categoria": "Educación",
+      "fecha": "2026-12-11T00:36:41+00:00",
+      "resumen": "",
+      "id": "d1d0045e155b981b"
     },
     {
       "titulo": "Ni Juliana Guerrero lo esperaba: Duro golpe del Ministerio de Educación, del Gobierno De La Espriella, a la Fundación San José",
@@ -93,12 +120,12 @@
     },
     {
       "titulo": "Gopass lanza KITT, su asistente de inteligencia artificial para transformar la experiencia de la movilidad",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdGtXbUxOemlST294WGxOR2g2YXJROE80YXFGTnkzcjF1REF3eGR5N1V6cGlaTFZRU0hnaVg3QTdmcDdGN01kVDV5NHpwWDJxTElWX2owcW83ZEc4Ry1sUjBNTHNkekdfU1lWbEJkMmZiNUk2OU5WcUgzSXh2OU9IU21tYnN2VFdxLUl0T3QwMHNTNUU3UjZyeXp3LWl1ZFQ3Z1VtYlUtQUlnV3FpT1VCaVl3alRwSWsxY0h6N0xrSjlkTFljLVlabmxqcEkwS0c4czVCUElaQXZvZkxHbmJDSUZRVVMtN3FwLVhhdm1jcDR5QdIB8gFBVV95cUxPdGtXbUxOemlST294WGxOR2g2YXJROE80YXFGTnkzcjF1REF3eGR5N1V6cGlaTFZRU0hnaVg3QTdmcDdGN01kVDV5NHpwWDJxTElWX2owcW83ZEc4Ry1sUjBNTHNkekdfU1lWbEJkMmZiNUk2OU5WcUgzSXh2OU9IU21tYnN2VFdxLUl0T3QwMHNTNUU3UjZyeXp3LWl1ZFQ3Z1VtYlUtQUlnV3FpT1VCaVl3alRwSWsxY0h6N0xrSjlkTFljLVlabmxqcEkwS0c4czVCUElaQXZvZkxHbmJDSUZRVVMtN3FwLVhhdm1jcDR5QQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUTZWWTBaWmUzRGlDVWdVRlRGZ3hTb3N3NkxudTZBWW9aNGktWkhhSDhEekZXazRSaVJ5QjBFOW1VdTBVMktkTldocTBOMzFPMW83cFdMdUtQZjNDWU15eGR5MGdUVTZiOEJDMVhuOHRWZ3FydTVsM3lhZ2N6ZXZqbGlkMENSejc0SHdHM3J0b3hKdE40Nng3Y0Q2TWlGQmFDa2dnMjgtRUtteDdoeC04RFViSmNRTVVPUXNNNHlwREs5UHNsQWtxRlhvZnlESExFQ0lDVzhPNzdfMUJjU2xwZ0dkdEEtalI2bjBGaEFFVnU5Z9IB8gFBVV95cUxPdGtXbUxOemlST294WGxOR2g2YXJROE80YXFGTnkzcjF1REF3eGR5N1V6cGlaTFZRU0hnaVg3QTdmcDdGN01kVDV5NHpwWDJxTElWX2owcW83ZEc4Ry1sUjBNTHNkekdfU1lWbEJkMmZiNUk2OU5WcUgzSXh2OU9IU21tYnN2VFdxLUl0T3QwMHNTNUU3UjZyeXp3LWl1ZFQ3Z1VtYlUtQUlnV3FpT1VCaVl3alRwSWsxY0h6N0xrSjlkTFljLVlabmxqcEkwS0c4czVCUElaQXZvZkxHbmJDSUZRVVMtN3FwLVhhdm1jcDR5QQ?oc=5",
       "fuente": "Revista PYM",
       "categoria": "Tecnología",
-      "fecha": "2026-12-10T22:23:09+00:00",
+      "fecha": "2026-12-10T22:22:43+00:00",
       "resumen": "",
-      "id": "8b6552841ec5305d"
+      "id": "87d8a4f0550ab70b"
     },
     {
       "titulo": "Uso de IA en Colombia: Solo el 18 % de los adultos la usó en 2024, el nivel más bajo de la Ocde",
@@ -146,24 +173,6 @@
       "id": "e8de4eac6688bd98"
     },
     {
-      "titulo": "Nuevo rumbo para la comida del PAE en colegios de Colombia desde 2027: Ministra de Educación confirma novedad para estudiantes",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObnEyelFveDZ6NjRRVHdhejczem82UWZDZ1ltaTV2YzY3M2NDYkhPYU1yeTJCOXdHSHIyZTdCeldjdFc5WDFOWnZ4SktXQV9MaEZjdHBoS3E2NDBVb19Ma0c5ZUd6NTJpZFVOU1RlOFFfYTZsVTY0bkg4bzlIYWVINkM1ZWdKcDBLX3ZtRXJoTFVpZjNkQkdJWDBiY19hU2NPMklrTTBiSzN6MjlEMHVIelhnSzA5bmVETGZvQW9IWXl5SkdIVmZvU2NmVTVSclViOU9YZVJuSWJuUV9EUmQ0WTRGSGlKZFJWRnBlaWRrcHRXU3VyLXlReHJuVmhMLXU4M0ZIQy1n?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-10T21:20:10+00:00",
-      "resumen": "",
-      "id": "d817496da0c36727"
-    },
-    {
-      "titulo": "Atlántico y Bucaramanga, se consolidan como referentes en la transformación de la educación media en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0xaalcxazQ5R1BoNzNBQXhTamhidnBpYlg1R29wUGhfaENiU29iWU1idmx2RFNVSG5ZY3kxSXFfNG9RbmV6bDd0dm9PNGI1NmhuY0xJNzVtai1xOHc5bTkxM2N4VEYyRWxURmo0VXFZYmtBQ2ZHcmFaSk41bXlOWThpMXhWcVVoSnZLMHJOOVdDV0xDYkVFTGNjT3NDWVJjanBCY1pqODdIamNua25NVG5IcHB1dTNVdTVXMTF3dGVjUFZMdWh3TWx0ZFhWQQ?oc=5",
-      "fuente": "TSM Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-10T21:00:24+00:00",
-      "resumen": "",
-      "id": "321e7bbc11500402"
-    },
-    {
       "titulo": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
       "url": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
       "fuente": "Xataka",
@@ -180,15 +189,6 @@
       "fecha": "2026-12-10T19:30:00+00:00",
       "resumen": "",
       "id": "8275b20f1789546a"
-    },
-    {
-      "titulo": "Gobierno Nacional anuncia 1.500 becas para aprender inglés con inteligencia artificial en Medellín: ¿Quiénes podrán acceder?",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZ1pxY3V4VHdTb0wwSzE3amdNQklLZFZLeFFhZGtFOXVCZ1RvbVdIWW9vUFNpWXpFTHZNdUJLcGVwN2ZXc1JVM1NSQnNIcFdSOXVVZTZhTUdzRkZhRGFZb2t1NGktN3hSYmZvcmZTWVY2bnF4SG1uNG9fWk1PUkhOUGV2ZkpjSFhRNVlhemFuNll4S3NLMjNlTkt6RmQyVUo3SG9Jdjg5Q0dfbTBqUENjZXE1QVNlMEZ6dXpjTld3X09GQTZjQkxnZWdDNU9PZEZXWmNxdFM4cm5qcHc4UXNCbm9SLWVMQ1R4R2ZDWDFGQ3hRdw?oc=5",
-      "fuente": "Newsroom RCN Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-10T18:25:48+00:00",
-      "resumen": "",
-      "id": "a82fda43bd8e41d6"
     },
     {
       "titulo": "Alumnos de Ingeniería de Software UV destacan en cinco congresos",
