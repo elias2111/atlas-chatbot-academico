@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-11T04:05:03-05:00",
+  "actualizado": "2026-12-11T22:55:54-05:00",
   "ventana_horas": 48,
-  "total": 18,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 5
+      "items": 4
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 54
+      "items": 53
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 48
+      "items": 56
     },
     {
       "fuente": "Google Noticias",
@@ -47,148 +47,175 @@
   ],
   "noticias": [
     {
-      "titulo": "La OCDE ubica a los adultos colombianos con el menor uso de IA entre sus miembros: 18 % en 2024 y una inversión de 0,06 % del PIB",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pTW15aXRMM0xwSW1WYmpOS2ZwTFlPU2psVTZLQW5xNW5zTzVnWXpaM2FpSDJSS3JfU1NWSEhYNEpWVENlMFFCQzQ2ZlVDd1BJTmdPVVBiM0xBVU9pZ0tOTXowdw?oc=5",
-      "fuente": "Mas Colombia",
+      "titulo": "Transporte en Colombia en 2027: cinco retos clave y el rol de la tecnología",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM013VGd5SVBrdnB0Mk9HR2hVZC1QYUxCRldKN2M0SEhvTVNQRVVoS3lmREFHcmFhbWFXVkJOdDhCZWF6cU1KMFZTb0g5ZHMtdGtLSGl2OW40c0M1blBXTms3SkR4c2lNa210UEl1N0hLRTZ1RmFIelVHamNBWjNYc2JfeFpEeGNhMmdtenNqRmh3MG5JM3k2UEZZMzZlc0UwYS1UYkZ3Y3lnd1dpcF8zbFJzSUxkNEVjU1hv0gG7AUFVX3lxTE5sVFlmaHZBM08zSTl2RlVmNFJhRi1tZUtnS0hXVEhmZEtMYUF6T3RWUV85RmRLc2VmdGlKNG9xNndZUjc3UFA2YUxNSHhoXy1IRXZyMGp2SjRDbWsxTWw3S1BWWERNRVhpVWNTbloyWml6ekRnTDJsbFpXYmVYd0ViRVRKR3d5NzFJNWREempaNnF6NXk3YzhmLTdLcFVCTlV3VXN5SU5Lc1RJT1BYRjd4WDVNU0VzTlpNZjQ?oc=5",
+      "fuente": "Noticias RCN",
       "categoria": "Tecnología",
-      "fecha": "2026-12-11T05:53:24+00:00",
+      "fecha": "2026-12-12T02:05:56+00:00",
       "resumen": "",
-      "id": "7f84831de50c6087"
+      "id": "f88a403642763435"
     },
     {
-      "titulo": "Bogotá otorgó becas a estudiantes con los puntajes más altos en las pruebas Saber 11 de 2026",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdDgzSUpCb1hENTNrNU5MUVlJajRRNlZPLXlpNGs5UjR0blBLZ28ySWpRV2tWcHBMd09CQVoyX0NQakppdzRhRXlERl8xc3l3dFZ0OUZScG9PLU05MkxBdmZWVGFvZEV5NXY1aEl2UG1DSjJSXzRJUC1pX2JSZGFsOTNoSkJ5UUc1ejNsMXNHYVk4LWVXWEhnWnZrbFpDNXNRXzJYejM2bmJGOHRudTFuYlN0N1R5QQ?oc=5",
-      "fuente": "Bogota.gov.co",
+      "titulo": "Estados Unidos enviará tecnología antidrones a Colombia tras el atentado contra Abelardo de la Espriella en Pasto",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVHFFM0ZVT2oyTGJwd0wwZUR1ZVlHNlNpbG4xOF9udFVVVmdhMVNrMFZET2U1UTNaNjVYQndCNFI2cWFaTWZrWWtoOXU4dUhscGpJcWtjREZRZEFuQW9Lb19ONzhmUURfTzNKWm0xVVFsVE84Mk9wbGk3MU5rb3lIR1VCVGVZWk9tdzJwbzNTYzU2MHRQbkRnMk1CMFdkQUFqdV9YTlpxM0FJNnFMWmZndzVaa0s3X1VESUtJaFpjXzF1QkxPTlVCaWZRU2RpTDFXM0h2b3dmazdrb2ZyVmJpQ3h6QW5saHZIa2c?oc=5",
+      "fuente": "Diario La Libertad",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T01:33:04+00:00",
+      "resumen": "",
+      "id": "7d535a6eb5a17af7"
+    },
+    {
+      "titulo": "Universitarios de la Universidad del Quindío expresan preocupación por la terminación de su Matrícula Cero y el futuro del beneficio en 2027. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1Rnejk5UmZNUkdfcHpGRnRhRjREd1ozUEh5X3NfbnI2OU1yejc4LXpqbm1LdGhVb09UcXlpa043SXlISmduN1dxYVlSQjFJc0lneExlZ3dlcXRVMVlEMnh0M3pzZnd2dkYybk5wemNpVU5IaTFIeWRVN0ZTWlBtck1PaFpDQkdIZ19UVlIxbzFtNjZDb2poc21zWkk0SVRya0tHeWp1RU13TldvcGthYTRWYW15UmFLNzJ2OElPS2MyOWw2Ui1kOW9Jc1hmcVZFbG92bjFnQ3NhUFIwZkozRmM0QTVBZUo0YUhSTkt3Rk0?oc=5",
+      "fuente": "Facebook",
       "categoria": "Educación",
-      "fecha": "2026-12-11T04:16:23+00:00",
+      "fecha": "2026-12-12T01:01:44+00:00",
       "resumen": "",
-      "id": "1bdf56a84084a53f"
+      "id": "77782de1da2a043f"
     },
     {
-      "titulo": "Mineducación multa con $ 787 millones a la Fundación San José y dos directivos por expedir títulos universitarios irregulares",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMWtxNkY3MV85ZG9vV1lQdjUySjlQeWtuNnJ1TXZ6UmhPdjdHU3hOa2sxaC1OUGpDSTd3em45RUprRTQ1cnhoWkxoSzhOcno2bm04bmk1bGcxVmVkS1FpYzVCeU82eDVJWU1ZTUlwNHlXWl9aWktxd3VTTDBHWF9jZG9BbVVyRFFwdG4yMk50dFBOMHhxX2hUZ1VoemlVSmdCVHdOME9jTU1mekNwd3NCUkRVTTFEUmQyNDFNSUVJTTFsMG1zcXpxTGJWQWpZRmVScExXNFVJcWNVOS1QNlh2bHQxMHowTWk4T0FIa3FBYno3TzRvbGllRkRnOUlxZw?oc=5",
-      "fuente": "ELHERALDO.CO",
+      "titulo": "MinEducación destina más de $2.366 millones a sedes universi",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWVVuV2h4dnlaWHhYd3pGTS1VOHJZMGpyVTNNbW1yQzNlS3FTYXFaU2ZGdldXTGdFTjllX0RGaUVCMFVxM2p6bm04dXJlejBUZ3hTSV84R3hPMThsVTdMMFVHdjItbnQxRDdHUlQybF9pelV2R2x5eTI0UHdna0hjVXRLQUxOeXVKWFdVS3NLUFVhSlZ4cnpyZHIzeEsxeTlWTVdiOHFHXzVvbHVoQXlJWmhvUQ?oc=5",
+      "fuente": "Diario del Sur",
       "categoria": "Educación",
-      "fecha": "2026-12-11T03:24:11+00:00",
+      "fecha": "2026-12-12T00:52:50+00:00",
       "resumen": "",
-      "id": "88ad82316a6e6eca"
+      "id": "a0ba80ddb30006f9"
     },
     {
-      "titulo": "Ministerio de Educación sanciona a la Fundación San José y dos directivos por expedición irregular de títulos universitarios",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTmQ1NWs3LW5vUDgyUTYxdld5WUJRSUJBMlEyemRpelItTl9zVU5HQWM5UEFZMlRPLXFTVlU1SHVmNWZyVWY5N3AtMXp0THFPX0RqZUY3S0lHakhPSnplNVh6TkpjMjFIZmZQV3lrYlJ5ZVhMZTQzeFUxaHhuNWNENER6THZ2bFhGN21PVks3NUxFZUtiSjY2M2g5VUlrcEpoekRaY1JnRkRkaVdpM25vQkxyMlRLWHVLak05SzBYRXZKOWIzUEk0Unk0M1B0bFVBdXRob3k0d2FDX2Y4WHh6TjMwRmp0UUlt0gHuAUFVX3lxTE5pbmNyZW90WFl6blR5b2NlZjhUWVJKNTlGY0RhUGVvWXVuamd2YnV0dENiam5wOXVFSEVNeHRkNm4xbFJLNS01NnFjQ3NmOVBtb2RhRllFZFE4Z1JSN3lScGNUamdTWFJEQnh5amFBdU9PNEdDZ0JjZ2JJNjg3Tk90TUl3NlRJN1dTSnplYUd0QTQ3eTJna1VGdzR1OVYwLWlFekxsbWJ4cHVoMEo1QVZwNG1ONm1mM2hWb092dEt0VzZwUndINmxfaEktdHd5eTBENGZ5ZUViOURTUVQ5eHlEQ2NZbnFqRTdNaFdzeFE?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Educación",
-      "fecha": "2026-12-11T01:01:14+00:00",
-      "resumen": "",
-      "id": "4680f56dac6561c5"
-    },
-    {
-      "titulo": "Universidad Alexander von Humboldt de Armenia entre las 10 mejores de Colombia en 2026",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0lDemV6RXF6ZG1NM1dNMGtGYXROdklTSGRFS3h2akZJeXk2OGF6Q3c4Q192VVZDSkRid20xRFlTVHlySnA3bkRidUc2SHdhYmZYb1Q0VU1mT1lVdHRXSXhhZ1hrc0prUXZzRlQ4dk1tODVveTc1VkVIb0hIeDFwOExORFN4amJ3ZkQzZWJvbG9sRmVjUnQ0dGR2N1ZSUFdDLWJUNE5IOTlmNFJ6RmpKNWhCWFJNaHFHNjVERDlSZllITW9J?oc=5",
-      "fuente": "El Quindiano",
-      "categoria": "Educación",
-      "fecha": "2026-12-11T00:36:41+00:00",
-      "resumen": "",
-      "id": "d1d0045e155b981b"
-    },
-    {
-      "titulo": "Ni Juliana Guerrero lo esperaba: Duro golpe del Ministerio de Educación, del Gobierno De La Espriella, a la Fundación San José",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSG5SQjJwdFNJZDRFV09EVUtJYUlnSG10M1VZbmdXb1Q4RUlTYUV1WHpsMlE4ME9ZTmg3NDJ3eUFKdk1kWnhFd2VBYXEwemU2b3hpeldFRVVUb2I4dVl1MGpSZUUxNnp5enFmTU9UUHFVcFZEdmc4Yk5rNWF5Rm5HUl83djdGcldxbUo5VDZYbGY4Q2dkZ3ZVcFZJbWYwV0V1MVBfNnNhalRLQ2xXaDZqN29iUFhWdmZGZjJYY0NsOHViNURoQXBGRi11R3dkemYzRUVKUWNLQ19xMVltbVZtVUdfTWNiSjZTU094aDU1bVZrZG85bDN5b0VUUHloS21PNWRz?oc=5",
+      "titulo": "Ministra de Educación notifica a estudiantes sobre el uso de celulares dentro de los colegios de Colombia: dirán adiós a práctica",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNXzNpUEZoLV9hRFU5NS1QYTZobjFad2tFN3VGTHo3OV9aUDBjM0hNT3FVNnBIZ2twU3FseXJZUU5UQV9uaWtKVlZvRFpKVC1pbThabHd0RzhYOXloRXhXUnFoRG94eEJRTFhNVGdGN3c3UEY5Z0tFSFdXQ2hXZzlwY3I3V2puQUFoSWRmWDg5dFduMy1jb25Zamc5c05aSVpoRlA2YzNIbkNOY3VCMGM2eXREb0M5V25CTHVBN1NTY0VpaXpJSGt3TEtRZXJCVGpacHRzbXB5V2hCQnNJdm10aGhRSVpac1NiR2pvdjFpSXowLWxXbDdINEt6Y3VMeEFuWGJWcGJ4dWlRUQ?oc=5",
       "fuente": "RED+ Noticias",
       "categoria": "Educación",
-      "fecha": "2026-12-11T00:33:57+00:00",
+      "fecha": "2026-12-12T00:49:33+00:00",
       "resumen": "",
-      "id": "ce41da5af6f4a69c"
+      "id": "c4f2ca9af4d806df"
     },
     {
-      "titulo": "Ministerio de Educación sanciona con $787 millones a fundación y exdirectivos",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmllUW15aXlDclBaUDczVFd0a3JJVXdRU0huVl95TEFZLUZDZWdwdHdOOTRzNDFiSDl2T2VnZ2F0V3BJbXdSUXNPb2RiVDZjdjJOZUVOeTllUFJncHpvMlJ4Y09zR1RuVnVqYk5WYmU3Wk5lVlhlNFVFNzAtenEtTVJNcS02R2h5YVBrZW1YU25fUS1MTXhRR1hUa2RENWhNYWNoVWtkTFA?oc=5",
-      "fuente": "Uruguay Al Día",
+      "titulo": "Medellín: 745 startups y US$216M captados en 2026",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUh4OTFjWWhwVk5DWGQ0NUV4S1ZWYnRrYXJmOExSenZqUDI1ZWtXZXd6S2NJTzloVTcyWGY0MGtiSFV4OHVUdDdqVlZfTmI5SUFUZ1B5NkQ2WWRtUmxURGZGZHhOcWdMWkUwQzFZNHVPRnBadTJIemhnbHJCZDZBVTRYNlhJeVE?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T00:48:27+00:00",
+      "resumen": "",
+      "id": "337b1930b0c7eea1"
+    },
+    {
+      "titulo": "Ministerio de Educación abre debate nacional para regular el uso de celulares y pantallas en colegios",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQek5oY1dJS1M0TlVXdTYwWkZicE5MUmpYeEx5RUhvUXlrWjJZMm9ZSnFsMFVOSFRPYU9BZHFsNVhsakZjNDJFT2RKYWVmUGdXVERrMGdpOVJIUndGNUZmNVpGTEpUQ25USDFuY2txajdaTEpmZk9tQlhldnlMdDBrd1ktS0dIdmpCZXJvZEpSbTZXSUVhV3Ewb3ZUZ3B6ajRsT01BOTVndTA0UkhwVTgxVkdMdllwTVNMTTM1SE1YeUo3TXBfZ3lZNXNYdVJuVWttT2hoM3NKWU1wYXlFeThuOQ?oc=5",
+      "fuente": "ELHERALDO.CO",
       "categoria": "Educación",
-      "fecha": "2026-12-11T00:11:44+00:00",
+      "fecha": "2026-12-12T00:20:24+00:00",
       "resumen": "",
-      "id": "d960b20cd4dae541"
+      "id": "92716c6007ee173d"
     },
     {
-      "titulo": "MinEducación multa con $787 millones a la Fundación San José por títulos irregulares: dos directivos, inhabilitados 5 y 10 años",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UVTEyODBBZzdMeExWN1pnVm1UZFJqcno3YUJwWXI4aXRFOVBDXzFKM2wwNXlCdU9fam1WZHpZY2hDYk5jckZtVk4yOVhWSHk4MjZ4MWU1dlpqZWZtTTFKcG5KdUFJNUQw?oc=5",
-      "fuente": "Mas Colombia",
+      "titulo": "Fonrodona Montoya no cuenta con el título de comunicadora social de la Universidad Externado de Colombia. Con ese cartón habría accedido a contratos con los ministerios de Salud y del Interior",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaXd1SDVTSzk3SmFsMGxvekJENGU0VVZyRzRzSzhTZFFBWXJFTUJlR0FJQkpjaXFJNU9SN1VDMWp1cDBVb1BnYVFmUWNNbzFWdndCSjNJbF90dEQ3a3Jjc1lHRnRwVXl6NWxqNi1pUzNFV2RzNm90MjJ6WHUtOXdUSWFuUURnTDNLZXY5YjVibkJ0U3ZuZEJOa01WX0wyemhDQUFXcWpWSzFhUXFwd05qVjJiX0xJYkZoXzNpdEhjbmZCT3Z2aWtlU3lYMXR5cHJpWXhKSkQtXzNfT3RsME8yQ1c3elY?oc=5",
+      "fuente": "Facebook",
       "categoria": "Educación",
-      "fecha": "2026-12-10T23:41:25+00:00",
+      "fecha": "2026-12-11T23:12:26+00:00",
       "resumen": "",
-      "id": "6b2e114eafa1e144"
+      "id": "9437d40871c4583a"
     },
     {
-      "titulo": "Gopass lanza KITT, su asistente de inteligencia artificial para transformar la experiencia de la movilidad",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUTZWWTBaWmUzRGlDVWdVRlRGZ3hTb3N3NkxudTZBWW9aNGktWkhhSDhEekZXazRSaVJ5QjBFOW1VdTBVMktkTldocTBOMzFPMW83cFdMdUtQZjNDWU15eGR5MGdUVTZiOEJDMVhuOHRWZ3FydTVsM3lhZ2N6ZXZqbGlkMENSejc0SHdHM3J0b3hKdE40Nng3Y0Q2TWlGQmFDa2dnMjgtRUtteDdoeC04RFViSmNRTVVPUXNNNHlwREs5UHNsQWtxRlhvZnlESExFQ0lDVzhPNzdfMUJjU2xwZ0dkdEEtalI2bjBGaEFFVnU5Z9IB8gFBVV95cUxPdGtXbUxOemlST294WGxOR2g2YXJROE80YXFGTnkzcjF1REF3eGR5N1V6cGlaTFZRU0hnaVg3QTdmcDdGN01kVDV5NHpwWDJxTElWX2owcW83ZEc4Ry1sUjBNTHNkekdfU1lWbEJkMmZiNUk2OU5WcUgzSXh2OU9IU21tYnN2VFdxLUl0T3QwMHNTNUU3UjZyeXp3LWl1ZFQ3Z1VtYlUtQUlnV3FpT1VCaVl3alRwSWsxY0h6N0xrSjlkTFljLVlabmxqcEkwS0c4czVCUElaQXZvZkxHbmJDSUZRVVMtN3FwLVhhdm1jcDR5QQ?oc=5",
-      "fuente": "Revista PYM",
+      "titulo": "Moda colombiana busca crecer con internacionalización, tecnología y marcas prémium.",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS05NREZ2MzNUR2x6bEdUWTZRUnJqT3UyMlFmMVM2QUtUdGRvSGgtX0VKcGRhSzJ3c3pwSWRraGVuOXMyVFRVZnJody1UdERuUkctUFltTGgtM0kyaFhuUFNpNEYtLWdJaGNETktMbDdTZlduaXRmelZrTXBldTE3TEZFclN2Y1lBdEV1dk5wamFSMHJzLVZZdXJTMWp3NnBwbURiMlU1dldUQ21va0NCektlYjQ?oc=5",
+      "fuente": "HSB Noticias",
       "categoria": "Tecnología",
-      "fecha": "2026-12-10T22:22:43+00:00",
+      "fecha": "2026-12-11T22:55:40+00:00",
       "resumen": "",
-      "id": "87d8a4f0550ab70b"
+      "id": "8545689b483e6966"
     },
     {
-      "titulo": "Uso de IA en Colombia: Solo el 18 % de los adultos la usó en 2024, el nivel más bajo de la Ocde",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZDJlb19ZY3dHNEkyZHI0dGEzNnpHWGpsZlJIR19YQjNHTlNGSDNmTmN1cFJzRUY2ME12SnBRWERjMG5saXU5RnRNMlE4V3M1WTU2bDhHYnpCR2JCdXMtRVFLZWpsYTNOc3Zub1U0bi01UWt2Y0c3SkhQb19XNUZhRjM5aWpDcTBJd0pV?oc=5",
-      "fuente": "Impacto TIC",
+      "titulo": "La IA estaría hablando en un lenguaje que los humanos no entienden",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU2d6dEZUZElxWDByMVAxZXpKWXFxcVlmbXM1Y3E4WTgxSVdPeWljRG1ISklvY0xxZmxLU2g5UVppYk9xOHMwVUduanBXZWtkUzV3Zk5mNlZ6VkN5WUtvODA4X1hhTC1SOS1HTXdBb0RkQ0lmR2M4cnB6NVlGNzZSdS0teG8yWG9ZRFhMbC16VEJ2TFJqNEltRV9VYklBLXE0bWtMN1c2bndhTWdsbVhUUll6aUlVdXl5RE9lNGltNURUclFJaTdvM0QzMA?oc=5",
+      "fuente": "Colombia.com",
       "categoria": "Tecnología",
-      "fecha": "2026-12-10T21:56:00+00:00",
+      "fecha": "2026-12-11T22:41:15+00:00",
       "resumen": "",
-      "id": "9a4041ef8b6aa1f5"
+      "id": "3c3bcf25b6a37660"
     },
     {
-      "titulo": "Universidad El Bosque recibe la Orden Manuel Zapata Olivella",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHF3UjZmSk9COGdyZnp1TWhsOU5jS3hqd3VVTWVPUTFGUGpBUDVIazR0N2JGRWNKeE5iOWEtdExsYlhSeVR2ajN6VGNFVFRReV9ITjdlR2tubEplclZNbGo4SHRFN1AxcGlQek1LU3JkRVN0OW9aOVVCVGQ4VGZ3bXVETmE5a2MwcXhJ?oc=5",
-      "fuente": "Universidad El Bosque",
+      "titulo": "Colombia, el tercer país donde más crecen los emprendedores que utilizan inteligencia artificial: Visa",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5",
+      "fuente": "Valora Analitik",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-11T22:30:00+00:00",
+      "resumen": "",
+      "id": "9c366b11c7644974"
+    },
+    {
+      "titulo": "Entre Excel y la inteligencia artificial, el reto de las pymes para 2027",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHNDcGZhemNXQ1VTZVYtU29SNGppRGZQMnU2TWJyQ3lTZy05UktobWY0b2tUaUdFNG40cXFHTGxOZDFiZlRjUVpLbHV3TnRsRC0wUmx3cXdzUVBJeVpsODR0Tk5Ca2FrVzlFWWJhbDhvMG1jemtwZUV5eEJVVzJGQWxYZlhteV9wZWlDSkViNndJVlZteVZPcVJCXzZNQjhJNkNaQjJtd1p2M0dvY3pB?oc=5",
+      "fuente": "Forbes Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-11T22:19:22+00:00",
+      "resumen": "",
+      "id": "d22d8a5d1436b840"
+    },
+    {
+      "titulo": "Ministerio de Educación abre la discusión sobre la regulación del uso de celulares y pantallas en las instituciones educativas de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPSHFTRWp1T0xoU2NxbHQtcmlqQmEzRF9sNVI5aFlxamNvN2N4V2F5UGZtaU9hVzZSVmROZmczWWNmZFUzQkFwUXNaOUhNVFFwTXkxeGxtVmdmdjUtYWpsajF4aHExYXdIMlRfWTQ0UUpQMkxjck16UC1ZZC1jcDhrdGdUeEZIeWJYVlNIM3dwVUxLdXlabWR1cHVNSzMxQVVhWjBFZWxKY3dEUGg4SnhHb2VkZHpLSmdxdUxvdnFPZXA3bW5IV1lqdmdhbHc5blBHUjNXZ2MxNXhWVTBvVFpUWm9ud2xiSm56NVVxdzV5QzZDX0VJTmpxNzJTRXpXdHRYM09IcU9rbjdRZ0dPeXJkX3FfT25aMC1PMG5PX0dEM3NUYTlpWWUzY2FOSmxyZnBi?oc=5",
+      "fuente": "Ministerio de Educación Nacional",
       "categoria": "Educación",
-      "fecha": "2026-12-10T21:48:46+00:00",
+      "fecha": "2026-12-11T22:01:24+00:00",
       "resumen": "",
-      "id": "4b5e7f7d337298ec"
+      "id": "d01ab78b8467717d"
     },
     {
-      "titulo": "Colombia destaca avances en inteligencia artificial con impacto en pymes y sectores productivos",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYkFUOUpuWmtWbVNtc29OQ2doX2FnZHZQbHFHeG9yb3gwRktLd1Q2SUU3T0VWRnJaa1FQWXhHZlJfOV9kLXlyeUVnUkRxdDFhRTVJczFLb21ZOE1TbWJzOURiUDNhTi1aN2NqQmNUMmpzVjl0Q2NUTUMtZFBzbFdzeU5sV3FOWWdrdWpqS1FSQ2d6cVBJZWh1SUtjVVRUaXlucnBVa20wVE1CcjRUMERZcjlCRnpBMGFUME41eGVfdVlaQQ?oc=5",
-      "fuente": "BusinessCol.com",
+      "titulo": "Robo de motos en Colombia: tecnología GPS gana terreno en la prevención",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHBVT3FValFCaEpCS2NOaVNUdklyVng2a09rY2NmR2JiT1NtRloxdi1YLWQ2NGE1RDlMQkFja2ZFcWZETzI5VHpHSGRuMS1CWldPTG1vaVRNb01ZZnNmZFFTUHZQR05oS0RZa0FpX2ZqYlpUYTZvbEZ5OHYwaUZ5ZUp6cS1ET1hCZEM2UGVHeWM2REdqbkVRM2xvYXlrWGU0N2l6Vm85VDJlbzBYaDlvMFktYw?oc=5",
+      "fuente": "Diario del Cauca",
       "categoria": "Tecnología",
-      "fecha": "2026-12-10T21:48:05+00:00",
+      "fecha": "2026-12-11T22:00:34+00:00",
       "resumen": "",
-      "id": "30afa5ec99a8f620"
+      "id": "c848dc784089ac31"
     },
     {
-      "titulo": "Los desafíos clave de la Inteligencia Artificial y el talento TI para 2027",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVZ4V091ajk4MHY4UlBDVk9jWE8yblJHV3V2eWVRYkFuZUxXMnFCNHI1VWIxbEtuOTBWUmt2V0IyVnNWU2NxR29DR3plWlJrbHIybnhHbnVQRlpkTGRGVUFtSTVNVXBGTlNTQ3hObTZmWmIyR0sya1c1MUluOGxOZXdCR1dkMUNGeTVoclhmQ0xqN3M1SlpwaldmbEFzM0dRTHN4UHdqa0VqdU0?oc=5",
-      "fuente": "Portal ERP",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-10T21:44:11+00:00",
+      "titulo": "Aprueban millonarios recursos para educación en Medellín",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zY3JvRWRQTU9OaWlNVDV1V1NYTTZfMW9RRDNaRGxId1ljQVZscXdqTE9TRUtTTVJ2Ty16THYtMWpHTG1DakFlTTRMTXNBU1hlUXBic0sxbHdiUjBVLW96WWtCYXhfN0dpb0tudE9WZ2s2RDBPbGpZd2RDWWs?oc=5",
+      "fuente": "Estrella Digital Colombia",
+      "categoria": "Educación",
+      "fecha": "2026-12-11T21:54:28+00:00",
       "resumen": "",
-      "id": "4e765100bf135fe2"
+      "id": "08457d27cc49b7ee"
     },
     {
-      "titulo": "Marco Rubio respalda a Abelardo De la Espriella tras atentado con dron en Colombia; militarizan Pasto e investigan tecnología de fibra óptica",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZW15WG0ydFZNVmRkWXBCZzZpWU1JMEo2MzJOdkF1WXFGZVN6cG9PZzNsbXdiSmxmd3JCbG5vemNfTmRzNTVwd1ZXOTBBNDV5aTVkenpwZF9tYlNyTldJZGtZNktKSFdBSjJ1NVNieEM1R1Vlckd4UDQzeFRQZG5JZkMyREhqM0pRVnFBMUhVQzhMMHJfZ1lFTzFmTFY3Q0hqNERMeDhvMlZNaW5maEI0Z1U3UUR0TzFEZG13cjZIR1l3YTg4T3NTYjlabDdMUmFHZklXOGtkcjA3aURuSTdoOUV0RDZqVGJKTDUtTlA1UHNteDVBblcxTXl3TWl1XzVzT1A0MmFnZTBMdzhtT0RPNHVnMk81WmtvVXZUb1ZQN1NWUW5rbXJncHgxWQ?oc=5",
-      "fuente": "Reporte Indigo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-10T21:40:12+00:00",
+      "titulo": "Universidad Católica de Colombia fue sede del encuentro de inducción y reinducción de más de 280 integrantes de CONACES",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSHpuSUVXSVBMYTZDcHFqUThoNExtMGM5clVraEwyRXVVTU5VQ1FUV1FaMHpDUUFHV0RpbkdYZ004RHRpT1hucmFxTFV4TGdmRDZkaldBbkU2RmxZNlNRNGxxVC1zU3pfYk5lU2VZaU4tRnlMX0VDZUpaRTluWDVkX1g0TlMtd29wQm8xT1BMUmE5V3ZPdmJxVFM5Z3NDU0FEWlNXdmRyTlVGOGJkMzdPSVg2ZW9uVDBlVGRuY19IcjhEUzFVNV9adlFOM3NVWnNZcjJLdkZKeHNZckcxS2VkdzZPYTk4LWE4YmhqeA?oc=5",
+      "fuente": "Universidad Católica De Colombia",
+      "categoria": "Educación",
+      "fecha": "2026-12-11T21:39:30+00:00",
       "resumen": "",
-      "id": "e8de4eac6688bd98"
+      "id": "27f90beaaccd5461"
     },
     {
-      "titulo": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
-      "url": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
+      "titulo": "España lleva años viendo cómo LaLiga bloquea Cloudflare. Bélgica acaba de enseñarnos el siguiente capítulo",
+      "url": "https://www.xataka.com/legislacion-y-derechos/espana-lleva-anos-viendo-como-laliga-bloquea-cloudflare-belgica-acaba-ensenarnos-siguiente-capitulo",
       "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-10T20:01:23+00:00",
-      "resumen": "Durante años, aprender a programar ha sido una de las grandes recomendaciones para quienes buscaban abrirse camino en el mundo de la tecnología. Y tenía todo el sentido: cada vez más empresas necesitaban desarrollar software y contar con profesionales preparados para hacerlo . Ah",
-      "id": "6bedd0e14f999794"
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-11T11:15:25+00:00",
+      "resumen": "Cloudflare dejará de dar servicio con su DNS 1.1.1.1 en Bélgica el 2 de enero de 2027 para no tener que cumplir una orden que le obliga a bloquear webs de emisiones ilegales de fútbol, con multas de 100.000 euros al día. Qué ha pasado . La orden es de marzo de 2025 y fue dictada ",
+      "id": "64a008d0c85df1ac"
     },
     {
-      "titulo": "Startups de Bogotá captaron USD 349 millones en el primer semestre de 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSm1fT2lxUDdkd2JVWWpXNDNxWXFlbWtJUUdpN2VySG5HZV9JSmFOYzV1dkZ5SW9IRmhXRVUtM3EyVHd3Tmw5Q3g5aDRWMUgxN3ZxMmFaZ2ZheW1kdmtMejZGSnVJQ2FFNnFkQmxsckVfSko1YkoxQURxdFZORnZ1TGVxc0ZWUG9CQ1ROMWhzM1dzNWtuS1czWnVuUzQyalpWS3RWcXJEQ1hvLUdEWEQtUWhOcw?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-10T19:30:00+00:00",
+      "titulo": "Colombia tendrá una millonaria expansión de data centers hasta 2030",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1lDXzlJRTdOZ21nWjVnYmZTaEZnc1dYWktnaTRudUxXY1ItbVFFcGkxQ1VZZVNmd2pyMnM1bEMxa1ZPYnVBY0JlaEZuSU5fd1M3V1YtWFpYQ1ZKTzNwZ1hUVDhQMHNRSDM5WHNqYWl6R2g5ei12UVljeGx3VHNjem05QVZuNUhlSmRnU3l6dGhLUEpBbndpYlBHUEJLZWs?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-10T18:19:52+00:00",
       "resumen": "",
-      "id": "8275b20f1789546a"
+      "id": "f67ed36663c78a79"
+    },
+    {
+      "titulo": "IA con Capacidad de Acción en Ciberseguridad",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWkdheXFpQTdJbGtHdmw3Rng3dmVmUzNEamdnYzhlMkE0TndzaHZhSzF4ZjNUeThZaEZBLWY3RTk4ZnVQWGtrNEFrc1podWpGWEpsc3VvV3paRWhYYldGQXI0bXNkMTdLS1AwTkREN0VpNHk1VDZuaGJwWlN1ZGI1SlFSTlpoRGZjOE9UWFFaUE4yS3pYbm9QTEhXdU9YYmhnczRhSkJzZU9kaDNKWGUyMW1xaWI?oc=5",
+      "fuente": "Capgemini",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-10T16:23:33+00:00",
+      "resumen": "",
+      "id": "841939bdb3208763"
     },
     {
       "titulo": "Alumnos de Ingeniería de Software UV destacan en cinco congresos",
@@ -198,15 +225,6 @@
       "fecha": "2026-12-10T04:10:12+00:00",
       "resumen": "",
       "id": "01138d12b07012b9"
-    },
-    {
-      "titulo": "Las 3 carreras mejor pagas y con más salida en Colombia: qué dicen los datos y la IA",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOV3F5b3l3ZEpfdWFLMW1nc2Z5Q21fR25adXFCNE5hdFBRb1lyc29WQjFjOV8yQUZ6Nl9HZTZacWpVTFJQSUZ2d3ZPVmx2RHg2bHBZdk9XZEQzeHh4VVJHUUxOemhWa1pyS3JucjM4QWZ3SWtpY0dRTjJ2cEE0d0V4ZFk4X2RZOHMtcGwtVmZkN01jNWM2dHc2T2JrMzhTT3pvTUx3WUpuOGUySlNaT2w4Y3VkRzcyUVRzWEFpSXN0eHFkR3ZqRzAzeFdVelo1NXRfZU5kenF2YU1IelnSAdsBQVVfeXFMTldxeW95d2RKX3VhSzFtZ3NmeUNtX0duWnVxQjROYXRQUW9ZcnNvVkIxYzlfMkFGejZfR2U2WnFqVUxSUElGdnd2T1ZsdkR4NmxwWXZPV2REM3h4eFVSR1FMTnpoVmtacktybnIzOEFmd0lraWNHUU4ydnBBNHdFeGRZOF9kWThzLXBsLVZmZDdNYzVjNnR3Nk9iazM4U096b01Md1lKbjhlMkpTWk9sOGN1ZEc3MlFUc1hBaUlzdHhxZEd2akcwM3hXVXpaNTV0X2VOZHpxdmFNSHpZ?oc=5",
-      "fuente": "La Kalle",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-10T01:23:31+00:00",
-      "resumen": "",
-      "id": "740e01b8db49c2fa"
     }
   ]
 }
