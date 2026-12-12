@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-11T22:55:54-05:00",
+  "actualizado": "2026-12-12T04:19:20-05:00",
   "ventana_horas": 48,
-  "total": 20,
+  "total": 18,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,7 +12,7 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 4
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 56
+      "items": 55
     },
     {
       "fuente": "Google Noticias",
@@ -46,6 +46,42 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Bélgica dice no a Google por segunda vez en dos semanas: el centro de datos que pasó de 60 a 162 MW",
+      "url": "https://www.xataka.com/empresas-y-economia/belgica-dice-no-a-google-segunda-vez-dos-semanas-centro-datos-que-paso-60-a-160-mw",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T09:01:22+00:00",
+      "resumen": "Valonia ha rechazado el permiso que Google había pedido para construir un centro de datos en Écaussinnes, a unos 35 kilómetros de Bruselas. Es el segundo varapalo consecutivo en menos de dos semanas: a finales de noviembre, las autoridades belgas ya paralizaron otro proyecto de l",
+      "id": "1a78cf704da05e51"
+    },
+    {
+      "titulo": "El Amiga hacía en 1985 algo que Apple no llevó a sus Mac hasta 2001: la multitarea apropiativa",
+      "url": "https://www.xataka.com/historia-tecnologica/amiga-1985-algo-que-apple-no-llevo-a-sus-mac-2001-multitarea-apropiativa",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T07:31:21+00:00",
+      "resumen": "En 1985 Commodore se apuntaba al futuro. Dejaba relativamente atrás la exitosa era de los 8 bits en la que triunfó con el Commodore 64 y daba el salto a los 16 bits con un ordenador muy especial: el Amiga 1000. Aquel proyecto estuvo rodeado de ideas espectaculares, pero una en es",
+      "id": "1754b286fdbcde8d"
+    },
+    {
+      "titulo": "Goliath, el robot suicida nazi que cargaba cien kilos de explosivos: el abuelo de los drones que hoy combaten en Ucrania",
+      "url": "https://www.xataka.com/magnet/goliath-robot-suicida-nazi-que-cargaba-cien-kilos-explosivos-abuelo-drones-que-hoy-combaten-ucrania",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T06:31:22+00:00",
+      "resumen": "Levantaba del suelo más o menos lo mismo que un triciclo y a simple vista más parecía un juguete para niños que un arma mortífera, pero cuando en plena Segunda Guerra Mundial los nazis tuvieron que decidir cómo bautizar el SdKfz —su último dispositivo para atacar con explosivos a",
+      "id": "bd3872d1abaed9d0"
+    },
+    {
+      "titulo": "Colombia es cuarta de la Ocde en el uso de inteligencia artificial en el trabajo",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVXZoS2MzcnBBT2dTWmRTeEhaNUF2a29xZWNzS00yUkhMY2txQzRmRVg4UmprT1d3ck8wcnhQcnFGcHNmZU5kMzFGUVB3VTg0MU9sSlc4a1NrSVUzdGtjVGpfYkIxMTVaWlBUZ01iNnlsTUpxOGNfbXlocVMwTFNDMF9QTDJXbllvRVV6c3RwTmlEcEk2Y2hUYlQzUVZxSU4yU1k5Q2ptQnlCRXEtemNLU1ppay1icTZ2UnFldHpvdjFTVUJsRS02M9IByAFBVV95cUxOY0VLMThFendXdUZNaWc3eFRNM3g1SW9yRVEyVFBMVU93RlJUZjhqYmVhRzRrUTBEZGR0UlJpZ1htdkFScHdtU2kzZF95RTRtR0Z1T3pmMW9DdHdmUkpZZlM0aExMV0FhWVNRV3dLMFJfWWh2RTF0ai1oQzAxVjgzUEp2YWphd0JwVHJiMml1MVZUcURENlhDLWI5RmxTQjBwdmVKSXpvVnhValIxcXp0ZE1XY0hOYkJkVTNBYmZoNFZoSUZtMFItUg?oc=5",
+      "fuente": "LaRepublica.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T05:03:52+00:00",
+      "resumen": "",
+      "id": "85bb0a8b417bc25d"
+    },
     {
       "titulo": "Transporte en Colombia en 2027: cinco retos clave y el rol de la tecnología",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM013VGd5SVBrdnB0Mk9HR2hVZC1QYUxCRldKN2M0SEhvTVNQRVVoS3lmREFHcmFhbWFXVkJOdDhCZWF6cU1KMFZTb0g5ZHMtdGtLSGl2OW40c0M1blBXTms3SkR4c2lNa210UEl1N0hLRTZ1RmFIelVHamNBWjNYc2JfeFpEeGNhMmdtenNqRmh3MG5JM3k2UEZZMzZlc0UwYS1UYkZ3Y3lnd1dpcF8zbFJzSUxkNEVjU1hv0gG7AUFVX3lxTE5sVFlmaHZBM08zSTl2RlVmNFJhRi1tZUtnS0hXVEhmZEtMYUF6T3RWUV85RmRLc2VmdGlKNG9xNndZUjc3UFA2YUxNSHhoXy1IRXZyMGp2SjRDbWsxTWw3S1BWWERNRVhpVWNTbloyWml6ekRnTDJsbFpXYmVYd0ViRVRKR3d5NzFJNWREempaNnF6NXk3YzhmLTdLcFVCTlV3VXN5SU5Lc1RJT1BYRjd4WDVNU0VzTlpNZjQ?oc=5",
@@ -66,12 +102,12 @@
     },
     {
       "titulo": "Universitarios de la Universidad del Quindío expresan preocupación por la terminación de su Matrícula Cero y el futuro del beneficio en 2027. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY1Rnejk5UmZNUkdfcHpGRnRhRjREd1ozUEh5X3NfbnI2OU1yejc4LXpqbm1LdGhVb09UcXlpa043SXlISmduN1dxYVlSQjFJc0lneExlZ3dlcXRVMVlEMnh0M3pzZnd2dkYybk5wemNpVU5IaTFIeWRVN0ZTWlBtck1PaFpDQkdIZ19UVlIxbzFtNjZDb2poc21zWkk0SVRya0tHeWp1RU13TldvcGthYTRWYW15UmFLNzJ2OElPS2MyOWw2Ui1kOW9Jc1hmcVZFbG92bjFnQ3NhUFIwZkozRmM0QTVBZUo0YUhSTkt3Rk0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQURncmZUeDFndjc4WmVaTkFVQVZDcHZ1MHotYnl5V0VlbjRPanBlZG53WDhxR1JCMGcyV09UTk5SYUtnWjhLalVrbTZ2V293T2hBemppQnQ2OVZjdXBORDhISVk4RFZNc3M1ODlfMExqWTFrb290RWdTYzVidGhsRHlhY09ZTURHalUxVkVNaWw1Z0F3VVM1NEJoMmhQM3BfeWNoSnpXdVV2aFgtZkRIeTBxdHBQc3NtZVJ2dWQtMWtDdzc0YkQwMFJwRGdRVjRwdWx4bF9mSUoxaU9rdklMQm5BNWZmQmxCaFViV1QwSQ?oc=5",
       "fuente": "Facebook",
       "categoria": "Educación",
       "fecha": "2026-12-12T01:01:44+00:00",
       "resumen": "",
-      "id": "77782de1da2a043f"
+      "id": "50ca33b43230d10e"
     },
     {
       "titulo": "MinEducación destina más de $2.366 millones a sedes universi",
@@ -110,13 +146,13 @@
       "id": "92716c6007ee173d"
     },
     {
-      "titulo": "Fonrodona Montoya no cuenta con el título de comunicadora social de la Universidad Externado de Colombia. Con ese cartón habría accedido a contratos con los ministerios de Salud y del Interior",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaXd1SDVTSzk3SmFsMGxvekJENGU0VVZyRzRzSzhTZFFBWXJFTUJlR0FJQkpjaXFJNU9SN1VDMWp1cDBVb1BnYVFmUWNNbzFWdndCSjNJbF90dEQ3a3Jjc1lHRnRwVXl6NWxqNi1pUzNFV2RzNm90MjJ6WHUtOXdUSWFuUURnTDNLZXY5YjVibkJ0U3ZuZEJOa01WX0wyemhDQUFXcWpWSzFhUXFwd05qVjJiX0xJYkZoXzNpdEhjbmZCT3Z2aWtlU3lYMXR5cHJpWXhKSkQtXzNfT3RsME8yQ1c3elY?oc=5",
-      "fuente": "Facebook",
+      "titulo": "Sunedu reúne a líderes universitarios de todo el país en el I Encuentro Nacional de Estudiantes",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcU8wLV8zRUsxX3FOUWYwZmdldUx0VkVfemVxa095cm1lSnFCVjRpZ3p4UHFKWkgwTC1Jejl2bndkbmtGbkxZby1oUVotNWFSOHBpYnE5ZjN5VlV5bTlWLUIwYVZpaXAyNS1EbktXS0ladXRMdjZkT1Y1ZEZqdERDbUIxWFZXNEd0U1VYM1A4cGYta01QczNSQ1JMMXBVZThCbDZlMHNVX0tIRzBKb0NaeFgtS29VVkR1ZzFCS2ZZS29hNm5WeXZj0gHHAUFVX3lxTE9xTzAtXzNFSzFfcU5RZjBmZ2V1THRWRV96ZXFrT3lybWVKcUJWNGlnenhQcUpaSDBMLUl6OXZud2Rua0ZuTFlvLWhRWi01YVI4cGlicTlmM3lWVXltOVYtQjBhVmlpcDI1LURuS1dLSVp1dEx2NmRPVjVkRmp0RENtQjFYVlc0R3RTVVgzUDhwZi1rTVBzM1JDUkwxcFVlOEJsNmUwc1VfS0hHMEpvQ1p4WC1Lb1VWRHVnMUJLZllLb2E2blZ5dmM?oc=5",
+      "fuente": "Diario UNO",
       "categoria": "Educación",
-      "fecha": "2026-12-11T23:12:26+00:00",
+      "fecha": "2026-12-11T23:05:45+00:00",
       "resumen": "",
-      "id": "9437d40871c4583a"
+      "id": "a82dfa663d3968ea"
     },
     {
       "titulo": "Moda colombiana busca crecer con internacionalización, tecnología y marcas prémium.",
@@ -128,33 +164,6 @@
       "id": "8545689b483e6966"
     },
     {
-      "titulo": "La IA estaría hablando en un lenguaje que los humanos no entienden",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU2d6dEZUZElxWDByMVAxZXpKWXFxcVlmbXM1Y3E4WTgxSVdPeWljRG1ISklvY0xxZmxLU2g5UVppYk9xOHMwVUduanBXZWtkUzV3Zk5mNlZ6VkN5WUtvODA4X1hhTC1SOS1HTXdBb0RkQ0lmR2M4cnB6NVlGNzZSdS0teG8yWG9ZRFhMbC16VEJ2TFJqNEltRV9VYklBLXE0bWtMN1c2bndhTWdsbVhUUll6aUlVdXl5RE9lNGltNURUclFJaTdvM0QzMA?oc=5",
-      "fuente": "Colombia.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-11T22:41:15+00:00",
-      "resumen": "",
-      "id": "3c3bcf25b6a37660"
-    },
-    {
-      "titulo": "Colombia, el tercer país donde más crecen los emprendedores que utilizan inteligencia artificial: Visa",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3JJbk1SS010cFAzYUR0M1BScHduMl91b1JWVEpnTi1sMUJXcEpEaVhoTjE1bU9tWEVtQWdlQjROQ0ZGVkNMRE5lbU5IY0cyTVVXM1k1dWYtMzBlcm9xTHE1WUluVGFIc2xUNWM0SW4waEVkT1Y2OXJGdE1aS2ktN3R5aW5wajdqVUYySFQwV01XNkIzc2FaVXl3SGZGME83N2FMQTNCZmcxV3k3V29qSDdtbUpzN3Jaa2JaWTZ1WXJ5NEhCQXpQbE1JUG7SAdIBQVVfeXFMTUViY01DNFJsOWhLYkJBcGtwSkRmRml6Si1wU1JEaDR5bjdkaGZXN1BsZndNdjROSjBTYnNHOE9KWGtyQmJ6VFpvMEFwNjVHT2U2dHVDMjNrUW1BUVozaVRocnh2LV9ia1dLZWEyanZPTDQyeWpEMkZHdkEwVENHeThzd3RHdE5JRUNmQ2hJZTNHSVh1Y0p6SF8xUTZlWjlQbzNwNDZrYjZGajNPSGN5ZU1QdEtZdTU4QlpLV3FPblNZdUZfd0VHTDVjbEticUN6a2Rn?oc=5",
-      "fuente": "Valora Analitik",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-11T22:30:00+00:00",
-      "resumen": "",
-      "id": "9c366b11c7644974"
-    },
-    {
-      "titulo": "Entre Excel y la inteligencia artificial, el reto de las pymes para 2027",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHNDcGZhemNXQ1VTZVYtU29SNGppRGZQMnU2TWJyQ3lTZy05UktobWY0b2tUaUdFNG40cXFHTGxOZDFiZlRjUVpLbHV3TnRsRC0wUmx3cXdzUVBJeVpsODR0Tk5Ca2FrVzlFWWJhbDhvMG1jemtwZUV5eEJVVzJGQWxYZlhteV9wZWlDSkViNndJVlZteVZPcVJCXzZNQjhJNkNaQjJtd1p2M0dvY3pB?oc=5",
-      "fuente": "Forbes Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-11T22:19:22+00:00",
-      "resumen": "",
-      "id": "d22d8a5d1436b840"
-    },
-    {
       "titulo": "Ministerio de Educación abre la discusión sobre la regulación del uso de celulares y pantallas en las instituciones educativas de Colombia",
       "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPSHFTRWp1T0xoU2NxbHQtcmlqQmEzRF9sNVI5aFlxamNvN2N4V2F5UGZtaU9hVzZSVmROZmczWWNmZFUzQkFwUXNaOUhNVFFwTXkxeGxtVmdmdjUtYWpsajF4aHExYXdIMlRfWTQ0UUpQMkxjck16UC1ZZC1jcDhrdGdUeEZIeWJYVlNIM3dwVUxLdXlabWR1cHVNSzMxQVVhWjBFZWxKY3dEUGg4SnhHb2VkZHpLSmdxdUxvdnFPZXA3bW5IV1lqdmdhbHc5blBHUjNXZ2MxNXhWVTBvVFpUWm9ud2xiSm56NVVxdzV5QzZDX0VJTmpxNzJTRXpXdHRYM09IcU9rbjdRZ0dPeXJkX3FfT25aMC1PMG5PX0dEM3NUYTlpWWUzY2FOSmxyZnBi?oc=5",
       "fuente": "Ministerio de Educación Nacional",
@@ -162,15 +171,6 @@
       "fecha": "2026-12-11T22:01:24+00:00",
       "resumen": "",
       "id": "d01ab78b8467717d"
-    },
-    {
-      "titulo": "Robo de motos en Colombia: tecnología GPS gana terreno en la prevención",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeHBVT3FValFCaEpCS2NOaVNUdklyVng2a09rY2NmR2JiT1NtRloxdi1YLWQ2NGE1RDlMQkFja2ZFcWZETzI5VHpHSGRuMS1CWldPTG1vaVRNb01ZZnNmZFFTUHZQR05oS0RZa0FpX2ZqYlpUYTZvbEZ5OHYwaUZ5ZUp6cS1ET1hCZEM2UGVHeWM2REdqbkVRM2xvYXlrWGU0N2l6Vm85VDJlbzBYaDlvMFktYw?oc=5",
-      "fuente": "Diario del Cauca",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-11T22:00:34+00:00",
-      "resumen": "",
-      "id": "c848dc784089ac31"
     },
     {
       "titulo": "Aprueban millonarios recursos para educación en Medellín",
@@ -200,15 +200,6 @@
       "id": "64a008d0c85df1ac"
     },
     {
-      "titulo": "Colombia tendrá una millonaria expansión de data centers hasta 2030",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1lDXzlJRTdOZ21nWjVnYmZTaEZnc1dYWktnaTRudUxXY1ItbVFFcGkxQ1VZZVNmd2pyMnM1bEMxa1ZPYnVBY0JlaEZuSU5fd1M3V1YtWFpYQ1ZKTzNwZ1hUVDhQMHNRSDM5WHNqYWl6R2g5ei12UVljeGx3VHNjem05QVZuNUhlSmRnU3l6dGhLUEpBbndpYlBHUEJLZWs?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-10T18:19:52+00:00",
-      "resumen": "",
-      "id": "f67ed36663c78a79"
-    },
-    {
       "titulo": "IA con Capacidad de Acción en Ciberseguridad",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWkdheXFpQTdJbGtHdmw3Rng3dmVmUzNEamdnYzhlMkE0TndzaHZhSzF4ZjNUeThZaEZBLWY3RTk4ZnVQWGtrNEFrc1podWpGWEpsc3VvV3paRWhYYldGQXI0bXNkMTdLS1AwTkREN0VpNHk1VDZuaGJwWlN1ZGI1SlFSTlpoRGZjOE9UWFFaUE4yS3pYbm9QTEhXdU9YYmhnczRhSkJzZU9kaDNKWGUyMW1xaWI?oc=5",
       "fuente": "Capgemini",
@@ -216,15 +207,6 @@
       "fecha": "2026-12-10T16:23:33+00:00",
       "resumen": "",
       "id": "841939bdb3208763"
-    },
-    {
-      "titulo": "Alumnos de Ingeniería de Software UV destacan en cinco congresos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUE93NWNBckFYRFo4WWRRcTVDNzhhTkFHUHF5MkMycWN0b0VWbDkySHAyNWtmMkpfZjNNU0k1QXUzblI4RzZQaWM5ZHFiczZtSDhsSjlLOXJQTGdTS2pfSkZIVGc3ZHR5WWVJUUxBLTU1cXRQSzVHLTRZN25WUE5tYnRFUGRFSjhQZHBFS3Q0ZGFBdHMtZ0pUQkJFYXNfZjjSAacBQVVfeXFMTThWbTg3ZkY0SndMcXhfNURZSE51a0x0OTZKTVc4RFdRVmduaXMwdkUzTGRYT3pXeU5EaE5ZVHVvLUM2QUk5Q1M3bjFmcy04QUs1djNFLTR3aHVYMnhuaTFBMkhkVlJ6NW1scVFpRmRhSFltRnNIZDdVSE9abUVsUlpRcVl6eDh5MGY2RlctWGZXclFpdllqSjR0dGZSVVdxdS1XUkwwbm8?oc=5",
-      "fuente": "HoyXalapa",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-10T04:10:12+00:00",
-      "resumen": "",
-      "id": "01138d12b07012b9"
     }
   ]
 }
