@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T21:32:08-05:00",
+  "actualizado": "2026-12-13T02:27:31-05:00",
   "ventana_horas": 48,
   "total": 18,
   "categorias": [
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 3
+      "items": 2
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 53
+      "items": 52
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 56
+      "items": 57
     },
     {
       "fuente": "Google Noticias",
@@ -51,7 +51,7 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnlOQ05pd05SdGlCQ1ZxY2FRWXJyektTR0RrSDRSZHRldHlqd3pUSzA5bHJuR1dleGs0NkdjSDhGdXF2ZUxEb01jSlJhY1V1SlpwZEFWT1NhTUFTcGJhSjJFMUlDbUlTSTVDcUJ3dG5iNm9TS2c3S2p1akRSZHZ4NkhwMnBBdTdfR1ZBbXZvWHR2UnRhLTVmSjJjNFnSAaIBQVVfeXFMTUVwNTlLcWoyMHd4NnpKenRxaWpEdWdySlZmelpsT2Z1ZG8wNDJUSC1pRFhvNXR2bURSQnphSHR0UHN3VUxKSHBvZzhseGs1NEFiTld0cjl5Vjg1cWVBMi1lMTdyNnZBYkNIYnNoNzhybWg5bnF2MXAxNUd3N1Y5TVZSeTcwZkJYZEhHSmJERXVPd0N5cG1ZNG0wdzBGZEVqcjhn?oc=5",
       "fuente": "El Colombiano",
       "categoria": "Tecnología",
-      "fecha": "2026-12-12T23:45:00+00:00",
+      "fecha": "2026-12-13T00:07:56+00:00",
       "resumen": "",
       "id": "7deb00f297d17092"
     },
@@ -128,6 +128,24 @@
       "id": "d06b6bc049da0242"
     },
     {
+      "titulo": "CRM en salud: cómo la tecnología transforma el sector en Col",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXM4X2Yya3UzdzR1RmdlR08wNHdZbHh5WmtwcVczWWpqdW5XUlIyVnJQVTl5YldQbDRfdUxkQTR6Ul8xV0tqOEROSlJ6VGxtLVRVcFh5RThnSE52UWViMm9WVDBrbEttWDJuSFBRRkY0WERiUjVDVW56cy1uWEVSWGRlOUhLYTJIVEYyWkN6NzBXeUNablZzUVRoMzdjMVR6Unc?oc=5",
+      "fuente": "diariodelsur.com.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T17:34:45+00:00",
+      "resumen": "",
+      "id": "0ecdc6bf9944c33f"
+    },
+    {
+      "titulo": "ENTREVISTA | “Colombia está liderando la adopción de IA en Latinoamérica”: Luis Caro, de AWS",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFowc2ROc0pEMEQ5SzNkRGVGNFBHVHVzLWJWcnk0dzNDZHhObGljSGhLdS1RY0lNUkpYaUZGT1A4SEtnS05XWmhpUnR0SzFZX29hM3FTRHFqbjE4QV9ZUUcwMV9yNElQOFBudnlZMmRYbWRtWmd4N1UtRjRKVC1DQlgxNTAybUlnR1JZX0lTWXItVnNtWldSWnJWTGVOc1VZcm1sMjMweksyZENkeG5lbWZKaHF3Vm1C?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-12T16:55:51+00:00",
+      "resumen": "",
+      "id": "dfd5c81b21a22276"
+    },
+    {
       "titulo": "Startup colombiana llegó a la final mundial de innovación de KPMG tras competir con más de 1.300 empresas",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2RUbk5mV0w1R21UbTNLTE5PRnFmTmUzUVVmdHNPSlNrR1FrVzJySEVNeUZ3ZWVtcjJmNEJ5VkNUUkJhRnl4WmVRdjhKLU5RRGlselJZUmFSTWdaQnptZXptUkNKV3VDSWx6Yjktdnpmc3J0eDI2RWtIUkFISGhsLXAyQzZtNlhkZDNlX3dnaXQyZ0ZzS3I3cGhVMVJzRTFSUldIRmdIbjFFRDRIVDZ2OU1heW9jZ1ExYUZGcF9RZ2xpNDVreEZ0bFB3QzA4UG1vZUhWaTRNTGxiOV9ELVIzaEN0bFEycWp60gHuAUFVX3lxTFBrcTdfWnc5SjNleW1WOUJDTmtmZmYzSmoxczdNWS1Zc1FGNGVhRXBzWEdvMmxDOGh0X1NEVEd6cGFwbUd6aGVjb1hGWmJidTNNNEhEX09wRTc0aUh2aTJ0TmpRX1F2RXN0QlJTWXdHY0ZtRjBaYkxkQlRteVVMamhmQjhsSVctVFVxU1p3SlQxZ1M5dmgwbUZJOUhfRmhkZ1pPRkxUeTBCaWNzTWFkaThwMS1HczVJbE5XTWlhcnhSaGlFbnlaNUhSR2k2RjVvYU1UQUNfRzYyczYyRVdpT0tnNkxYb05uTkFDQTVoVFE?oc=5",
       "fuente": "Portafolio.co",
@@ -153,24 +171,6 @@
       "fecha": "2026-12-12T15:00:04+00:00",
       "resumen": "",
       "id": "53d8c0f058ba0b0b"
-    },
-    {
-      "titulo": "Estados Unidos entregará tecnología antidrones a Colombia tr",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3hMRlBKcERLNnJZR0x2THVaRzBhRGxUQVNEY0FteW4wSkVNaExWVnBiZmZDcjA3VzZJUFlBUGk2XzFWbk9RSGNCTllieDVZMHAzbm1CMF85REZzY1RpY2JUcEoyaWxBUHprZDV6Qm55VnNmbjZrajhsS1NtM2RBQVFUQjRZVVBRWTUxXzlKQUU1OU5pN0s4SjJoZ2xoS2hjXzVJUTBCQ3dKeVNsaU1QNnBuS1ZQcW8?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T14:47:30+00:00",
-      "resumen": "",
-      "id": "c7eee24d25b350e5"
-    },
-    {
-      "titulo": "Un estudiante ha descubierto un potencial planeta enano del Sistema Solar con Claude",
-      "url": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T14:01:21+00:00",
-      "resumen": "Si existe algo que a la IA se le da infinitamente mejor que a los humanos es manejar cantidades ingentes de datos y si hay un lugar en el que se acumula una cantidad inabarcable de datos ese es sin duda el Universo. Por eso, la astronomía es uno de los ámbitos en los que más está",
-      "id": "af6dcb4ba78a37d2"
     },
     {
       "titulo": "Ministerio de Educación impone multas por más de $787 millones a la Fundación San José",
