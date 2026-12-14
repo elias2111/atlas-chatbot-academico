@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-13T02:27:31-05:00",
+  "actualizado": "2026-12-13T21:18:56-05:00",
   "ventana_horas": 48,
-  "total": 18,
+  "total": 17,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,13 +12,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 3
+      "items": 0
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "fuente": "Google Noticias",
@@ -36,177 +36,168 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 57
+      "items": 50
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 2
+      "items": 8
     }
   ],
   "noticias": [
     {
-      "titulo": "¿Un Tesla que se conduce solo? La marca mostró en Medellín la tecnología que llegará a Colombia | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnlOQ05pd05SdGlCQ1ZxY2FRWXJyektTR0RrSDRSZHRldHlqd3pUSzA5bHJuR1dleGs0NkdjSDhGdXF2ZUxEb01jSlJhY1V1SlpwZEFWT1NhTUFTcGJhSjJFMUlDbUlTSTVDcUJ3dG5iNm9TS2c3S2p1akRSZHZ4NkhwMnBBdTdfR1ZBbXZvWHR2UnRhLTVmSjJjNFnSAaIBQVVfeXFMTUVwNTlLcWoyMHd4NnpKenRxaWpEdWdySlZmelpsT2Z1ZG8wNDJUSC1pRFhvNXR2bURSQnphSHR0UHN3VUxKSHBvZzhseGs1NEFiTld0cjl5Vjg1cWVBMi1lMTdyNnZBYkNIYnNoNzhybWg5bnF2MXAxNUd3N1Y5TVZSeTcwZkJYZEhHSmJERXVPd0N5cG1ZNG0wdzBGZEVqcjhn?oc=5",
-      "fuente": "El Colombiano",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T00:07:56+00:00",
-      "resumen": "",
-      "id": "7deb00f297d17092"
-    },
-    {
-      "titulo": "En 1962 un remoto pueblo de Tanzania sufrió una epidemia de risas. A día de hoy todavía no hemos logrado curarla",
-      "url": "https://www.xataka.com/magnet/1962-remoto-pueblo-tanzania-sufrio-epidemia-risas-a-dia-hoy-todavia-no-hemos-logrado-curarla-1",
-      "fuente": "Xataka",
+      "titulo": "Barranquilla otorga 60 nuevas becas universitarias con financiación del 100 % - Emisora Atlántico",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGE5Z25CUjh5cXVydUY2ckJYbmdPcjFzUzNheVM2cjItUlF6d1JsZlU0NUhPYzJZRmtTSTRONGVhd2JhOWdRRURwSDllUERHNzdoYkF3TDdtcWpaRHVpTGN3MlNSVFBqUUZNSEl6LUxzOXFCblVyX1RCWDFXaTJQZHZRbnNBZWJsWEdKdjh4UUV6cUxONE9fcjNlVUJHeUdEVXVBX01CYldfb3dHM0I2RERHNi3SAbwBQVVfeXFMTkZzNHRiQkRMcTFRU2o4c3pKVm0tbUt0WjJnUEtpdndGVTd5LWFqRDlvb0VPSnNqM2xMc01rLWduM1lHZ0tPdDBQU2EyZkpPSlNfa2t1c3JVUVJ1NW1UODdHeXEtTFR2N3N1ekFTRTNFbFNwa2dWYVFDT2hBOFVLU1ItMV9rbXdvT084bmh2dUhGckFvRG12cWZENjNfMWxFTUdGa2FaNnFLWkNaX3U0RHFiYzc2NWxPbjgxQnI?oc=5",
+      "fuente": "Emisora Atlántico 1070 AM",
       "categoria": "Educación",
-      "fecha": "2026-12-12T21:01:20+00:00",
-      "resumen": "Si eres de los que se le contagia muy fácil la risa ajena, probablemente no hubieras sobrevivido a lo que le sucedió a un pueblo de Tanganika el 30 de enero de 1962. Así lo cuentan dos médicos que recopilaron los hechos: en un colegio misionero femenino del pueblo de Kashasha, en",
-      "id": "efc2e4fbb9b566ac"
-    },
-    {
-      "titulo": "JÓVENES ENSEÑAN TECNOLOGÍA GRATIS A ADULTOS MAYORES EN POPAY",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGozQklYaWlPS1NhVE1pUXVTM1p3R3FoVWdJSmY0QkFjSDRhUmFqMWdYUkZXSVBZVE5odUxFSGRRQS11VDhHMURUajNSMEVwTElDc1RlVnBNT2plbWtMaTJFWl80S1dVMkNoeVVSZm8zZFl2azg5bDcwWGRPdW4tZ2pkaUlvTXJWMFpHTmpCZHVaUkN5eUd6ellGNkNBdG8?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T20:27:17+00:00",
+      "fecha": "2026-12-14T01:33:34+00:00",
       "resumen": "",
-      "id": "2bd1bc5a560b58cd"
+      "id": "242a390fc098560f"
     },
     {
-      "titulo": "MinEducación emitió 8.749 actos sobre títulos del exterior desde agosto: quien los convalida paga $960.539 o $1.091.474",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3Yk1TYjBVY1pHZmE3ejdmR2t1MXQ1UkJ6NXNLcEtKVDFfTHJ3SHIxNWwwY1l3WmhPR3ZuMmx6NzFRSktudWZPV09Tc3hxUEVzMEJhWnhNUXVFRHBYQ19PWlZST1U1X0cwY1FER2ZVajNfZw?oc=5",
-      "fuente": "Mas Colombia",
+      "titulo": "Abelardo de la Espriella advierte a Universidad de Córdoba por posibles irregularidades",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2tieVVzY3JmTWZPRVVsQndnVU5LUUFsSFBhY2tvVzdPNXpvejdscmhsU2g4NVpnOEJpVkhsTUl3MHgxZGFucDZHS3BlYS1xVklyVUhuOGtyeTVzR2QwalltQ0RsN3BvSlNMZjBBZGI4a1YwbW9OZHl0WG1aazNlQmMxbVc1Z3BWMFVfb0hTb1VmemZHMHRzeUFMRlJmeVk4d0t5Q3g2dG1yeVU4SzhWVk9nODc2WEU?oc=5",
+      "fuente": "Uruguay Al Día",
       "categoria": "Educación",
-      "fecha": "2026-12-12T19:43:49+00:00",
+      "fecha": "2026-12-13T23:30:06+00:00",
       "resumen": "",
-      "id": "7bcbc634cf7b61b6"
+      "id": "4d28c6f9d775296f"
     },
     {
-      "titulo": "Colegio Mayor del Cauca recibe acreditación de alta calidad",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHpncmlYUWgxTkFxZHZrMHNFTVhFY3Z2V2JieERKRUU4by1NaTgxdW9BX2tmczVDZ1BxVzdjczRyMTNEODhYWUpEVFVnSkMxTWZlQ05tbjZsOWlRaHl4SzRwSGpFNy14bXVQVmV0TDJsV1hqcnJIWS1BNF8zeVlIQ1F4TXdPcjRfV2drMVdwV0dIa2w3T1AwYXQwb3l4ZnlLNkNBeA?oc=5",
-      "fuente": "Diario del Cauca",
+      "titulo": "Abelardo de la Espriella puso en vigilancia especial a la Universidad de Córdoba por alertas en contratos: “La plata pública es sagrada”",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzl1R1M1N05EdXB6QXVUcGc5NXhzcnBJZEFsQUhDZC1JZ2l5RkcwV3lQVlYwZUZodnU2XzJJMzZsb3hXX1dQX010aVFSZjMwcV9TNDRoaGY5ampJbUZpenQ1dG1RdWt2RWhDeUxJeGNlNVhlc1BRXzV1UXhSSTBubkpPWnZtTVQ0d2JCZlFLVFZ0YmNhbEhyTXNXODZQYjFhYU13bmtaM3FKdXQ0OTZCQnM2c1VBUWJDbUpFSldscUU3N2VQbHFvc3JjSm5EQVh5dHVWaVlFVnN2cXBSUllneklvUmNMQTgtNjRsNGFhU1FIYm5VWlAxeFQ3NHJKX05fTERGQmlBVW9ZQdIBpAJBVV95cUxNMDRRaDdFcWZ4Q054Q3EyTTdGMWtPZE51c1A0SkpxbEY5OFFmRlJlSnZBRF9Pcnk5WGVqQjJGYnJ1R25BZzZCSDd0UGZRTFFlYzFKbXdISWJDT05MazlVek1Tc3JIZ013RGVrTmZ5QWp6bWFqXzhGTUxiWnA1YUJtY0s3MmVtbTZ6THpEaTVPNWY1TEpza1lRMlZiSWtWZjFYUU4zdXJFTkdMclMwNXdhcU5nUF9hVUxiUzZiSDFQQUpQczloX0ZOOVZ4b015dlZsTnpFUHFhblE4Vy1INUl6NnhQRVBNRmZ2SDA3YW43T2FSeHBtSS03bzJwdWtHMFhxWUtBNm1jZlRCR3BqYXk0NFhheWVPT01BQzJUbTdBWmE5TEpn?oc=5",
+      "fuente": "Infobae",
       "categoria": "Educación",
-      "fecha": "2026-12-12T19:24:40+00:00",
+      "fecha": "2026-12-13T23:25:00+00:00",
       "resumen": "",
-      "id": "6d27487494e63918"
+      "id": "ef95963a15e42390"
     },
     {
-      "titulo": "Alianza Educativa celebró la graduación de 812 bachilleres de sus 11 colegios públicos en Bogotá",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBVQXdzQTFZbFd6Mmx2WnlWNF9hNnoyVVRQTmYwUkhXR21tU0NxMlZoNWdVUGYybkNneUFj?oc=5",
-      "fuente": "Howl.Link",
+      "titulo": "MinEducación pone bajo vigilancia especial a la Universidad de Córdoba por posibles irregularidades",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZDQ0bVl1SXZKVzlVUGtGSkxJNWxjSGU5ZGJwcnRVYTJvckJXMzc5SzZmV1pqWFBLWXZOeEF6RDBROFVjR0t2Vk9SZGRJTWxZcURCc2ZERGRVTVVCU01LM1FwaGVKV1FqZXd0Um40SG9pU0Zyck5EbGVDRmxTVk8zTU92VzBGX3lKbTlXWWVNOXFpWUYwUnR4cDB5RnNjRERsZWplYzd3SWRtbTd6UWVwUEVkd3JPVmcxRkVGLWt0N1dWYkRwNDNjdGxwY3EwTnh5SUI1TWlmcw?oc=5",
+      "fuente": "Diario La Libertad",
       "categoria": "Educación",
-      "fecha": "2026-12-12T18:54:38+00:00",
+      "fecha": "2026-12-13T22:46:32+00:00",
       "resumen": "",
-      "id": "950b5f60c7d466b1"
+      "id": "e1e00289b9365d88"
     },
     {
-      "titulo": "¿Comprar casa saldría más barato? Tecnología reduciría gastos y tiempos de construcción en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM1IyNU9UbWRIOHFjb0F0UlJSMEN1Zm1xY2M2MmFYVlF6aWlXSUJPTzRHb1dsVGNLMWZwTGlUVm0wVHdxZy1MWHN0MUtwS3BVczl3eTZMU3dDZXRYS3l3TTFLQk0xczVtenpkbVlIYXZ4NmdIVVVWaEJIeUQ3Ul81WVBncEpkQUhxcGdkV1pfSjVyMk9FY1otelZrM3RvWU53ZEZZTzFHd3RkTklvU2Zka2RVdndKSDBiMWdxcUtkNFhYN2pUTzZLR1EwVXRvOTJndnJUY08tTWl4Q1Yw0gHcAUFVX3lxTE0zUjI1T1RtZEg4cWNvQXRSUlIwQ3VmbXFjYzYyYVhWUXppaVdJQk9PNEdvV2xUY0sxZnBMaVRWbTBUd3FnLUxYc3QxS3BLcFVzOXd5NkxTd0NldFhLeXdNMUtCTTFzNW16emRtWUhhdng2Z0hVVVZoQkh5RDdSXzVZUGdwSmRBSHFwZ2RXWl9KNXIyT0VjWi16VmszdG9ZTndkRllPMUd3dGROSW9TZmRrZFV2d0pIMGIxZ3FxS2Q0WFg3alRPNktHUTBVdG85Mmd2clRjTy1NaXhDVjA?oc=5",
+      "titulo": "De la Espriella le pone lupa a famosa universidad en Colombia por presunto problema de plata",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1Y5OEpvdDhvNVdXSmZqbVl6eDJpNm5rbDVCa0dQZFZZMTBlVjVDMUhTOG8xaDRrc2JMdWZ0STFoTzE5cmZyeXVLaktRY2VPSTB6dDl0Vm1lNVVYNnF2LUd5VURlOTN5QXRERlFCQlJZSzAxbjM4R2JBLUlTOGtTb09VN0xfVEo1dDRiSmhpN25JalVS?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Educación",
+      "fecha": "2026-12-13T22:34:03+00:00",
+      "resumen": "",
+      "id": "ba94855d7c74e7b7"
+    },
+    {
+      "titulo": "La relación entre el sector minero y el desarrollo de tecnología: 13 de diciembre de 2026 - Blu 4.0",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN2VacHFUMlB6QlUzZHhueEFkc0JPNTVHRzZnS3dXNjhhd2twRnNMbHJ5OUJaZnBkbktOQXRFcXZxbWNfeDdlVms2ZnZsak5qVkt6NmhyWXFucnJwcWN0VlNJRklhRWFvY2pTNFItV2hFZUtwODlPVjlPbUpCZUNmd3FwNlMwNVBkb1AtbmYtS2QzbDhhU1FfdTdwZTVlS2pROXJ1UHZfOHJPV0c1N1JnSGtseloza1NrLVQ1MnBVQkRlU05uY3JqLS1DR20zdG_SAdwBQVVfeXFMUGVrVUxaY3F0YmxPaWJ4NzdNd3gtWDh2SVBHbTg0Y1ZfZFY0eEs0WGVTQUVtNHJfUVFyY1NHV1haNW5yaTRGYXhGZURCaUR5RE1LLUlQRFZhakpwa0l2R3M5WnhQQk5USy16NVAyQnFJOGlsT21uUnAwb2ZSUzFFdHhBN0lsdEpIUlE0bUNHUDFqaEVicE42VFlUREl5d1pxUjE1VXdVbmh3S2NJQklyYnZ6TG5DNDYzSl9Xdkx6c0RWRWpkdmJIM0tUWGU1cUYzX0xFZUlZLXVYSjh3SQ?oc=5",
       "fuente": "Blu Radio",
       "categoria": "Tecnología",
-      "fecha": "2026-12-12T18:18:05+00:00",
+      "fecha": "2026-12-13T20:22:51+00:00",
       "resumen": "",
-      "id": "017238cda48959f6"
-    },
-    {
-      "titulo": "MinEducación fortalece el trámite de convalidación de títulos obtenidos en el exterior y emite más de 8.700 actos administrativos desde el inicio del Gobierno",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxORzU5cGlTSFdWN1VqUnhuenc3d0VKbk9ya0R5MGx1MVlza3ZkUkg5dWtWZmJWaHVTV0MydkxuYXBBZ2ZBNzN6SHlsdzlKQmt2SlRCeDNTdkhKRk00ZE5DVWR4a0dDRWlOMHdialR0d1lLVGZQeDJkV0ZpdjRQUTBPQk9GVS03RTJwMHQ3WkFyYWpfRk9ER1pPYUR3RmtxQThTVHYxeFZkR01iZ0xDZVlFSnFfSkJOOGp0elpsRk14Rnk5VTdzMGVTQlVNcmNMUmhSQ0dsd3VpSVlfbVFPZS1oazlhM2hMbVYwSlZaWTRPajFUdllmaTNNTzFldGZSZ25jYWo5UnVQMWlUUFAwTm91b1lDc2NUS2tXTmJBYXBnbE5rakg0SUxQeHd3aHBVR1JHalRWYUI2RUtKcjVYRmNfSWxMbzkyTW1ycG1Z?oc=5",
-      "fuente": "Ministerio de Educación Nacional",
-      "categoria": "Educación",
-      "fecha": "2026-12-12T18:11:38+00:00",
-      "resumen": "",
-      "id": "75448f5de32245fa"
-    },
-    {
-      "titulo": "HM Hospitales avisa de una filtración: DNI, teléfono y datos de la historia clínica de pacientes, expuestos en internet",
-      "url": "https://www.xataka.com/seguridad/hm-hospitales-avisa-filtracion-dni-telefono-datos-historia-clinica-pacientes-expuestos-internet",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-12T18:02:02+00:00",
-      "resumen": "HM Hospitales, uno de los grandes grupos hospitalarios de la sanidad privada en España, ha reconocido que se han publicado en internet datos personales y médicos de sus pacientes. El grupo afirma que supo del incidente de seguridad el 4 de diciembre, sin embargo ha sido una seman",
-      "id": "d06b6bc049da0242"
-    },
-    {
-      "titulo": "CRM en salud: cómo la tecnología transforma el sector en Col",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXM4X2Yya3UzdzR1RmdlR08wNHdZbHh5WmtwcVczWWpqdW5XUlIyVnJQVTl5YldQbDRfdUxkQTR6Ul8xV0tqOEROSlJ6VGxtLVRVcFh5RThnSE52UWViMm9WVDBrbEttWDJuSFBRRkY0WERiUjVDVW56cy1uWEVSWGRlOUhLYTJIVEYyWkN6NzBXeUNablZzUVRoMzdjMVR6Unc?oc=5",
-      "fuente": "diariodelsur.com.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T17:34:45+00:00",
-      "resumen": "",
-      "id": "0ecdc6bf9944c33f"
-    },
-    {
-      "titulo": "ENTREVISTA | “Colombia está liderando la adopción de IA en Latinoamérica”: Luis Caro, de AWS",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaFowc2ROc0pEMEQ5SzNkRGVGNFBHVHVzLWJWcnk0dzNDZHhObGljSGhLdS1RY0lNUkpYaUZGT1A4SEtnS05XWmhpUnR0SzFZX29hM3FTRHFqbjE4QV9ZUUcwMV9yNElQOFBudnlZMmRYbWRtWmd4N1UtRjRKVC1DQlgxNTAybUlnR1JZX0lTWXItVnNtWldSWnJWTGVOc1VZcm1sMjMweksyZENkeG5lbWZKaHF3Vm1C?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T16:55:51+00:00",
-      "resumen": "",
-      "id": "dfd5c81b21a22276"
-    },
-    {
-      "titulo": "Startup colombiana llegó a la final mundial de innovación de KPMG tras competir con más de 1.300 empresas",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2RUbk5mV0w1R21UbTNLTE5PRnFmTmUzUVVmdHNPSlNrR1FrVzJySEVNeUZ3ZWVtcjJmNEJ5VkNUUkJhRnl4WmVRdjhKLU5RRGlselJZUmFSTWdaQnptZXptUkNKV3VDSWx6Yjktdnpmc3J0eDI2RWtIUkFISGhsLXAyQzZtNlhkZDNlX3dnaXQyZ0ZzS3I3cGhVMVJzRTFSUldIRmdIbjFFRDRIVDZ2OU1heW9jZ1ExYUZGcF9RZ2xpNDVreEZ0bFB3QzA4UG1vZUhWaTRNTGxiOV9ELVIzaEN0bFEycWp60gHuAUFVX3lxTFBrcTdfWnc5SjNleW1WOUJDTmtmZmYzSmoxczdNWS1Zc1FGNGVhRXBzWEdvMmxDOGh0X1NEVEd6cGFwbUd6aGVjb1hGWmJidTNNNEhEX09wRTc0aUh2aTJ0TmpRX1F2RXN0QlJTWXdHY0ZtRjBaYkxkQlRteVVMamhmQjhsSVctVFVxU1p3SlQxZ1M5dmgwbUZJOUhfRmhkZ1pPRkxUeTBCaWNzTWFkaThwMS1HczVJbE5XTWlhcnhSaGlFbnlaNUhSR2k2RjVvYU1UQUNfRzYyczYyRVdpT0tnNkxYb05uTkFDQTVoVFE?oc=5",
-      "fuente": "Portafolio.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T16:44:10+00:00",
-      "resumen": "",
-      "id": "6ae4dce4eb79b30c"
-    },
-    {
-      "titulo": "Hay un país que posee tantas armas que su ejército no cabe dentro de su propio territorio: el entrenamiento se realiza en el extranjero",
-      "url": "https://www.xataka.com/magnet/hay-pais-que-posee-tantas-armas-que-su-ejercito-no-dentro-su-propio-territorio-entrenamiento-se-realiza-extranjero",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T16:01:20+00:00",
-      "resumen": "Tener un ejército moderno requiere dinero, tecnología y personal. Sin embargo, hay un país del sudeste asiático que lleva décadas lidiando con un problema mucho más elemental: la falta de espacio . Singapur ha encontrado la solución a miles de kilómetros de sus fronteras. Un ejér",
-      "id": "63c85195d48ab49a"
-    },
-    {
-      "titulo": "La IA gana usuarios en Colombia, pero pocos la utilizan a diario para trabajar",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjZHenRCcG1KTFd4SVhlTDRVSjVzRFVjQ3ZuNlV2a1VqaGpzWEVFZGQ0UXlPYV9wNHBPX29nX1VPdGhjZDRuQmhCS1dLQUtzV3dvZXYzUFFCUjIzZ0gwRnlmX3ZfeW1Ob2NkS3M0UmxvM09sZVBZU3JkZWVDMXJNdUV4R2hFMG1jbXBiRkpXbk1zd0R6ZVJaMkFxVkJoVHpaNG1QVTFiazlVQWpDZjlPV25n?oc=5",
-      "fuente": "Mi Punto de Vista",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-12T15:00:04+00:00",
-      "resumen": "",
-      "id": "53d8c0f058ba0b0b"
+      "id": "c8f283528b20244e"
     },
     {
       "titulo": "Ministerio de Educación impone multas por más de $787 millones a la Fundación San José",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDR0UjNnWW1yd2xldjZmZzl2THdJV013ZU93Z3EyNGRaOTZvMmY2UlNWczdCOTkzbXpwcHcyd0piMEl3V2hIYTF3a0dEa2lhektQZ0JwSmp6RUhmUjlWMmhJVUlBdGk3MndiR2ZrN1diQXJhaW9Ick9ZN1RYMGRHRWQ4SmZBVGpScTFrNnkxekV5c2hYMVRUcm4tc1ZubGlpT1BHYWEtSlhOQzhVMmc?oc=5",
       "fuente": "LaVibrante.Com",
       "categoria": "Educación",
-      "fecha": "2026-12-12T13:20:02+00:00",
+      "fecha": "2026-12-13T20:21:57+00:00",
       "resumen": "",
       "id": "53735ac01cc71128"
     },
     {
-      "titulo": "Colombia tendrá una millonaria expansión de data centers hasta 2030",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1lDXzlJRTdOZ21nWjVnYmZTaEZnc1dYWktnaTRudUxXY1ItbVFFcGkxQ1VZZVNmd2pyMnM1bEMxa1ZPYnVBY0JlaEZuSU5fd1M3V1YtWFpYQ1ZKTzNwZ1hUVDhQMHNRSDM5WHNqYWl6R2g5ei12UVljeGx3VHNjem05QVZuNUhlSmRnU3l6dGhLUEpBbndpYlBHUEJLZWs?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-12T12:26:39+00:00",
-      "resumen": "",
-      "id": "f67ed36663c78a79"
-    },
-    {
-      "titulo": "Reportaje | Académico USM presenta en Colombia innovadora plataforma de planificación de proyectos para la construcción",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUndmNlhqSGRDNnJRREhWOUdfQ21zRDFrWVh1bk1NYjI2NkphcTJOR19vVFh4ay1oaUNxalkwaXo4UGlNTmJFVUFRMmNhOEZXSnlYMkFIQVFuOTQ2MGJJeFRGb0VtQmFJdVlVMjhiVDg1cUtfQVlJa01TQlFwbXhjX3VyTGdxSmZtTFVhYlQ0OG45Sks2WnFTOVl6cjdLYWpmOHdkVHUxNmlHNU1VWUpCc3FUN3JXSXVNMG1tS2ZVTERQam5Ea3ZPa0tvUEFBeHU3YmJVTmRzOXI?oc=5",
-      "fuente": "Portal Educa",
+      "titulo": "La educación prostituida",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RelF6VGdYSHhjSHpuT0x6dExPb0ZKb0dBQ2hHSFIyV1lsVk03dmFVQ1VZV3IyRzZ1X3B5aG40dVJxbW9ZRmhVRnRSUDBfS3pIZnNIUkp1dGg?oc=5",
+      "fuente": "juanpaz.net",
       "categoria": "Educación",
-      "fecha": "2026-12-12T03:42:44+00:00",
+      "fecha": "2026-12-13T20:05:44+00:00",
       "resumen": "",
-      "id": "7187eaf2d80ededa"
+      "id": "40b93d6396f292c8"
     },
     {
-      "titulo": "Ministerio de Educación anuncia $10 millones para recuperar colegios afectados en Cauca",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1U3bGprX3FQRXk5YUtlR2VfRTJUczItUWNBTUFyU0xOY2puaW5MTF9qSEE3U3lfbFR2NnJBQjdNNml6am96TVM2SnQxN0o0XzlMYnp2MFJCM2FKNlh1R1cyQ0xrX2ZCLUVZUzRYOGM1eVktRkZLenVPUXJjNXh0RDB4a09yejdJRWtmcFh6Tm1zUVgtVVEtbF9hcGpXZnpDVzVZTEJ2ZXo0Y3oxRFJ4UFZ2NFA1YUJBRjA2RnYzYw?oc=5",
+      "titulo": "La tecnología gana terreno en el comercio mundial: ¿dónde queda Colombia?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVpaMGVHWmxoZ1NLQUlsOElaWGwtNDRPTUdEU3RRSndfZzlBTXRPRUNFU2k1bmUxc0NiWE5CWVZGN250cVRWcXdOclhDOTdtZHJJeko1ajBFb0UtWVM5VWRNeHFVQ1V6dkZYSFFSWnFlUmNkZmllOVBiQkk5b0hoSXdkV0M4am1FQU9YU2kwN1ZDQ2UtQmc3VkdMT0FUaU9PWHRMcDBQaTlZbVVaanl3TFJyZEVlcndiWkVJXw?oc=5",
+      "fuente": "Forbes Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T20:00:09+00:00",
+      "resumen": "",
+      "id": "5411eec32f49c344"
+    },
+    {
+      "titulo": "Músicos a la universidad: La Fundación Cocha Molina y UNAD f",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkkyWlF6SFFLT2psZDNQa1cwMDZsc3NwaFRCV2lZbG5aYXZpUWpaWExxWEI1YnFhSVhqckUwQVF2VG02S1doSWJzV3cwZnQ0V0NDd182eVNad3NDaHZXRW92MXpWSV84bk00MmZfZDloZ3dtN2ZvWFZZZ2xSdDFJRjZGM2VETFdIVWp5cTNFNDM2QXR0U3VGa29mVjl1UXZsbFM2dEcwQzJKYjJ4SmN1bUxDX1Zkekk?oc=5",
+      "fuente": "Diario del Cauca",
+      "categoria": "Educación",
+      "fecha": "2026-12-13T19:56:09+00:00",
+      "resumen": "",
+      "id": "13c289d9fedac6df"
+    },
+    {
+      "titulo": "Alcaldía de Bogotá abre convocatoria para 500 cupos en formación digital e inteligencia artificial a través de la Agencia Atenea",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQajA5VlVvN3VobjV4UkhOTUNJQS1uNEpUVXBLTktCcTBPbzg5SjlSbm5rWkF3OWo4WnIwM3hkOG1lSGdjTXZTa2FFUkctcWN4WHl6SlNla19hUzEyWDJtVndKTkJkZGk0Q1ExeWJuUzVxTkZnSWNreW9IODBKdzBPelRpWWpWNlpOWXdEMTRNZ3JVSDB4QjdmR0NZSVllQnktZm83TEVFdjZIVzZVaGE2azFiWmFPZTh1TmtOWDBmN1JVclFZYzBZYXI5Vk5tNWRXal9KNTNpUVbSAd4BQVVfeXFMUElrakVqdmhVOTVPLTlTRDJRQmFUaF9XbnQxMHRNdUVhLTZkLXlQczNfN3dNY1BqeW1fRlp3aHlGRllNYVpVanQtYmJoYlZtdWl6T09iT1VCU2ZVazlTVEw5dGNoX0ppdGJNREJHUnBqVXgzLUJIRGc0UXBLY2Nvd1VNZ3haZEU5Y1BwLUdNSF9yd2M5bTE0MGY1ekJLYVN2SWhDOUxsMXNleE1STmRfWF9sOVpEVXJfbTFvYWVRb2hrN1hrbEgzeHRqT2lGWjA0akxDcDFBMXJ2a3pid2d3?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T17:06:26+00:00",
+      "resumen": "",
+      "id": "726f36cd7f3deee9"
+    },
+    {
+      "titulo": "Startups de Bogotá captaron USD 349 millones en el primer semestre de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSm1fT2lxUDdkd2JVWWpXNDNxWXFlbWtJUUdpN2VySG5HZV9JSmFOYzV1dkZ5SW9IRmhXRVUtM3EyVHd3Tmw5Q3g5aDRWMUgxN3ZxMmFaZ2ZheW1kdmtMejZGSnVJQ2FFNnFkQmxsckVfSko1YkoxQURxdFZORnZ1TGVxc0ZWUG9CQ1ROMWhzM1dzNWtuS1czWnVuUzQyalpWS3RWcXJEQ1hvLUdEWEQtUWhOcw?oc=5",
+      "fuente": "Bogota.gov.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T16:48:07+00:00",
+      "resumen": "",
+      "id": "8275b20f1789546a"
+    },
+    {
+      "titulo": "Inteligencia artificial pronosticó al campeón del fpc",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZVXYwZnJIRjNTVmhkTFNYek5YcDlXTHI4NWNYTzNnT29Hb2NhWHRrQi1ScUt2Wi1ic1piQW1pSGF6OXZZa0hjbGR3elNyQ0JqMm81a2JlSkxZS1l2OFRDS0piZUkzaEp5NTVqMjZwYkh5ZXZSREhicG0yUQ?oc=5",
+      "fuente": "Telemedellín",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T16:45:17+00:00",
+      "resumen": "",
+      "id": "47e1602b44382465"
+    },
+    {
+      "titulo": "Tecnología háptica avanzada y audio 3D",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWlBUnhIV1hHQzRKcVVhZS1rZW0xRVJ0QXJhUmFKcXpGb1BRRGxIYkpNTWctekI4bWw5NzJRMVFZT3ZMcXRSeUdaeFRmTnk4MDU4ZV9ET01WTklkWVlzLUJjYmlKQmJqT1VtQXZpMUdKaERlajdJVmwwRENDaW95d0pXR3U3UQ?oc=5",
       "fuente": "Diario del Sur",
-      "categoria": "Educación",
-      "fecha": "2026-12-12T01:12:22+00:00",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T16:26:37+00:00",
       "resumen": "",
-      "id": "124d0a4954a3f8cb"
+      "id": "7fc7abd8f9ff1d2f"
+    },
+    {
+      "titulo": "\"Es un mito que la gente esté dejando de buscar\": Google responde al auge de ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzBtSm4zOUtnUWp1cWNMZ2lNYnJ4ME1MZk43T1BMX3ZURTRQY0JaN1Z4OGJ5YS1WM3JweWQySnhWSWptc0ZMT215Z2JMV3o3VWh2R1pXV0pSanBMd1cwd0h1UWQxTlRvcWp2WFFwd2lURjNqbEZRT0YtUGprTmRrcDFPSzFkS1llR2huc1Z6SVMwNlh5RXhIZnZza2MyQkJh0gGgAUFVX3lxTE1Ra0l3RzFCaG5kTWVTUXh4Wmg4bTdKYWRaQTA4elNEaGtZLUphN1hIMF9PQi0xMGhBQnVvR1BCTF8xSnYxanZmdWRiNGF4akU3ZjZuNHVDNTJ2Qk9lQVppWGNrU1hSdGNVa1BGdzl2UTZGLWNPS0o1azYxRXFmdnlfVXpDZlBlREV5R3dDeXlFSEFiQ0JaRnlreWktandhQXc?oc=5",
+      "fuente": "La FM",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T16:22:03+00:00",
+      "resumen": "",
+      "id": "55d50322ee5c933b"
+    },
+    {
+      "titulo": "Gemínidas 2026: cuándo y cómo ver la lluvia de meteoros en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWU9Ob05jLW5JRkt4dEFBaTVoTTBXN0ExYkdqM1BObE83LWVjMVp6U2phT1ZRbjV4ckd6ZnlZSEdrSnpWd0QzaVphUUg4WWU0OGVYTVFSenZLcXNCdG91SFBTalRsSWlBYWlfSkFhZkpnMUFOb3llWE1odGwwU2JiSXljQUtrNHRqSXN0V0hXYlZMQW9GMnBLZlFOMm82andQUUV3NTFQemZKejg2Z3UwanRIcHNrdFdtWmlpT1ZwdE9wZlhwZ3c?oc=5",
+      "fuente": "RTVC Noticias",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T16:15:36+00:00",
+      "resumen": "",
+      "id": "324d26be93964e08"
+    },
+    {
+      "titulo": "Cloud Gaming y la eliminación del hardware costoso",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJTUXI2bk9xd2YzeWJuU3FheHlPVUdYUFdSY2RvVHlvTk82bjR0MFc0THNVOW02cGNCRm00WmxWVXdDTzJjX2M2c2dSVEl4Uk40U2htTlNxVGtKQWdIZncwUWVtVjJwdmdmLXVQQUJiZHI0Y3FXNFRma240Y3lWY0JiV185MWhEUnlPTGc1TQ?oc=5",
+      "fuente": "Diario del Sur",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-13T16:14:46+00:00",
+      "resumen": "",
+      "id": "87ac993ff735ea90"
     }
   ]
 }
