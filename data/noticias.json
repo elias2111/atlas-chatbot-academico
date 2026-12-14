@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13T21:18:56-05:00",
+  "actualizado": "2026-12-14T02:37:49-05:00",
   "ventana_horas": 48,
   "total": 17,
   "categorias": [
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 52
+      "items": 54
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 50
+      "items": 49
     },
     {
       "fuente": "Google Noticias",
@@ -46,6 +46,42 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Francia desconecta de urgencia los sistemas informáticos del Tesoro tras sufrir un ciberataque",
+      "url": "https://www.xataka.com/seguridad/francia-apaga-sistemas-informaticos-tesoro-ciberataque",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T06:55:00+00:00",
+      "resumen": "Menudas semanas negras está teniendo Francia en materia de ciberseguridad: el Ministerio de Economía y Finanzas ha confirmado que la Dirección General del Tesoro ha sido objeto de un acceso no autorizado en la noche del 9 al 10 de diciembre, valiéndose de un fallo grave y recient",
+      "id": "cde6c851d32038e9"
+    },
+    {
+      "titulo": "Bogotá capta US$349M: 88% del capital startup del país",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmN2dXhQdVZqOWVvSGRlQmJEc3lyS1lLVVEzdjdnUV9IZDhZeHZ1Z1FRYmx6YmJDU2FoUUx3cWZXTENONjhxeVZtWkhEMmwweWhCOGFNdjFKWnNDU20tcTdqRkVwejJIY19yTTBjOG95SWhWR1hPaFdsUzRTNUVjU2toTGdLVVpQNVE?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T05:36:40+00:00",
+      "resumen": "",
+      "id": "adf789cb38c1f72d"
+    },
+    {
+      "titulo": "IA en Colombia: disminuye el temor a perder el trabajo, pero crece la preocupación por las vacantes",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2twM2xDSTFZck41Z0Q4dm5oSk5WRlF0aU05Q1h5ZDJiRjVnQlRmUE9IU0JiY0oybTl1VHRQWGRjWU03V2tObzFTYUZMWlBJeXZWNFVVUTZLRFFGd0dRY3hmQkUzR2hNZXROLUJ4U2ZqMTNFenN0V2lITEV6bms2Q1ROU3A1b19OSW1TTGs1T2lyVmlpLVVJd08wSGx4bXhBbzE2OGpSYkR1cVN2YjZCWUk4WEVCeEFHNlJWckxLU010Mmc?oc=5",
+      "fuente": "El Nuevo Siglo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T05:34:16+00:00",
+      "resumen": "",
+      "id": "db7b2bcb18b582bf"
+    },
+    {
+      "titulo": "La IA predice si Santa Fe remontará a Bucaramanga y será campeón de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1FqV1VHNkRqSWVDUnRYdTBBVjdhZF9lMlNPMVFuTEJEUTZlYnBKamMwRFowVjM5cmR6SHRlUWFSUWNmSjFpLWtHa3cwVU9kR2dLRHNwWWpKUWdWemgwb3pIU2RzNUM1cE1fQUpjR0R5VVZLRUxDX1BsVTlma2NQNUp3RUw5YmMtd01JWFd0ZzRvMnhCNTZFQS1pMjBoTUdYNHV0OFNuWGRLY0IzRUlCWEZtZXg2VENXMmVoRHkzMGFXRzBOVDRHT1N3?oc=5",
+      "fuente": "El Futbolero Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T02:30:17+00:00",
+      "resumen": "",
+      "id": "103d0d006e75b33e"
+    },
     {
       "titulo": "Barranquilla otorga 60 nuevas becas universitarias con financiación del 100 % - Emisora Atlántico",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGE5Z25CUjh5cXVydUY2ckJYbmdPcjFzUzNheVM2cjItUlF6d1JsZlU0NUhPYzJZRmtTSTRONGVhd2JhOWdRRURwSDllUERHNzdoYkF3TDdtcWpaRHVpTGN3MlNSVFBqUUZNSEl6LUxzOXFCblVyX1RCWDFXaTJQZHZRbnNBZWJsWEdKdjh4UUV6cUxONE9fcjNlVUJHeUdEVXVBX01CYldfb3dHM0I2RERHNi3SAbwBQVVfeXFMTkZzNHRiQkRMcTFRU2o4c3pKVm0tbUt0WjJnUEtpdndGVTd5LWFqRDlvb0VPSnNqM2xMc01rLWduM1lHZ0tPdDBQU2EyZkpPSlNfa2t1c3JVUVJ1NW1UODdHeXEtTFR2N3N1ekFTRTNFbFNwa2dWYVFDT2hBOFVLU1ItMV9rbXdvT084bmh2dUhGckFvRG12cWZENjNfMWxFTUdGa2FaNnFLWkNaX3U0RHFiYzc2NWxPbjgxQnI?oc=5",
@@ -84,12 +120,30 @@
     },
     {
       "titulo": "De la Espriella le pone lupa a famosa universidad en Colombia por presunto problema de plata",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1Y5OEpvdDhvNVdXSmZqbVl6eDJpNm5rbDVCa0dQZFZZMTBlVjVDMUhTOG8xaDRrc2JMdWZ0STFoTzE5cmZyeXVLaktRY2VPSTB6dDl0Vm1lNVVYNnF2LUd5VURlOTN5QXRERlFCQlJZSzAxbjM4R2JBLUlTOGtTb09VN0xfVEo1dDRiSmhpN25JalVS?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1Y5OEpvdDhvNVdXSmZqbVl6eDJpNm5rbDVCa0dQZFZZMTBlVjVDMUhTOG8xaDRrc2JMdWZ0STFoTzE5cmZyeXVLaktRY2VPSTB6dDl0Vm1lNVVYNnF2LUd5VURlOTN5QXRERlFCQlJZSzAxbjM4R2JBLUlTOGtTb09VN0xfVEo1dDRiSmhpN25JalVS0gGaAUFVX3lxTE5MazFCT0E4eW1NNmpLWjI4UEZJZkZKUW5RNXF4US1YNmRONE50RXp1TnBacU9fclU0dmU1c2QwbFUyekxvME9jYkpXVXdlTkRZVmdYUG9fWHBnaVREYXl2VVZTb1JnVm5EN1A2dkxRMzBWdW0yRWxkVFUyMlNacUlxTkZtTFNhSGdSRVQxeG5yOXBYOElITnhxX3c?oc=5",
       "fuente": "Pulzo",
       "categoria": "Educación",
       "fecha": "2026-12-13T22:34:03+00:00",
       "resumen": "",
-      "id": "ba94855d7c74e7b7"
+      "id": "2fc6ed7f893ab63b"
+    },
+    {
+      "titulo": "Cirugías a distancia: la tecnología que transforma el futuro de la medicina",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlluNDR5N3lKWEpQOGkzWVlxMTl3TDYxMEptQWoxaUQzQ2hZYktFTEthVHE2TFlvTGFMeG1XQ2FUbTdST1dqX1I5WE9WTU5oTnM1d1BEUmhuTDgtTWJTSTY3b2k3X0JISXlhSEJKaUVUX0JqQjIwQXNIZTkyQTRvWFlVdjgtc2taS3l5S0p6ZWVSNXQ5SzdwVWE1aVowRFFrby0xcG55eWJWVk1ERzhJ?oc=5",
+      "fuente": "Diario del Sur",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T20:58:20+00:00",
+      "resumen": "",
+      "id": "6988009cd9e5fb37"
+    },
+    {
+      "titulo": "Lentes inteligentes: tecnología, conectividad e innovación en gafas digitales",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0RkcmFiM05sd0tRREEyckNfNGRTUzJvNnAweGR3dTBNNG5sV0M4Mmt3RmxmdkJOSTlFTFo0MklRSTZzZDdzNEFuUVZmeGNIZGZmTEdNTDVKVUd0WW9EZEpaT25DRi1KMzhCbHJkaE1SVC1RZmJXaGF3N2s3X3U1RVhMeEhtVFlhU0N5MnVvSEZsRUlsWE1Ma3MwNVZjeEx0emVZdS1JRm1iSTA1aDJfZw?oc=5",
+      "fuente": "Diario del Sur",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-13T20:49:21+00:00",
+      "resumen": "",
+      "id": "7b127f41b804d763"
     },
     {
       "titulo": "La relación entre el sector minero y el desarrollo de tecnología: 13 de diciembre de 2026 - Blu 4.0",
@@ -128,67 +182,13 @@
       "id": "5411eec32f49c344"
     },
     {
-      "titulo": "Músicos a la universidad: La Fundación Cocha Molina y UNAD f",
+      "titulo": "Músicos a la universidad: La Fundación Cocha Molina y UNAD firman convenio",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkkyWlF6SFFLT2psZDNQa1cwMDZsc3NwaFRCV2lZbG5aYXZpUWpaWExxWEI1YnFhSVhqckUwQVF2VG02S1doSWJzV3cwZnQ0V0NDd182eVNad3NDaHZXRW92MXpWSV84bk00MmZfZDloZ3dtN2ZvWFZZZ2xSdDFJRjZGM2VETFdIVWp5cTNFNDM2QXR0U3VGa29mVjl1UXZsbFM2dEcwQzJKYjJ4SmN1bUxDX1Zkekk?oc=5",
       "fuente": "Diario del Cauca",
       "categoria": "Educación",
       "fecha": "2026-12-13T19:56:09+00:00",
       "resumen": "",
       "id": "13c289d9fedac6df"
-    },
-    {
-      "titulo": "Alcaldía de Bogotá abre convocatoria para 500 cupos en formación digital e inteligencia artificial a través de la Agencia Atenea",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQajA5VlVvN3VobjV4UkhOTUNJQS1uNEpUVXBLTktCcTBPbzg5SjlSbm5rWkF3OWo4WnIwM3hkOG1lSGdjTXZTa2FFUkctcWN4WHl6SlNla19hUzEyWDJtVndKTkJkZGk0Q1ExeWJuUzVxTkZnSWNreW9IODBKdzBPelRpWWpWNlpOWXdEMTRNZ3JVSDB4QjdmR0NZSVllQnktZm83TEVFdjZIVzZVaGE2azFiWmFPZTh1TmtOWDBmN1JVclFZYzBZYXI5Vk5tNWRXal9KNTNpUVbSAd4BQVVfeXFMUElrakVqdmhVOTVPLTlTRDJRQmFUaF9XbnQxMHRNdUVhLTZkLXlQczNfN3dNY1BqeW1fRlp3aHlGRllNYVpVanQtYmJoYlZtdWl6T09iT1VCU2ZVazlTVEw5dGNoX0ppdGJNREJHUnBqVXgzLUJIRGc0UXBLY2Nvd1VNZ3haZEU5Y1BwLUdNSF9yd2M5bTE0MGY1ekJLYVN2SWhDOUxsMXNleE1STmRfWF9sOVpEVXJfbTFvYWVRb2hrN1hrbEgzeHRqT2lGWjA0akxDcDFBMXJ2a3pid2d3?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T17:06:26+00:00",
-      "resumen": "",
-      "id": "726f36cd7f3deee9"
-    },
-    {
-      "titulo": "Startups de Bogotá captaron USD 349 millones en el primer semestre de 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSm1fT2lxUDdkd2JVWWpXNDNxWXFlbWtJUUdpN2VySG5HZV9JSmFOYzV1dkZ5SW9IRmhXRVUtM3EyVHd3Tmw5Q3g5aDRWMUgxN3ZxMmFaZ2ZheW1kdmtMejZGSnVJQ2FFNnFkQmxsckVfSko1YkoxQURxdFZORnZ1TGVxc0ZWUG9CQ1ROMWhzM1dzNWtuS1czWnVuUzQyalpWS3RWcXJEQ1hvLUdEWEQtUWhOcw?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T16:48:07+00:00",
-      "resumen": "",
-      "id": "8275b20f1789546a"
-    },
-    {
-      "titulo": "Inteligencia artificial pronosticó al campeón del fpc",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZVXYwZnJIRjNTVmhkTFNYek5YcDlXTHI4NWNYTzNnT29Hb2NhWHRrQi1ScUt2Wi1ic1piQW1pSGF6OXZZa0hjbGR3elNyQ0JqMm81a2JlSkxZS1l2OFRDS0piZUkzaEp5NTVqMjZwYkh5ZXZSREhicG0yUQ?oc=5",
-      "fuente": "Telemedellín",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T16:45:17+00:00",
-      "resumen": "",
-      "id": "47e1602b44382465"
-    },
-    {
-      "titulo": "Tecnología háptica avanzada y audio 3D",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWlBUnhIV1hHQzRKcVVhZS1rZW0xRVJ0QXJhUmFKcXpGb1BRRGxIYkpNTWctekI4bWw5NzJRMVFZT3ZMcXRSeUdaeFRmTnk4MDU4ZV9ET01WTklkWVlzLUJjYmlKQmJqT1VtQXZpMUdKaERlajdJVmwwRENDaW95d0pXR3U3UQ?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T16:26:37+00:00",
-      "resumen": "",
-      "id": "7fc7abd8f9ff1d2f"
-    },
-    {
-      "titulo": "\"Es un mito que la gente esté dejando de buscar\": Google responde al auge de ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdzBtSm4zOUtnUWp1cWNMZ2lNYnJ4ME1MZk43T1BMX3ZURTRQY0JaN1Z4OGJ5YS1WM3JweWQySnhWSWptc0ZMT215Z2JMV3o3VWh2R1pXV0pSanBMd1cwd0h1UWQxTlRvcWp2WFFwd2lURjNqbEZRT0YtUGprTmRrcDFPSzFkS1llR2huc1Z6SVMwNlh5RXhIZnZza2MyQkJh0gGgAUFVX3lxTE1Ra0l3RzFCaG5kTWVTUXh4Wmg4bTdKYWRaQTA4elNEaGtZLUphN1hIMF9PQi0xMGhBQnVvR1BCTF8xSnYxanZmdWRiNGF4akU3ZjZuNHVDNTJ2Qk9lQVppWGNrU1hSdGNVa1BGdzl2UTZGLWNPS0o1azYxRXFmdnlfVXpDZlBlREV5R3dDeXlFSEFiQ0JaRnlreWktandhQXc?oc=5",
-      "fuente": "La FM",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T16:22:03+00:00",
-      "resumen": "",
-      "id": "55d50322ee5c933b"
-    },
-    {
-      "titulo": "Gemínidas 2026: cuándo y cómo ver la lluvia de meteoros en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWU9Ob05jLW5JRkt4dEFBaTVoTTBXN0ExYkdqM1BObE83LWVjMVp6U2phT1ZRbjV4ckd6ZnlZSEdrSnpWd0QzaVphUUg4WWU0OGVYTVFSenZLcXNCdG91SFBTalRsSWlBYWlfSkFhZkpnMUFOb3llWE1odGwwU2JiSXljQUtrNHRqSXN0V0hXYlZMQW9GMnBLZlFOMm82andQUUV3NTFQemZKejg2Z3UwanRIcHNrdFdtWmlpT1ZwdE9wZlhwZ3c?oc=5",
-      "fuente": "RTVC Noticias",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T16:15:36+00:00",
-      "resumen": "",
-      "id": "324d26be93964e08"
     },
     {
       "titulo": "Cloud Gaming y la eliminación del hardware costoso",
