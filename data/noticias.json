@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-14T02:37:49-05:00",
+  "actualizado": "2026-12-15T03:12:47-05:00",
   "ventana_horas": 48,
-  "total": 17,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 0
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 54
+      "items": 61
     },
     {
       "fuente": "Xataka",
@@ -36,168 +36,195 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 49
+      "items": 55
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 8
+      "items": 9
     }
   ],
   "noticias": [
     {
-      "titulo": "Francia desconecta de urgencia los sistemas informáticos del Tesoro tras sufrir un ciberataque",
-      "url": "https://www.xataka.com/seguridad/francia-apaga-sistemas-informaticos-tesoro-ciberataque",
+      "titulo": "Atlántico y Bucaramanga, referentes en la educación media en el país",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3c1LV9VdVRDdGhHSmlxcnBNNW5CdWNLb1ZfSlREbktoWkJnX0ZHcTkwaGNMN2VQN2xtVU56czd5U09CZ3lqVkxmTVJRVG8yRnFaazVTTnpKUklOOGRiT0NBMzhlYkNWZVJUa2pRWnN0b3VfYmJJZDJ1amlPOWpYTUx6VHQ1WTN4bWhDQ0VSQVQzVGxnOHc4UnhSR2ZHRVdpRFZSbVNCWkw3Zw?oc=5",
+      "fuente": "El Nuevo Siglo",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T06:35:03+00:00",
+      "resumen": "",
+      "id": "b20fb2b557b92af7"
+    },
+    {
+      "titulo": "Empresas ajustan espacios y tecnología para cumplir con cuota de inclusión laboral",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZTR1enNuY0JOcXRocWxRMnplbmFPbHBlWXhyRVE2X2NPTFJmQkpZTzRfUVVEZUtuRnZ3Z3pfTVl2VmMwSFlEZjZZdVZSbWxMQjBVTDF6Y2E4ZUFPRF9rRXBPTENMMVY5U3lIUjU0QlZsRmY1YkNLTUt0eUgtR3FleW5aU015al96RkZLY1hiTTFVbEI4TkxqaUxuWXlKaGxSREZvT25CY2ZNSl9uQjRRTFlaNEJ6OU5EM01jdmk4aWhVUUtnRW5Zbm5YVGhrSW9ER0xkaUhtNNIB1wFBVV95cUxPdl9qU29iak12WVV1RlJuYkMybGtKRDYyU0NYVVVHcHdiam10TENseGpiTXBkUnBHZVNYRVBtUS1fMGhSNTlvbzRxcktJUXJzVmJCQ1QtNWNMZUZ2R190c1l3QW5VZEVZRkpvaUhnZ1RVQVVvbjROVUZOTjVoVXR6MlF0cFhOam5Vb2xzRHpxOE9nTmhncHhLeDhxN2ZqTldpbmVEcUctQzlkQXFWdThKYkhCQ2F2LUhVRkt1U21raHd6R1Vta3BudWRNX01uNUE1RUlvY3hJRQ?oc=5",
+      "fuente": "LaRepublica.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T06:31:00+00:00",
+      "resumen": "",
+      "id": "fc375308b4bc53f0"
+    },
+    {
+      "titulo": "Abren 100 becas para programas de pregrado, maestría y doctorado en Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ25lMHJ0N3Z6UnZNN2hSbVVIT1NHSU9RSVBxQzRHUm1wU2sydW9hazRUTk5USmQ5eUhHZ3BaRktDMHJHY05fT1ktaWdmbjJGZTFNbTFYc2VtZFhUcmhLRks2OWxwTFdwbHczOWJVRFB3Q0duWGdVUlQtUDRHcHAyZWhVek1hakJPZzZJb2Zpb2R3MzBSTUR4czMzYTdrdEpXVEppbmFkeEJlZHZqN1NJb1ZsTGZQOEZkNFHSAboBQVVfeXFMT1JiTEhERmlUYmhDNUN0ZEdkZ0Yzbndoc2hlUmlEU292aEZBMEhwYnIzS1FTX21yS3BobExvVnBpSWdPeU9ROEs5UldGZmd3S3NJLXFOa1hnWkkyd1dhblJaX290QVJxU1FHaWJvckpRZkdVdlJwLWdxMHdjSlNyaHh1cTZreWdNX0VneW5GWHI4QTJqeTk4Z2tqU2tYZW55SldST0psWmdFQTFQUEFJZnBPbkt1eFRvWWx3?oc=5",
+      "fuente": "Noticias RCN",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T05:39:45+00:00",
+      "resumen": "",
+      "id": "ce0739658ff0dfa0"
+    },
+    {
+      "titulo": "Estudiantes de la USS conocieron en Colombia las realidades de mujeres migrantes",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXhfSDVPUzBSVGJJR3ZFMmxPckRWa2QtQU8xek5IX2I4U2pTLXlFbHVtYW41cWsxbHpHUEVWX2VhNzIxS0RtMnVnWm4wT1hzMkZVVS1WTi1HZ0lSOWRQX2NCYTJ6VlhhRjNYN01Oai1TS2dyZFNnRjktTk5vMlhiLTYxeHVGU1RDSW1mNmxuTGMtMGxuRG1weXVLYlJqWkpLU0l4a3M3TQ?oc=5",
+      "fuente": "Portal Educa",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T02:23:19+00:00",
+      "resumen": "",
+      "id": "e572d72bb9cc953c"
+    },
+    {
+      "titulo": "Claro empresas lanza Claro IA, plataforma de inteligencia artificial para los negocios",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oQlFTbzVVQ0hfcmhrRmxJeEY3SjkxdWhISkVoNHY3bUJKaFZWQVlyWXFaaUdOWm1mb1FqTG5NNXVJNGtLN1FYRldMSjJ1VFdjQmljc2VvWXR5SXVXdUFOTmFXSkREdw?oc=5",
+      "fuente": "360 Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T02:21:40+00:00",
+      "resumen": "",
+      "id": "2bd77ddb1ca06995"
+    },
+    {
+      "titulo": "Bogotá abrió convocatorias de fin de año para más de 1.500 cupos en formación técnica, tecnológica y cursos con inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPS1RTTjA1RHNWcllrYUlyYlJqMkNZTHF4bS1VSlJnai1BalhzX2pLUXRKV0ZsTVlBUVd4UkVpeXc1QUM5Ui1VdElHQ0U4LTJFQUNqVlY4eDNwdElrU082TXJ5V3V1bkxHblowT1cwLWFVQUZDaXdQdVhmQk5hdmZadmhGU25IY3NMcVdDclRrZWJlT3p2eGpyb2F4RkJRR2Fsc2lGbmdfdjd4SmxQa25EdnZGWndyVDNmeldReWQ2TVVYOFhKMXJzUlJoOF9qUmxFNEFDNU1kNG5heERZMGdKMndGWk5kTDEweGxnQWk5OVdoaXhVcGNlTmZjOWlLY0NPRVl6ZEw4dXFoZ9IBpAJBVV95cUxPTGl5MnZ1NklzdnhGenc0RjFKYzVSdXhHU0hEcVlLSTNQZjR4RUxfTUdHTEFpOTBnVmNWNzVhVFppSWNpbHJiRm9Zd3QwN28ycGpPUnVNUGtpMDdXVzF3OHZlMzhvYmp0QURaaXppN2hkTGdwOUtfTXJuNmNhQXhpRUtvSmtkdjBnSHRUdV9HRERDa3lualZWcGFtUEtDLTg5R1QzWFNna0FzSDlQbnpaQWE1eG5aZ0ZNVWRsM1Jka2xVNGg1ZjJ4d2N1YmROOU5jSkZBa0dvM09nN0htdkMyYXFpRlBDS29RUmJsWVZWSjBtM19DdFhEMHJpZ2dvZWdWTUg3cTJId2RhdndEM3FvekdIZ2ZCY3dpcHAzUEZOeldzNVNj?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T02:15:00+00:00",
+      "resumen": "",
+      "id": "accd1c8c88b26250"
+    },
+    {
+      "titulo": "Alianza Educativa celebró la graduación de 812 bachilleres de sus 11 colegios públicos en Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3NXOXpoSUdpTnYxOThRcmVpcFZLQmV4NXNqSTgwLUk4OGlJWDhzQlJVU1ZfTVpjSHRrTm8wY3lieWpkWWdkYzExUHpyc2szMWtyLW5BOXJXWEJuLUpLcDhiWmtWV0ZfcnlmNmxjUThNQThrVTYxZnNLN21XNnVwYU45UnpyN3UzOUZPSnV4TmhheGhic3R1TDZkY1ZHRUtzX1JFYzVGSms0b0pEZVc2dWM0U085R3hycVJPR3pzYXRRRy1YUXp1ODNYMVpMWlFxODFpaDlicEYxLUFORERv0gHkAUFVX3lxTE5KLWxsTlZDcG1BN2tJcTJTb091RExyaDhEYmRscUlobWswZFF0WU0yOGtDYjN5N2RHYXd3YW5nQnNTQkNaZ0lKODhNQm9TQXlJX19xc2NmbUVDYkRkdURaLUpVQWFrTDdEY1FKUjVHOGpyZTlEYzBpeU9KOW5kRk8teEVldWJVZW8zdl9OM1cyNzM2amJwRE1VZ1dBbi1KS0lnNDBNeDhUNE53emlHcWctcGl4WGdlTUhpSy1RVzlXUW9BbFdScjI5eXYyQUFSNi1kQmJad0JJQXNjNFlCbzk4bVZ3Mg?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T01:49:02+00:00",
+      "resumen": "",
+      "id": "797abb08a3722fc0"
+    },
+    {
+      "titulo": "Ministerio de Educación cambia para siempre las clases: Colegios deberán atender nuevas necesidades de los estudiantes",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdnhBd2JMWklJbG9nTTVjMnRvMThfYmJKZm4wazRGcUNqOGhXdG93VWVreWFjbWE2Wjc2Zi12MEtCdU1mWlBIMUNqWlp5WWpiUHpYbThJX2dsZGFDRXZGa2xoamE4b0RVOFBRZUlpYzVxVVN0bUdmM1MxTjB1S3k2Y05IdU5HbVI1RXJ3QUZrMndfRVQ0ekt5RjlLdUZtNzZQNm93MFNWVzFGMTk4RjlpU2ZpcTNzZU12Q0NnMFVKQVJZUUZxSzlXM2taTmIzLVNyQUtLSWJzUGp4b2hqSGRfWTZOQmF2R014NTV5X0Y4Wk5KWGsxd3FvMmdNSQ?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T00:52:51+00:00",
+      "resumen": "",
+      "id": "de1c4b5d0e67938f"
+    },
+    {
+      "titulo": "Estados Unidos enviará tecnología antidrones a Colombia ante escalada de ataques de grupos criminales",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUmsxVVA3dmE3X3F3ZE5YQ2RpdXFIZVpPZ0gtRmtzakcxV1Rma1dZeHN3WDR1MTFYdkxEQUt2enBYUHZyN3Nsa25pQ2t5VWlwUmNYZm1tei0xZ2lEOUhyX01nZUk3NnhjajlHY0lNWUhnVUx6UXVBRXhLWjZ6cTc1VTJkRTc4S2R0SlhkbDF3alh3RXctNG5ON3RfOVNhSHlaWDdkTEhoemJ4bERLT2tNeTAwZGVKbGMzdnhhd29KQjAxNXBvYWhmTm1XbWVwMEZuLXBjZlJ3WWhPQQ?oc=5",
+      "fuente": "Diario La Libertad",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T23:36:41+00:00",
+      "resumen": "",
+      "id": "fa771ceac1a81fef"
+    },
+    {
+      "titulo": "El rector de esta universidad en Manizales termina su periodo 2022-2026 ¿quién podría llegar como encargado?🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjNUak40OGNYaTZMZVJUMGQ3eUdBQjFoMUwtSmxNaTh5Ul9Cb1FqMm80eExQejhzQWdvUk9fVEFTM3BmdXBTTF9OcFFYakRzMUNndXp3alJtYTd4QWtrX1FyY2luTkp3V1lVVTJTTlNqYVhCa0duS01GT2dKRkNHaUhvWDVhR0t6WE1yaTVrZ2FVZlBCSnRPVXRkNVg3bzlmcG9TMnpTMmxBVEh6S1dfNWZWRlRXU3NwX3dVd2VFTzJseFg1OEsyNWY4UVRpQmcwNFE2VlZQRm5mVjl0anhjcEszUENLMm1i?oc=5",
+      "fuente": "Facebook",
+      "categoria": "Educación",
+      "fecha": "2026-12-14T23:32:17+00:00",
+      "resumen": "",
+      "id": "7e2469a98460d39c"
+    },
+    {
+      "titulo": "Sindicatos de Unicórdoba denuncian presuntas violaciones por la vigilancia especial de Mineducación",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMWRkYklDbTdYcXVOMS1helowQ1ZjY19sUkpRSTRia1pCSW9SWjV0ZkRocU42M081eVZ1dDlCSDI3NllFYjlnb2ZHQ2JNNGVMZlVWcXFHcmJ2WTR0YklRMzVuRTVrTXJGZlNCSGRSdUR0YzBMbUItdmdBZ2pic2NBbUxWaVpPYW1obXlPd2hBdENKX1hheVVPdFAzdDRHS09YQVNkSWlSRTRfcTVIb0RNVkdRVlZuNTV6YXhqVHNlN0F6SzdMSHpmX2JIcm51cDhfOGdXWnBsS0FyREt1ZHc?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Educación",
+      "fecha": "2026-12-14T23:27:28+00:00",
+      "resumen": "",
+      "id": "df8b922a329d829e"
+    },
+    {
+      "titulo": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-14T06:55:00+00:00",
-      "resumen": "Menudas semanas negras está teniendo Francia en materia de ciberseguridad: el Ministerio de Economía y Finanzas ha confirmado que la Dirección General del Tesoro ha sido objeto de un acceso no autorizado en la noche del 9 al 10 de diciembre, valiéndose de un fallo grave y recient",
-      "id": "cde6c851d32038e9"
+      "fecha": "2026-12-14T23:26:46+00:00",
+      "resumen": "Una de las cosas que más curiosidad me despertó de Windows Vista fue su sistema de reconocimiento de voz . Recuerdo haberlo probado con bastante entusiasmo y haber descubierto que hablarle al ordenador podía resultar mucho más frustrante que utilizar el teclado y el ratón. Volví ",
+      "id": "b39c1d3287f57fe3"
     },
     {
-      "titulo": "Bogotá capta US$349M: 88% del capital startup del país",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmN2dXhQdVZqOWVvSGRlQmJEc3lyS1lLVVEzdjdnUV9IZDhZeHZ1Z1FRYmx6YmJDU2FoUUx3cWZXTENONjhxeVZtWkhEMmwweWhCOGFNdjFKWnNDU20tcTdqRkVwejJIY19yTTBjOG95SWhWR1hPaFdsUzRTNUVjU2toTGdLVVpQNVE?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T05:36:40+00:00",
-      "resumen": "",
-      "id": "adf789cb38c1f72d"
-    },
-    {
-      "titulo": "IA en Colombia: disminuye el temor a perder el trabajo, pero crece la preocupación por las vacantes",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT2twM2xDSTFZck41Z0Q4dm5oSk5WRlF0aU05Q1h5ZDJiRjVnQlRmUE9IU0JiY0oybTl1VHRQWGRjWU03V2tObzFTYUZMWlBJeXZWNFVVUTZLRFFGd0dRY3hmQkUzR2hNZXROLUJ4U2ZqMTNFenN0V2lITEV6bms2Q1ROU3A1b19OSW1TTGs1T2lyVmlpLVVJd08wSGx4bXhBbzE2OGpSYkR1cVN2YjZCWUk4WEVCeEFHNlJWckxLU010Mmc?oc=5",
-      "fuente": "El Nuevo Siglo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T05:34:16+00:00",
-      "resumen": "",
-      "id": "db7b2bcb18b582bf"
-    },
-    {
-      "titulo": "La IA predice si Santa Fe remontará a Bucaramanga y será campeón de Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc1FqV1VHNkRqSWVDUnRYdTBBVjdhZF9lMlNPMVFuTEJEUTZlYnBKamMwRFowVjM5cmR6SHRlUWFSUWNmSjFpLWtHa3cwVU9kR2dLRHNwWWpKUWdWemgwb3pIU2RzNUM1cE1fQUpjR0R5VVZLRUxDX1BsVTlma2NQNUp3RUw5YmMtd01JWFd0ZzRvMnhCNTZFQS1pMjBoTUdYNHV0OFNuWGRLY0IzRUlCWEZtZXg2VENXMmVoRHkzMGFXRzBOVDRHT1N3?oc=5",
-      "fuente": "El Futbolero Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T02:30:17+00:00",
-      "resumen": "",
-      "id": "103d0d006e75b33e"
-    },
-    {
-      "titulo": "Barranquilla otorga 60 nuevas becas universitarias con financiación del 100 % - Emisora Atlántico",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGE5Z25CUjh5cXVydUY2ckJYbmdPcjFzUzNheVM2cjItUlF6d1JsZlU0NUhPYzJZRmtTSTRONGVhd2JhOWdRRURwSDllUERHNzdoYkF3TDdtcWpaRHVpTGN3MlNSVFBqUUZNSEl6LUxzOXFCblVyX1RCWDFXaTJQZHZRbnNBZWJsWEdKdjh4UUV6cUxONE9fcjNlVUJHeUdEVXVBX01CYldfb3dHM0I2RERHNi3SAbwBQVVfeXFMTkZzNHRiQkRMcTFRU2o4c3pKVm0tbUt0WjJnUEtpdndGVTd5LWFqRDlvb0VPSnNqM2xMc01rLWduM1lHZ0tPdDBQU2EyZkpPSlNfa2t1c3JVUVJ1NW1UODdHeXEtTFR2N3N1ekFTRTNFbFNwa2dWYVFDT2hBOFVLU1ItMV9rbXdvT084bmh2dUhGckFvRG12cWZENjNfMWxFTUdGa2FaNnFLWkNaX3U0RHFiYzc2NWxPbjgxQnI?oc=5",
-      "fuente": "Emisora Atlántico 1070 AM",
+      "titulo": "Accede a becas para estudiar y premios hasta 50.000 euros: revisa el el Boletín de Oferta Internacional de Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNklDNjRCQlBVZjJyaEkxbHd0ODdTSVJmTXFoc2dyYU1rRWhYdHJFTF9aRFdZdlRIT2xUd29MaG5JblY0R2xmS01nYkY3NjNpN0V5Mkx4bXNHZFRCU2xfS3F3YXVpTy1yVWtwUmlubHZ6VFJrR0JLdkdJNEM4R1hjc3JtVS0wNGFJcEJ5M2tCckRNYWZwY3BYSUc3ZzBQUnVoZ3FEYmN5MGNMc2MxbHJ1YXFjSQ?oc=5",
+      "fuente": "Bogota.gov.co",
       "categoria": "Educación",
-      "fecha": "2026-12-14T01:33:34+00:00",
+      "fecha": "2026-12-14T23:12:00+00:00",
       "resumen": "",
-      "id": "242a390fc098560f"
+      "id": "674ba95553f92a6f"
     },
     {
-      "titulo": "Abelardo de la Espriella advierte a Universidad de Córdoba por posibles irregularidades",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV2tieVVzY3JmTWZPRVVsQndnVU5LUUFsSFBhY2tvVzdPNXpvejdscmhsU2g4NVpnOEJpVkhsTUl3MHgxZGFucDZHS3BlYS1xVklyVUhuOGtyeTVzR2QwalltQ0RsN3BvSlNMZjBBZGI4a1YwbW9OZHl0WG1aazNlQmMxbVc1Z3BWMFVfb0hTb1VmemZHMHRzeUFMRlJmeVk4d0t5Q3g2dG1yeVU4SzhWVk9nODc2WEU?oc=5",
-      "fuente": "Uruguay Al Día",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T23:30:06+00:00",
-      "resumen": "",
-      "id": "4d28c6f9d775296f"
-    },
-    {
-      "titulo": "Abelardo de la Espriella puso en vigilancia especial a la Universidad de Córdoba por alertas en contratos: “La plata pública es sagrada”",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMzl1R1M1N05EdXB6QXVUcGc5NXhzcnBJZEFsQUhDZC1JZ2l5RkcwV3lQVlYwZUZodnU2XzJJMzZsb3hXX1dQX010aVFSZjMwcV9TNDRoaGY5ampJbUZpenQ1dG1RdWt2RWhDeUxJeGNlNVhlc1BRXzV1UXhSSTBubkpPWnZtTVQ0d2JCZlFLVFZ0YmNhbEhyTXNXODZQYjFhYU13bmtaM3FKdXQ0OTZCQnM2c1VBUWJDbUpFSldscUU3N2VQbHFvc3JjSm5EQVh5dHVWaVlFVnN2cXBSUllneklvUmNMQTgtNjRsNGFhU1FIYm5VWlAxeFQ3NHJKX05fTERGQmlBVW9ZQdIBpAJBVV95cUxNMDRRaDdFcWZ4Q054Q3EyTTdGMWtPZE51c1A0SkpxbEY5OFFmRlJlSnZBRF9Pcnk5WGVqQjJGYnJ1R25BZzZCSDd0UGZRTFFlYzFKbXdISWJDT05MazlVek1Tc3JIZ013RGVrTmZ5QWp6bWFqXzhGTUxiWnA1YUJtY0s3MmVtbTZ6THpEaTVPNWY1TEpza1lRMlZiSWtWZjFYUU4zdXJFTkdMclMwNXdhcU5nUF9hVUxiUzZiSDFQQUpQczloX0ZOOVZ4b015dlZsTnpFUHFhblE4Vy1INUl6NnhQRVBNRmZ2SDA3YW43T2FSeHBtSS03bzJwdWtHMFhxWUtBNm1jZlRCR3BqYXk0NFhheWVPT01BQzJUbTdBWmE5TEpn?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T23:25:00+00:00",
-      "resumen": "",
-      "id": "ef95963a15e42390"
-    },
-    {
-      "titulo": "MinEducación pone bajo vigilancia especial a la Universidad de Córdoba por posibles irregularidades",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZDQ0bVl1SXZKVzlVUGtGSkxJNWxjSGU5ZGJwcnRVYTJvckJXMzc5SzZmV1pqWFBLWXZOeEF6RDBROFVjR0t2Vk9SZGRJTWxZcURCc2ZERGRVTVVCU01LM1FwaGVKV1FqZXd0Um40SG9pU0Zyck5EbGVDRmxTVk8zTU92VzBGX3lKbTlXWWVNOXFpWUYwUnR4cDB5RnNjRERsZWplYzd3SWRtbTd6UWVwUEVkd3JPVmcxRkVGLWt0N1dWYkRwNDNjdGxwY3EwTnh5SUI1TWlmcw?oc=5",
-      "fuente": "Diario La Libertad",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T22:46:32+00:00",
-      "resumen": "",
-      "id": "e1e00289b9365d88"
-    },
-    {
-      "titulo": "De la Espriella le pone lupa a famosa universidad en Colombia por presunto problema de plata",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa1Y5OEpvdDhvNVdXSmZqbVl6eDJpNm5rbDVCa0dQZFZZMTBlVjVDMUhTOG8xaDRrc2JMdWZ0STFoTzE5cmZyeXVLaktRY2VPSTB6dDl0Vm1lNVVYNnF2LUd5VURlOTN5QXRERlFCQlJZSzAxbjM4R2JBLUlTOGtTb09VN0xfVEo1dDRiSmhpN25JalVS0gGaAUFVX3lxTE5MazFCT0E4eW1NNmpLWjI4UEZJZkZKUW5RNXF4US1YNmRONE50RXp1TnBacU9fclU0dmU1c2QwbFUyekxvME9jYkpXVXdlTkRZVmdYUG9fWHBnaVREYXl2VVZTb1JnVm5EN1A2dkxRMzBWdW0yRWxkVFUyMlNacUlxTkZtTFNhSGdSRVQxeG5yOXBYOElITnhxX3c?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T22:34:03+00:00",
-      "resumen": "",
-      "id": "2fc6ed7f893ab63b"
-    },
-    {
-      "titulo": "Cirugías a distancia: la tecnología que transforma el futuro de la medicina",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZlluNDR5N3lKWEpQOGkzWVlxMTl3TDYxMEptQWoxaUQzQ2hZYktFTEthVHE2TFlvTGFMeG1XQ2FUbTdST1dqX1I5WE9WTU5oTnM1d1BEUmhuTDgtTWJTSTY3b2k3X0JISXlhSEJKaUVUX0JqQjIwQXNIZTkyQTRvWFlVdjgtc2taS3l5S0p6ZWVSNXQ5SzdwVWE1aVowRFFrby0xcG55eWJWVk1ERzhJ?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T20:58:20+00:00",
-      "resumen": "",
-      "id": "6988009cd9e5fb37"
-    },
-    {
-      "titulo": "Lentes inteligentes: tecnología, conectividad e innovación en gafas digitales",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0RkcmFiM05sd0tRREEyckNfNGRTUzJvNnAweGR3dTBNNG5sV0M4Mmt3RmxmdkJOSTlFTFo0MklRSTZzZDdzNEFuUVZmeGNIZGZmTEdNTDVKVUd0WW9EZEpaT25DRi1KMzhCbHJkaE1SVC1RZmJXaGF3N2s3X3U1RVhMeEhtVFlhU0N5MnVvSEZsRUlsWE1Ma3MwNVZjeEx0emVZdS1JRm1iSTA1aDJfZw?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T20:49:21+00:00",
-      "resumen": "",
-      "id": "7b127f41b804d763"
-    },
-    {
-      "titulo": "La relación entre el sector minero y el desarrollo de tecnología: 13 de diciembre de 2026 - Blu 4.0",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN2VacHFUMlB6QlUzZHhueEFkc0JPNTVHRzZnS3dXNjhhd2twRnNMbHJ5OUJaZnBkbktOQXRFcXZxbWNfeDdlVms2ZnZsak5qVkt6NmhyWXFucnJwcWN0VlNJRklhRWFvY2pTNFItV2hFZUtwODlPVjlPbUpCZUNmd3FwNlMwNVBkb1AtbmYtS2QzbDhhU1FfdTdwZTVlS2pROXJ1UHZfOHJPV0c1N1JnSGtseloza1NrLVQ1MnBVQkRlU05uY3JqLS1DR20zdG_SAdwBQVVfeXFMUGVrVUxaY3F0YmxPaWJ4NzdNd3gtWDh2SVBHbTg0Y1ZfZFY0eEs0WGVTQUVtNHJfUVFyY1NHV1haNW5yaTRGYXhGZURCaUR5RE1LLUlQRFZhakpwa0l2R3M5WnhQQk5USy16NVAyQnFJOGlsT21uUnAwb2ZSUzFFdHhBN0lsdEpIUlE0bUNHUDFqaEVicE42VFlUREl5d1pxUjE1VXdVbmh3S2NJQklyYnZ6TG5DNDYzSl9Xdkx6c0RWRWpkdmJIM0tUWGU1cUYzX0xFZUlZLXVYSjh3SQ?oc=5",
-      "fuente": "Blu Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-13T20:22:51+00:00",
-      "resumen": "",
-      "id": "c8f283528b20244e"
-    },
-    {
-      "titulo": "Ministerio de Educación impone multas por más de $787 millones a la Fundación San José",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDR0UjNnWW1yd2xldjZmZzl2THdJV013ZU93Z3EyNGRaOTZvMmY2UlNWczdCOTkzbXpwcHcyd0piMEl3V2hIYTF3a0dEa2lhektQZ0JwSmp6RUhmUjlWMmhJVUlBdGk3MndiR2ZrN1diQXJhaW9Ick9ZN1RYMGRHRWQ4SmZBVGpScTFrNnkxekV5c2hYMVRUcm4tc1ZubGlpT1BHYWEtSlhOQzhVMmc?oc=5",
-      "fuente": "LaVibrante.Com",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T20:21:57+00:00",
-      "resumen": "",
-      "id": "53735ac01cc71128"
-    },
-    {
-      "titulo": "La educación prostituida",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RelF6VGdYSHhjSHpuT0x6dExPb0ZKb0dBQ2hHSFIyV1lsVk03dmFVQ1VZV3IyRzZ1X3B5aG40dVJxbW9ZRmhVRnRSUDBfS3pIZnNIUkp1dGg?oc=5",
-      "fuente": "juanpaz.net",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T20:05:44+00:00",
-      "resumen": "",
-      "id": "40b93d6396f292c8"
-    },
-    {
-      "titulo": "La tecnología gana terreno en el comercio mundial: ¿dónde queda Colombia?",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVpaMGVHWmxoZ1NLQUlsOElaWGwtNDRPTUdEU3RRSndfZzlBTXRPRUNFU2k1bmUxc0NiWE5CWVZGN250cVRWcXdOclhDOTdtZHJJeko1ajBFb0UtWVM5VWRNeHFVQ1V6dkZYSFFSWnFlUmNkZmllOVBiQkk5b0hoSXdkV0M4am1FQU9YU2kwN1ZDQ2UtQmc3VkdMT0FUaU9PWHRMcDBQaTlZbVVaanl3TFJyZEVlcndiWkVJXw?oc=5",
+      "titulo": "La inteligencia artificial llega a la cima del organigrama",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWlHUmlBc0M2SnFONmlYMURMbllDUHRkX2R1UThBY0lHQnpNVWZwOHQ2dDNia2I1eXNBSFQwNURtNm5kVGZZdkhLd0pieVNjVmJfQzJhM0VhdzRIRTFmeng0NmZMazRSVFU2MzhBdDlvbWptcGpxTURJRmdjS1dWWUYyUjFBNnh1cmZFZkR5ZUVDYzA2WnpVUkNkWDdidw?oc=5",
       "fuente": "Forbes Colombia",
       "categoria": "Tecnología",
-      "fecha": "2026-12-13T20:00:09+00:00",
+      "fecha": "2026-12-14T22:10:33+00:00",
       "resumen": "",
-      "id": "5411eec32f49c344"
+      "id": "f881d5fb0cfd4abf"
     },
     {
-      "titulo": "Músicos a la universidad: La Fundación Cocha Molina y UNAD firman convenio",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTkkyWlF6SFFLT2psZDNQa1cwMDZsc3NwaFRCV2lZbG5aYXZpUWpaWExxWEI1YnFhSVhqckUwQVF2VG02S1doSWJzV3cwZnQ0V0NDd182eVNad3NDaHZXRW92MXpWSV84bk00MmZfZDloZ3dtN2ZvWFZZZ2xSdDFJRjZGM2VETFdIVWp5cTNFNDM2QXR0U3VGa29mVjl1UXZsbFM2dEcwQzJKYjJ4SmN1bUxDX1Zkekk?oc=5",
-      "fuente": "Diario del Cauca",
-      "categoria": "Educación",
-      "fecha": "2026-12-13T19:56:09+00:00",
+      "titulo": "Esta Navidad, regala tecnología: un computador para cada estilo de vida – Estamos en Línea – Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XQ2dlNVZMM2hTTGZyMGN0THppU2tlY3REQ2lKSld2SVVuMEZQbXNpLUtpeVhPdWRqUjRF?oc=5",
+      "fuente": "Howl.Link",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T22:01:56+00:00",
       "resumen": "",
-      "id": "13c289d9fedac6df"
+      "id": "8e2459adc791b07b"
     },
     {
-      "titulo": "Cloud Gaming y la eliminación del hardware costoso",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJTUXI2bk9xd2YzeWJuU3FheHlPVUdYUFdSY2RvVHlvTk82bjR0MFc0THNVOW02cGNCRm00WmxWVXdDTzJjX2M2c2dSVEl4Uk40U2htTlNxVGtKQWdIZncwUWVtVjJwdmdmLXVQQUJiZHI0Y3FXNFRma240Y3lWY0JiV185MWhEUnlPTGc1TQ?oc=5",
-      "fuente": "Diario del Sur",
+      "titulo": "La inteligencia artificial abre nuevos interrogantes sobre su funcionamiento",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDN0cHFodVdhbW13QndQd2hpYnpfa3drNmc2cWdTbmRWSllRSnVSaXRPaTgyWTNjUmpDYk92V1J2VkxsbW5ndXRVZEVYUndKZzF0OWQ5Vy1mbWpLckh0cV9JbVpsaFhkR2l4UFZiN1BpRWgzam81ZUVSaFBPQlZzQkhNMW1VaUp3dnloYTJMTXRZNVZlMmV5blBVMGNDbmUxV1puamVuTVFxQVpHTEE?oc=5",
+      "fuente": "HSB Noticias",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-14T21:48:38+00:00",
+      "resumen": "",
+      "id": "9817d51046feac4c"
+    },
+    {
+      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
+      "fuente": "ENTER.CO",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-13T16:14:46+00:00",
+      "fecha": "2026-12-14T19:18:08+00:00",
       "resumen": "",
-      "id": "87ac993ff735ea90"
+      "id": "5b4fcc020141ec3d"
+    },
+    {
+      "titulo": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
+      "url": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-14T18:42:00+00:00",
+      "resumen": "Si alguna vez has necesitado unir varios PDF o reducir el tamaño de un documento para enviarlo por correo electrónico, probablemente te suene iLovePDF . La plataforma española de gestión de documentos aseguraba el pasado mes de octubre contar con más de 20 millones de usuarios di",
+      "id": "5500e9bb7a30f10d"
+    },
+    {
+      "titulo": "Asocapitales y Resecurity se alían para apoyar a las capitales en ciberseguridad y capacitar a jóvenes talentos en inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTMwOHlOdFlPNDRuMDNFd1NiVUJsUVhoZFBrSDhsV0publByYjNfVkhnQlpIdnVwX013MFEzTzdWY2M0Uy05UllheFpHNlZVd1FfMjB3Ykx5Sml5bVVzY0hoZTZiZ1Y4N2xqVHMwbm5VOXJ1MnhFVDZnZmY0MERrbGEtaGpZNHZiVUwzdV9YLWc2WTQtQTBzZHV3QUpRSEpXU0RMMUdHMGxGSGd0OHVxTGtsMEtzaFRTWHpvcHZMdm5PVHc?oc=5",
+      "fuente": "Asocapitales",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-14T15:54:53+00:00",
+      "resumen": "",
+      "id": "57c883f7c2a9f4f9"
+    },
+    {
+      "titulo": "Una filtración de datos ha golpeado a Ryanair y Wizz Air. Para los pasajeros, el verdadero problema acaba de empezar",
+      "url": "https://www.xataka.com/seguridad/filtracion-datos-ha-golpeado-a-ryanair-wizz-air-para-pasajeros-verdadero-problema-acaba-empezar",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-14T15:04:01+00:00",
+      "resumen": "Viajar por Europa puede ser sorprendentemente barato si sabemos buscar. Personalmente, disfruto encontrando esas combinaciones de vuelos de bajo coste que nos permiten escaparnos a ciudades como Londres o Roma sin hacer un gran desembolso. Ryanair y Wizz Air son dos de las aerolí",
+      "id": "a35c9e2fd5f5cf6c"
     }
   ]
 }
