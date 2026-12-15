@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-15T03:12:47-05:00",
+  "actualizado": "2026-12-15T08:48:16-05:00",
   "ventana_horas": 48,
-  "total": 20,
+  "total": 21,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 61
+      "items": 64
     },
     {
       "fuente": "Xataka",
@@ -47,6 +47,123 @@
   ],
   "noticias": [
     {
+      "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
+      "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T13:22:44+00:00",
+      "resumen": "Google ha empezado a desplegar la nueva interfaz de Android Auto que presentó en mayo. El rediseño es de los más profundos que la plataforma ha recibido en mucho tiempo, y de momento solo llega a quienes forman parte del programa beta de forma gradual. Se espera que la versión es",
+      "id": "22804f9580e908fd"
+    },
+    {
+      "titulo": "Cómo activar ChatGPT Skydive en España: requisitos y pasos para controlar el Mac solo con la voz",
+      "url": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T13:01:59+00:00",
+      "resumen": "Para manejar un ordenador es necesario utilizar dos elementos: el teclado y el ratón. Puede sustituirse el primero por la voz y el segundo por un touchpad (o una pantalla táctil), pero estos dos métodos de entrada han continuado inamovibles casi desde que Steve Jobs introdujo el ",
+      "id": "eae97b840630d031"
+    },
+    {
+      "titulo": "Consejo Superior de la Universidad del Atlántico exalta la trayectoria y el legado institucional de Guillermo Rodríguez Figueroa — NoticiasBQ",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lZDlrTlNZTGkwQlBXYTFuSFpPU3VGNnZCQ3dnNWRnWG5GcU5qNDBtdHFhbmt6XzdCeFhn?oc=5",
+      "fuente": "Howl.Link",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T12:45:39+00:00",
+      "resumen": "",
+      "id": "b9a76cc68b2cacb4"
+    },
+    {
+      "titulo": "Indra ha tenido que desconectar su plataforma de pagos: un ciberataque ha puesto en jaque a Nuek",
+      "url": "https://www.xataka.com/seguridad/indra-ha-tenido-que-desconectar-su-plataforma-pagos-ciberataque-ha-puesto-jaque-a-nuek",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T12:21:00+00:00",
+      "resumen": "Nuek, la empresa de pagos de Minsait, filial tecnológica de Indra, ha sufrido un incidente de ciberseguridad en algunos de sus servidores que ha obligado a interrumpir el servicio de forma preventiva. Según recoge la a gencia EF E , la caída ha afectado a varios de sus clientes y",
+      "id": "f11d9207e6f08da4"
+    },
+    {
+      "titulo": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
+      "url": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T12:13:45+00:00",
+      "resumen": "El lunes 14 de diciembre, Google anunció Gemini Agent , una pestaña nueva dentro de Gemini que funciona de forma distinta al tradicional chatbot. Este nuevo agente de IA es proactivo y quiere hacer muchas más cosas por ti e incluso adelantarse a tus necesidades. En esa pestaña en",
+      "id": "1437be58406980d8"
+    },
+    {
+      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
+      "url": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T12:09:00+00:00",
+      "resumen": "La presentación de Skydive , la nueva herramienta de OpenAI para controlar el ordenador mediante la voz, ha dado bastante de qué hablar. Es una de esas demostraciones que te dejan con la boca abierta, pues en el vídeo promocional de la herramienta veíamos a una persona utilizar s",
+      "id": "32805146fb9e593b"
+    },
+    {
+      "titulo": "Cuánto gana un profesional de ciberseguridad en Latinoamérica: los salarios pueden superar los USD 55.000 anuales",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVGltLU8zTVZ4blRWekJ0dlU2TnFSR01YdVFwOHpWRmVKYV9VTFRYdW5pZ2NXYmh4ZDB0bDhFYUlKSHZwUGJNLXdyOVJrVkZCNnNIX0FXbHRGTXVzTXBsbVFHRWVOZkw5YWxGUnNXdTE0cEVFQWduYVJ0a3ZoM3hpZFIyaWhCaHFMZi1oM0dHQTZfYUNwRlBEZGVBem0zTElPSjdtUGVmNE94cDlsMy1CRUxTZ3gxWkhLSXFXTmFSMS1IaElUQkFZX1F0aG0tOE4wM2UyN1J5eDJKUFZpVEp1NFlDNHBLaWU10gGDAkFVX3lxTE1jNjNyYm9QUkRJR01Tek5DZENBWFJRWE9ETUNlb2VUb0pWcVZ1NzB1dzNNRFlDQWEyTVBzdk9XSDFhRGs4clQ1VjB6aFpLU3htUFBSNXJfbUVleWpZRHZmRzI4aVFLUTVqblh0dEVSUDZMRlp3dU9ZNmRnR0xDRXdjZzh6dzl6NW5seVdpLUNFMWUyekRkYkJIdDdOME9GMERfc2NHejR0YVJjWV9HenFubHVxTG42bmpHamUtLXpyanUxc3JiTXhxMGl4Q0s1ZmVzVnVaUkJWTzY0dWloSVdFZUk4Y0tVd3RRVmlQTkhuMUZGX2lIWHB0b0dEOTRkUXFXZFk?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-15T11:58:00+00:00",
+      "resumen": "",
+      "id": "9ea66f8e95be1e1c"
+    },
+    {
+      "titulo": "La NASA ha conseguido que Voyager 1 vuelva a enviar datos. La solución estaba en un ordenador de los años 70 y en documentos de 1981",
+      "url": "https://www.xataka.com/espacio/nasa-ha-conseguido-que-voyager-1-vuelva-a-enviar-datos-solucion-estaba-ordenador-anos-70-documentos-1981",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-15T11:57:35+00:00",
+      "resumen": "El pasado mes de noviembre, la sonda Voyager-1 hizo historia al convertirse en el primer objeto creado por el ser humano que se aleja a un día luz de la Tierra. Lo hizo activa, pero no en plenas condiciones. Lo que muchos no sabían mientras celebraban su récord es que en esos mom",
+      "id": "16bf52c900c5ad77"
+    },
+    {
+      "titulo": "Los empleos amenazados por la inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUlySVB3ZlZUOEVsaUNfSTBNNGtFRlZxTU1RS3lrbDd4MEdtUTVlYy1pc04wWGNEV2RGOXgzdmJ4MUZFZHVRUFFBNE9PWjUwWEU3dUNBWVlnR25BRjlsWThLT1hJX3pubV83TTZkRE5pOVlCeHVYUHVLcF8xNDBUMU9RdDU1bE5DRmtRYk9Teld3UTV6eGpV0gGrAUFVX3lxTFAtS0RLaHZYRW1WbHpqUWMycTNveWhsekNmUFpNYVRyT1Y0WHAyNGNsdjljYXNMWFIzdnhBeU9oX2V2b0EtdmFTNk4zeG1nV0czYkJ5SmRwQ2MyV1dDNGZvalY0dzJJLW1PaW0yeGNUZnNfOEtxbzQ2R09TX2ZSWnpUb0RrbFlWWXRoeDU4eEZWbThSWjF3TkpSTThzMXNWTHRsM096cnFLYTc1RQ?oc=5",
+      "fuente": "El Espectador",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T11:55:10+00:00",
+      "resumen": "",
+      "id": "3a80a5c6028eedb4"
+    },
+    {
+      "titulo": "Los maestros de infantil lo tienen claro: \"Cada vez hay más niños que llegan a la escuela con tres años y apenas hablan\"",
+      "url": "https://www.xataka.com/medicina-y-salud/maestros-infantil-tienen-claro-cada-vez-hay-ninos-que-llegan-a-escuela-tres-anos-apenas-hablan",
+      "fuente": "Xataka",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T11:14:57+00:00",
+      "resumen": "En las aulas de infantil hay una sensación bastante generalizada en la que se ha detectado que los niños de tres años no hablan como antes. Aquí tenemos el testimonio de docentes como Francesc Martín, maestro y director de la Escola Sant Jordi de Vilanova i la Geltrú, en una entr",
+      "id": "45841183906b06a5"
+    },
+    {
+      "titulo": "La universidad, la verdadera autopista digital",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1J2QXg3aTJRbjlZVzhzOHJYa1dsbkRQQ01WOXpkaWc2VUdlbDdRMzVaSXU1SEpRN28wT3VqaldHaWIzUFFSV0hLZjZSX1k5dG51WW94X2FfX21iREJ6X1hzNndnQW5SSDZ0VUxvYktKeHRscl9ORDNBQ2pWUjNKTWh0MHcwSWgxVkNEWXA5VGJka0N2UHkyd9IBngFBVV95cUxPcTNCVkJFa0JDMGhBcHNMVXJjYi1ZS1JJaDg0N0M4emdnR2d2cm9qUEQ5ekEyUC1fZ2RuYVBoLWRhem01dzdNRTZxeE04cEc4Qy1uZGtwTk9FZUZ6VWlPUV9LODhNNzVNNFAweWRhTFpwODBXUENteElQR0t3S3NneEdVVkxRVGdnUlloc3hqUzhjYWpLX3BpQVIzQ05Pdw?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T10:55:22+00:00",
+      "resumen": "",
+      "id": "fd0da2b61948db32"
+    },
+    {
+      "titulo": "PcComponentes está liquidando esta tele QLED de 65 pulgadas con Google TV y Dolby Atmos",
+      "url": "https://www.xataka.com/seleccion/pccomponentes-esta-liquidando-esta-tele-qled-65-pulgadas-google-tv-dolby-atmos",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T10:45:23+00:00",
+      "resumen": "Si estás pensando en dar el salto a un televisor grande para el salón, ahora en PcComponentes tienes rebajada esta smart TV TCL 65T69C , que ha alcanzado su precio mínimo histórico antes de Navidad: 469 euros (frente a los 799 euros que suele costar). TV TCL QLED 65T69C 65\" 4K UH",
+      "id": "5131b2fc1ab61ac9"
+    },
+    {
+      "titulo": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
+      "url": "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T10:45:00+00:00",
+      "resumen": "Ayer, lunes 14 de diciembre, ocurrieron tres cosas aparentemente no relacionadas: Apple amplió las capacidades de Siri AI en iOS 27.3 . Claude anunció que su app para iOS permite crear widgets personalizados a golpe de un simple prompt . Y OpenAI anunció Skydive , su capacidad pa",
+      "id": "d2b2251526130b67"
+    },
+    {
       "titulo": "Atlántico y Bucaramanga, referentes en la educación media en el país",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3c1LV9VdVRDdGhHSmlxcnBNNW5CdWNLb1ZfSlREbktoWkJnX0ZHcTkwaGNMN2VQN2xtVU56czd5U09CZ3lqVkxmTVJRVG8yRnFaazVTTnpKUklOOGRiT0NBMzhlYkNWZVJUa2pRWnN0b3VfYmJJZDJ1amlPOWpYTUx6VHQ1WTN4bWhDQ0VSQVQzVGxnOHc4UnhSR2ZHRVdpRFZSbVNCWkw3Zw?oc=5",
       "fuente": "El Nuevo Siglo",
@@ -54,15 +171,6 @@
       "fecha": "2026-12-15T06:35:03+00:00",
       "resumen": "",
       "id": "b20fb2b557b92af7"
-    },
-    {
-      "titulo": "Empresas ajustan espacios y tecnología para cumplir con cuota de inclusión laboral",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZTR1enNuY0JOcXRocWxRMnplbmFPbHBlWXhyRVE2X2NPTFJmQkpZTzRfUVVEZUtuRnZ3Z3pfTVl2VmMwSFlEZjZZdVZSbWxMQjBVTDF6Y2E4ZUFPRF9rRXBPTENMMVY5U3lIUjU0QlZsRmY1YkNLTUt0eUgtR3FleW5aU015al96RkZLY1hiTTFVbEI4TkxqaUxuWXlKaGxSREZvT25CY2ZNSl9uQjRRTFlaNEJ6OU5EM01jdmk4aWhVUUtnRW5Zbm5YVGhrSW9ER0xkaUhtNNIB1wFBVV95cUxPdl9qU29iak12WVV1RlJuYkMybGtKRDYyU0NYVVVHcHdiam10TENseGpiTXBkUnBHZVNYRVBtUS1fMGhSNTlvbzRxcktJUXJzVmJCQ1QtNWNMZUZ2R190c1l3QW5VZEVZRkpvaUhnZ1RVQVVvbjROVUZOTjVoVXR6MlF0cFhOam5Vb2xzRHpxOE9nTmhncHhLeDhxN2ZqTldpbmVEcUctQzlkQXFWdThKYkhCQ2F2LUhVRkt1U21raHd6R1Vta3BudWRNX01uNUE1RUlvY3hJRQ?oc=5",
-      "fuente": "LaRepublica.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T06:31:00+00:00",
-      "resumen": "",
-      "id": "fc375308b4bc53f0"
     },
     {
       "titulo": "Abren 100 becas para programas de pregrado, maestría y doctorado en Bogotá",
@@ -83,24 +191,6 @@
       "id": "e572d72bb9cc953c"
     },
     {
-      "titulo": "Claro empresas lanza Claro IA, plataforma de inteligencia artificial para los negocios",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oQlFTbzVVQ0hfcmhrRmxJeEY3SjkxdWhISkVoNHY3bUJKaFZWQVlyWXFaaUdOWm1mb1FqTG5NNXVJNGtLN1FYRldMSjJ1VFdjQmljc2VvWXR5SXVXdUFOTmFXSkREdw?oc=5",
-      "fuente": "360 Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T02:21:40+00:00",
-      "resumen": "",
-      "id": "2bd77ddb1ca06995"
-    },
-    {
-      "titulo": "Bogotá abrió convocatorias de fin de año para más de 1.500 cupos en formación técnica, tecnológica y cursos con inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPS1RTTjA1RHNWcllrYUlyYlJqMkNZTHF4bS1VSlJnai1BalhzX2pLUXRKV0ZsTVlBUVd4UkVpeXc1QUM5Ui1VdElHQ0U4LTJFQUNqVlY4eDNwdElrU082TXJ5V3V1bkxHblowT1cwLWFVQUZDaXdQdVhmQk5hdmZadmhGU25IY3NMcVdDclRrZWJlT3p2eGpyb2F4RkJRR2Fsc2lGbmdfdjd4SmxQa25EdnZGWndyVDNmeldReWQ2TVVYOFhKMXJzUlJoOF9qUmxFNEFDNU1kNG5heERZMGdKMndGWk5kTDEweGxnQWk5OVdoaXhVcGNlTmZjOWlLY0NPRVl6ZEw4dXFoZ9IBpAJBVV95cUxPTGl5MnZ1NklzdnhGenc0RjFKYzVSdXhHU0hEcVlLSTNQZjR4RUxfTUdHTEFpOTBnVmNWNzVhVFppSWNpbHJiRm9Zd3QwN28ycGpPUnVNUGtpMDdXVzF3OHZlMzhvYmp0QURaaXppN2hkTGdwOUtfTXJuNmNhQXhpRUtvSmtkdjBnSHRUdV9HRERDa3lualZWcGFtUEtDLTg5R1QzWFNna0FzSDlQbnpaQWE1eG5aZ0ZNVWRsM1Jka2xVNGg1ZjJ4d2N1YmROOU5jSkZBa0dvM09nN0htdkMyYXFpRlBDS29RUmJsWVZWSjBtM19DdFhEMHJpZ2dvZWdWTUg3cTJId2RhdndEM3FvekdIZ2ZCY3dpcHAzUEZOeldzNVNj?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T02:15:00+00:00",
-      "resumen": "",
-      "id": "accd1c8c88b26250"
-    },
-    {
       "titulo": "Alianza Educativa celebró la graduación de 812 bachilleres de sus 11 colegios públicos en Bogotá",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3NXOXpoSUdpTnYxOThRcmVpcFZLQmV4NXNqSTgwLUk4OGlJWDhzQlJVU1ZfTVpjSHRrTm8wY3lieWpkWWdkYzExUHpyc2szMWtyLW5BOXJXWEJuLUpLcDhiWmtWV0ZfcnlmNmxjUThNQThrVTYxZnNLN21XNnVwYU45UnpyN3UzOUZPSnV4TmhheGhic3R1TDZkY1ZHRUtzX1JFYzVGSms0b0pEZVc2dWM0U085R3hycVJPR3pzYXRRRy1YUXp1ODNYMVpMWlFxODFpaDlicEYxLUFORERv0gHkAUFVX3lxTE5KLWxsTlZDcG1BN2tJcTJTb091RExyaDhEYmRscUlobWswZFF0WU0yOGtDYjN5N2RHYXd3YW5nQnNTQkNaZ0lKODhNQm9TQXlJX19xc2NmbUVDYkRkdURaLUpVQWFrTDdEY1FKUjVHOGpyZTlEYzBpeU9KOW5kRk8teEVldWJVZW8zdl9OM1cyNzM2amJwRE1VZ1dBbi1KS0lnNDBNeDhUNE53emlHcWctcGl4WGdlTUhpSy1RVzlXUW9BbFdScjI5eXYyQUFSNi1kQmJad0JJQXNjNFlCbzk4bVZ3Mg?oc=5",
       "fuente": "Revista Semana",
@@ -119,78 +209,6 @@
       "id": "de1c4b5d0e67938f"
     },
     {
-      "titulo": "Estados Unidos enviará tecnología antidrones a Colombia ante escalada de ataques de grupos criminales",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUmsxVVA3dmE3X3F3ZE5YQ2RpdXFIZVpPZ0gtRmtzakcxV1Rma1dZeHN3WDR1MTFYdkxEQUt2enBYUHZyN3Nsa25pQ2t5VWlwUmNYZm1tei0xZ2lEOUhyX01nZUk3NnhjajlHY0lNWUhnVUx6UXVBRXhLWjZ6cTc1VTJkRTc4S2R0SlhkbDF3alh3RXctNG5ON3RfOVNhSHlaWDdkTEhoemJ4bERLT2tNeTAwZGVKbGMzdnhhd29KQjAxNXBvYWhmTm1XbWVwMEZuLXBjZlJ3WWhPQQ?oc=5",
-      "fuente": "Diario La Libertad",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T23:36:41+00:00",
-      "resumen": "",
-      "id": "fa771ceac1a81fef"
-    },
-    {
-      "titulo": "El rector de esta universidad en Manizales termina su periodo 2022-2026 ¿quién podría llegar como encargado?🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjNUak40OGNYaTZMZVJUMGQ3eUdBQjFoMUwtSmxNaTh5Ul9Cb1FqMm80eExQejhzQWdvUk9fVEFTM3BmdXBTTF9OcFFYakRzMUNndXp3alJtYTd4QWtrX1FyY2luTkp3V1lVVTJTTlNqYVhCa0duS01GT2dKRkNHaUhvWDVhR0t6WE1yaTVrZ2FVZlBCSnRPVXRkNVg3bzlmcG9TMnpTMmxBVEh6S1dfNWZWRlRXU3NwX3dVd2VFTzJseFg1OEsyNWY4UVRpQmcwNFE2VlZQRm5mVjl0anhjcEszUENLMm1i?oc=5",
-      "fuente": "Facebook",
-      "categoria": "Educación",
-      "fecha": "2026-12-14T23:32:17+00:00",
-      "resumen": "",
-      "id": "7e2469a98460d39c"
-    },
-    {
-      "titulo": "Sindicatos de Unicórdoba denuncian presuntas violaciones por la vigilancia especial de Mineducación",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMWRkYklDbTdYcXVOMS1helowQ1ZjY19sUkpRSTRia1pCSW9SWjV0ZkRocU42M081eVZ1dDlCSDI3NllFYjlnb2ZHQ2JNNGVMZlVWcXFHcmJ2WTR0YklRMzVuRTVrTXJGZlNCSGRSdUR0YzBMbUItdmdBZ2pic2NBbUxWaVpPYW1obXlPd2hBdENKX1hheVVPdFAzdDRHS09YQVNkSWlSRTRfcTVIb0RNVkdRVlZuNTV6YXhqVHNlN0F6SzdMSHpmX2JIcm51cDhfOGdXWnBsS0FyREt1ZHc?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "categoria": "Educación",
-      "fecha": "2026-12-14T23:27:28+00:00",
-      "resumen": "",
-      "id": "df8b922a329d829e"
-    },
-    {
-      "titulo": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
-      "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T23:26:46+00:00",
-      "resumen": "Una de las cosas que más curiosidad me despertó de Windows Vista fue su sistema de reconocimiento de voz . Recuerdo haberlo probado con bastante entusiasmo y haber descubierto que hablarle al ordenador podía resultar mucho más frustrante que utilizar el teclado y el ratón. Volví ",
-      "id": "b39c1d3287f57fe3"
-    },
-    {
-      "titulo": "Accede a becas para estudiar y premios hasta 50.000 euros: revisa el el Boletín de Oferta Internacional de Bogotá",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNklDNjRCQlBVZjJyaEkxbHd0ODdTSVJmTXFoc2dyYU1rRWhYdHJFTF9aRFdZdlRIT2xUd29MaG5JblY0R2xmS01nYkY3NjNpN0V5Mkx4bXNHZFRCU2xfS3F3YXVpTy1yVWtwUmlubHZ6VFJrR0JLdkdJNEM4R1hjc3JtVS0wNGFJcEJ5M2tCckRNYWZwY3BYSUc3ZzBQUnVoZ3FEYmN5MGNMc2MxbHJ1YXFjSQ?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-14T23:12:00+00:00",
-      "resumen": "",
-      "id": "674ba95553f92a6f"
-    },
-    {
-      "titulo": "La inteligencia artificial llega a la cima del organigrama",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWWlHUmlBc0M2SnFONmlYMURMbllDUHRkX2R1UThBY0lHQnpNVWZwOHQ2dDNia2I1eXNBSFQwNURtNm5kVGZZdkhLd0pieVNjVmJfQzJhM0VhdzRIRTFmeng0NmZMazRSVFU2MzhBdDlvbWptcGpxTURJRmdjS1dWWUYyUjFBNnh1cmZFZkR5ZUVDYzA2WnpVUkNkWDdidw?oc=5",
-      "fuente": "Forbes Colombia",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T22:10:33+00:00",
-      "resumen": "",
-      "id": "f881d5fb0cfd4abf"
-    },
-    {
-      "titulo": "Esta Navidad, regala tecnología: un computador para cada estilo de vida – Estamos en Línea – Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9XQ2dlNVZMM2hTTGZyMGN0THppU2tlY3REQ2lKSld2SVVuMEZQbXNpLUtpeVhPdWRqUjRF?oc=5",
-      "fuente": "Howl.Link",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T22:01:56+00:00",
-      "resumen": "",
-      "id": "8e2459adc791b07b"
-    },
-    {
-      "titulo": "La inteligencia artificial abre nuevos interrogantes sobre su funcionamiento",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDN0cHFodVdhbW13QndQd2hpYnpfa3drNmc2cWdTbmRWSllRSnVSaXRPaTgyWTNjUmpDYk92V1J2VkxsbW5ndXRVZEVYUndKZzF0OWQ5Vy1mbWpLckh0cV9JbVpsaFhkR2l4UFZiN1BpRWgzam81ZUVSaFBPQlZzQkhNMW1VaUp3dnloYTJMTXRZNVZlMmV5blBVMGNDbmUxV1puamVuTVFxQVpHTEE?oc=5",
-      "fuente": "HSB Noticias",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-14T21:48:38+00:00",
-      "resumen": "",
-      "id": "9817d51046feac4c"
-    },
-    {
       "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
       "fuente": "ENTER.CO",
@@ -198,15 +216,6 @@
       "fecha": "2026-12-14T19:18:08+00:00",
       "resumen": "",
       "id": "5b4fcc020141ec3d"
-    },
-    {
-      "titulo": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
-      "url": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-14T18:42:00+00:00",
-      "resumen": "Si alguna vez has necesitado unir varios PDF o reducir el tamaño de un documento para enviarlo por correo electrónico, probablemente te suene iLovePDF . La plataforma española de gestión de documentos aseguraba el pasado mes de octubre contar con más de 20 millones de usuarios di",
-      "id": "5500e9bb7a30f10d"
     },
     {
       "titulo": "Asocapitales y Resecurity se alían para apoyar a las capitales en ciberseguridad y capacitar a jóvenes talentos en inteligencia artificial",
@@ -218,13 +227,13 @@
       "id": "57c883f7c2a9f4f9"
     },
     {
-      "titulo": "Una filtración de datos ha golpeado a Ryanair y Wizz Air. Para los pasajeros, el verdadero problema acaba de empezar",
-      "url": "https://www.xataka.com/seguridad/filtracion-datos-ha-golpeado-a-ryanair-wizz-air-para-pasajeros-verdadero-problema-acaba-empezar",
-      "fuente": "Xataka",
+      "titulo": "Cloud Gaming y la eliminación del hardware costoso",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJTUXI2bk9xd2YzeWJuU3FheHlPVUdYUFdSY2RvVHlvTk82bjR0MFc0THNVOW02cGNCRm00WmxWVXdDTzJjX2M2c2dSVEl4Uk40U2htTlNxVGtKQWdIZncwUWVtVjJwdmdmLXVQQUJiZHI0Y3FXNFRma240Y3lWY0JiV185MWhEUnlPTGc1TQ?oc=5",
+      "fuente": "Diario del Sur",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-14T15:04:01+00:00",
-      "resumen": "Viajar por Europa puede ser sorprendentemente barato si sabemos buscar. Personalmente, disfruto encontrando esas combinaciones de vuelos de bajo coste que nos permiten escaparnos a ciudades como Londres o Roma sin hacer un gran desembolso. Ryanair y Wizz Air son dos de las aerolí",
-      "id": "a35c9e2fd5f5cf6c"
+      "fecha": "2026-12-13T16:14:46+00:00",
+      "resumen": "",
+      "id": "87ac993ff735ea90"
     }
   ]
 }
