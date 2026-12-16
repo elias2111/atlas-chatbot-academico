@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-16T03:26:43-05:00",
+  "actualizado": "2026-12-16T15:07:32-05:00",
   "ventana_horas": 48,
-  "total": 21,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,7 +12,7 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "fuente": "Google Noticias",
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 64
+      "items": 65
     },
     {
       "fuente": "Xataka",
@@ -36,159 +36,168 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 60
+      "items": 63
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 10
+      "items": 7
     }
   ],
   "noticias": [
     {
-      "titulo": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA",
-      "url": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T07:31:55+00:00",
-      "resumen": "Meta llegó a plantearse gastar hasta 80 millones de dólares en un millón de libros en papel en una o dos semanas para cortarles el lomo, escanear sus páginas y usar el texto para entrenar a su IA. Así lo muestran documentos internos de la compañía que se han hecho públicos en las",
-      "id": "6068fb3207036cf4"
+      "titulo": "Universidad de Cundinamarca: así es el modelo educativo detrás de su acreditación de alta calidad",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN3pZaFlqclNFQmxmTTJjbG9DMGZoOWdSdmVZbWc5TEowTnFyaHpjazhYaTNfSlRRamNNWXhBSXZkX3hKLTQyblN5NUNkdnRNU0ctQ3MwcDZVdHlSeVgzdDdTYzdCME14MU5LaTBmd0FRWDEyNkNfMU85aXJNWkFyY3JkU0w5bDJaTUJzZGVfbWFxZlIzMjBHbWdLeDJHLXVLdkRKRmJ5Qk9PSnRCWUlhMmJGVFlheUsza2NoSTR2Y1JzdGloR1FWdDVWeVFGX2M1RHlGWkt3Ml9iS0ZDTkRhRHhkYnZRQdIB6wFBVV95cUxOdWZveFV2WDYxT2NyN3pVTnpIT0hPU0tkLTZzMXByWFdvQ0lJcEhKazdMcW0tUXllTUpRc3lWQmdKT1N6a09TbnR3eUcxLV9LQjdOYTlFYUdidkxyTFRac1hBUWJfeUFTSVVqWmRYZU9rVDJlTFlEVklOV2J4SnQ0ZnhpbmR1VWE0R1lJYUxlTE9pQmRZd1lUMEM1SXlfUVM1aUd6RERkbjdHdDlZWV81YktLcUJxQUIyeWE2TVlNTEt1bmFyQjlJUW5wSDFjd0h6aGV3SFBJOGw4YnZ6aWZxcjhYNHBBcTdJVlJj?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T19:58:09+00:00",
+      "resumen": "",
+      "id": "092918c82a4ec22c"
     },
     {
-      "titulo": "Un atentado contra la educación",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlFwNXEwUDlNSnFpTDVaSmpBN2xTdS11enJsUTV3Vm15NU9WQWVreWNhbGptZFpUYlhRUlY0dlJhemhycmRTc2puYWNJRi1vVkZJMWVCVnpkMXptXzI0V20zaW1uandtdkdsdnFobjhmTE9MU2RYV25UMjEtaHBTNVdxV0p4c2dx0gGOAUFVX3lxTE5vN0Jpa2s2d2pTVDBpUnFweEVhdFdtYUxsU2gyMVl2UGk4MnhzM21tbUJ4QWQxcXhxUV9OWXZaeU1hWVR2eE5NdVV6WndIYjVET1VEMWczSF9aMDBBaUkzbENta2VUVkhlejQyQlpPblc2bUVmc21RUW4tM1Q4TGQ3V1JxYVdPaEVUbmlCSnc?oc=5",
-      "fuente": "Portafolio.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T04:05:23+00:00",
+      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
+      "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T19:49:00+00:00",
+      "resumen": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. Tras conocerse los ciberataques a Redsys y a la plataforma de pagos de Indra, Aena y SEUR han confirmado que también han sufrido incidentes de seguridad . El gestor aeroportuario investiga u",
+      "id": "d71156d8a4a8647c"
+    },
+    {
+      "titulo": "Avance médico en Bogotá: realizan el primer trasplante renal con tecnología 3D 4K en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGgxaTBEYzdvXzVlTC1pSVFwQjh5Zkk5OE1ob1Y2bVN3Y0JGaU1yamZPeTNzZjE5Vm51QnV0ZnFqdUpFTVZVUmJZSXRPRWp2MHFZWERIRzhMaUdpWll3WXJfOS1Jc2RfaVBmdlpmUldZU1ZOb0QtYUM4c1FlQWRXNkJreGVtREZHTzljUHNFeHhZWXlSS3VaYUNacFIzOWNiTnfSAaIBQVVfeXFMT2dtTUlBTl9kUkRHTW5vVXNOT2hrbmUydEpjNlBNUFBPWW93bkdDSk15aER6SjRNYlA2bFBiM0h1a2lDb1FvWVlwVjRtRU9Wb2VxY0lYVS01bElmMWZLX3BFV2ZJRnV0aTB2RktYYy1vZWZ0R01vOFpRZkVsTGg0bGhqVHp5QU5zdlJ0Y1J4V2wzcUdBOXpyZ0xvUHpWS0Vla0Jn?oc=5",
+      "fuente": "La FM",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T19:41:15+00:00",
       "resumen": "",
-      "id": "28e5940ddda8cb74"
+      "id": "48ead67ff275c78e"
     },
     {
       "titulo": "Hungría ofrece becas de pregrado, maestría y doctorado para bogotanos",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEVzNWFmOGJtdHYtRGxaWWcyVlF2eDRWaURnY0lCR21fMlFZWDZIdEdLZV9HMTZOSTY2YXBWQkRKX0c5WmQwMW5GaFk5S09IcnJNZXdGN3k0SjM0Wi1oV25DUFdwYXQwQmxwV1JCalNmN1ROWHg4TEppRU12M1lYQjVkVDBIMzE1WXRqRmFJNy1ZZ2VEcmdoQ0Y1QzJ0cVRuZ0k3VFRRUWlSRTZXenFrZjlfcGhmUQ?oc=5",
       "fuente": "Bogota.gov.co",
       "categoria": "Educación",
-      "fecha": "2026-12-16T03:01:48+00:00",
+      "fecha": "2026-12-16T19:40:06+00:00",
       "resumen": "",
       "id": "ef1aed617e8d9d59"
     },
     {
-      "titulo": "MinEducación reunió a los secretarios de Educación del país para impulsar la gestión territorial y avanzar en la transformación del sector",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWWRMZmItb1JCbUhMRWhYcTJ0NWVTd0wtcHFkbGFmUklkQUg0SXJCUzNBNEtuaDFObnRDQlZHU3lrTmN2SnI0TTBFMWQtNllDQTVSYjRGbGlhbmRFbUNoQUVJU0g4clRMa2ljNmd1VFpuRkJiN09DNlI1aUNNeFdIX3czM2pmQ0RPT3VnaG50S0Z4UF9zdVFlV0FHa3BVQzhNRUcwaG5JWVN0LWZMLWpzMkhmLVdISXhpTENHcHhhaGNCTEs3N1V1MEZsU2RzMk1WeEhoRVBUMmQxTFRxV3VBQlZiNkh5SWNVQ18yRjBNcEhaRXY4VjNQemdZZThBQk1Rc1FTckhCbktaV09mcVJnT3l0YV9oUVVtM2x3OXZqVXJiRDl2TnhPV08xMjF2VGVm?oc=5",
+      "titulo": "Mazda CX-5 Híbrida: así se siente su nueva tecnología en ciudad y carretera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFRUNHJrQ00wejhtSmpBN1JuZC11WjdDV1ptX0dGcmV5OW5WZVAtclBxVjktZVRNQjZsejI4VzczT0RfOF81X2xSalMzMVM5WmhOaGY4QXBoeDFxOWpIdkFRQmx1UnBPVE5rOHBWQlg2cVJTdHVZUXlYaUFSd216REt0dzBlUEphNmtMUGo4bVFOMmxmaktrM1BfV204V1VqaE9uTG91Rms?oc=5",
+      "fuente": "El Carro Colombiano",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T19:38:25+00:00",
+      "resumen": "",
+      "id": "95ec6073dc10372f"
+    },
+    {
+      "titulo": "¿Quiere estudiar una carrera en 2027? Estas universidades ofrecen becas y descuentos en matrículas",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM283clFTdzdIZkFZQUNxQV9acjB1cHNjWFdfd0YxNXVVMkhpUEZXZ2JsTFBhMGIyVy10cDN2cEJseWVrUlI0QXc3ME04Vi01RXRzSEtmMVdER0tkakZERkJXYUkwNEtiMWFCLXFEYk9OcURReEZVVXVvam1OZUh2eEdXdVlxazZubmpvUUVpLTBWS3ZQRHJ3U2w1NGFUV2J5Tk12Z0hYVlJid1VHTzR4Qlk3LUp5d3g4WWY1WmFJbUJ6cmo5SThTWGdqamVBWl9VUGk1ZlVINWQzSEl2V0HSAesBQVVfeXFMTlRxUW5KWWJjdldWSTlCTnUzMnBqNHBrT1kzQnBzdnZ0TTYyVzdlckI5eHdxVUFLdk1BTG5tUy1PNVgzZ3RicE1QSUx0YmFoX3ZIWWw1MHJlOEVoWkttbkxyQlFHd1o2SU90T3pkeWhzb25oVFVLM09nbFRGckpmN0lxTS1Wc1BzOWY5MUIyUFg3V0lBbkhvWnoyRU5sc2NobWdOT3hJLWR6NnVqWGtSRUxwRElrcEY4aGt5VllodUFpSWFOTmZpVjQyaE5XRm5QV0c1Sk5tQTZwbkJFRU5WVFMtNWxkUGloN3ZfMA?oc=5",
+      "fuente": "Blu Radio",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T19:29:44+00:00",
+      "resumen": "",
+      "id": "2979f7c2bdfa39cb"
+    },
+    {
+      "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
+      "url": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T19:01:26+00:00",
+      "resumen": "Si pagaste por internet a finales de noviembre tecleando los datos de tu tarjeta, es posible que estos días te preguntes si sigue siendo segura. Redsys, la empresa de los bancos que procesa buena parte de los pagos en España, ha reconocido un ciberataque que dejó expuestos los da",
+      "id": "73e6e3adca4900c3"
+    },
+    {
+      "titulo": "El DANE midió 8,53 % más costos en las instituciones de educación superior: las públicas subieron 9,16 % y las privadas, 7,93 %",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5scUNqRmZONXNsa1pVOUZiNE1YM0ZaRFpyYnVhS3duU1JJNXBBY1NOU3h1aWszSE5sWVNtd1BuZUxIUEppMUZDNDlNUTJPS0xFREpLR0gwbzZ0ZUstMDFRQ1J5czBuUQ?oc=5",
+      "fuente": "Mas Colombia",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T18:57:07+00:00",
+      "resumen": "",
+      "id": "a77a2412a43697ca"
+    },
+    {
+      "titulo": "Valencia pone a prueba un aerotaxi sin piloto para rescatar heridos",
+      "url": "https://www.xataka.com/movilidad/valencia-pone-a-prueba-aerotaxi-piloto-para-rescatar-heridos",
+      "fuente": "Xataka",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T17:18:38+00:00",
+      "resumen": "Un aerotaxi eléctrico autónomo ha participado por primera vez en España en un simulacro de emergencias, según la Universidad Politécnica de Valencia (UPV). Ocurrió el 3 de diciembre en el polígono industrial Les Carrasses de Llíria, Valencia, en la demo del proyecto ALAIRE, que c",
+      "id": "680ee355f137a326"
+    },
+    {
+      "titulo": "Entre no tener móvil y el primer smartphone para niños hay un paso intermedio: los relojes inteligentes como estos de imoo",
+      "url": "https://www.xataka.com/seleccion/no-tener-movil-primer-smartphone-para-ninos-hay-paso-intermedio-relojes-inteligentes-como-estos-imoo",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T17:15:58+00:00",
+      "resumen": "No es nada fácil elegir el momento perfecto para comprarle a un niño o preadolescente su primer móvil. Las necesidades de cada familia son diferentes y lo que buscamos no es necesariamente que nuestros hijos tengan acceso a todo lo que ofrece un smartphone. En esas tempranas edad",
+      "id": "f9235fc7a59fb8a1"
+    },
+    {
+      "titulo": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI",
+      "url": "https://www.xataka.com/televisores/ia-no-solo-ha-acelerado-ciberataques-tambien-ha-ayudado-a-saltarse-proteccion-anticopia-hdmi",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T17:10:00+00:00",
+      "resumen": "El investigador de ciberseguridad Xusheng Li ha conseguido saltarse el sistema de cifrado que protege las películas y series que se visualizan en televisores y monitores conectados mediante un cable HDMI . En realidad, el investigador solo ha sido el cerebro de la investigación (",
+      "id": "8ce49a9905ef0057"
+    },
+    {
+      "titulo": "A precio de outlet en Amazon este portátil económico de la marca HP que es ideal para estudiantes",
+      "url": "https://www.xataka.com/seleccion/a-precio-outlet-amazon-este-portatil-economico-marca-hp-que-ideal-para-estudiantes",
+      "fuente": "Xataka",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T16:45:55+00:00",
+      "resumen": "A la hora de comprar un ordenador portátil debemos tener claro para qué lo vamos a utilizar. Si, sobre todo, vamos a escribir texto, navegar por Internet y editar algunas imágenes, podemos encontrar ordenadores tan económicos como el HP 15-fc1009nsx que ahora se encuentra de ofer",
+      "id": "f3a7cba21df97f24"
+    },
+    {
+      "titulo": "Primer trasplante renal con exoscopio 3D 4K en Colombia: así funciona esta tecnología",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1dudGlIcHQyejBHYl9pTmhCdUZDNTJGTmEySTdfb1hsZVRvYTZNaDdwQndHc3FYWF9xVnFXWDRGQUdQVmh4LTlEdzFMbDFQa0RJNGxTcEZGMnp2MklmOUdVM3c3LU85M2dGLVc5eTJYTjE5bnVSazZNQURfVFB4Rk5RQXRPMDlHYzVtMXl0bldDQTNpMWFnZ0xqTWdfSmJwNUwyVHczSVAwejNOakHSAa4BQVVfeXFMUEtYcnZMTUNOZW9uSC1IRDd1MU1RU2FTbWJoUkJEZkFOZzNscnlkLXlUNDFuSkZYOU1wbVFmYWZnTVdpOTFXU1JzbWZBYS1FU01yOWZMSUpSUDdKQnpBNVJhSTJ5Y1RXaWlqUVQxMF94NkxJQXlMc0VPWHludjB4TVZSMU5aaUFnRzZzSVlhVGFJcTNGVnJKb0xmZXdraWl0bGFBT0JiWVdJN19aQTBR?oc=5",
+      "fuente": "La FM",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T16:45:55+00:00",
+      "resumen": "",
+      "id": "b9a7bb3dab5802a2"
+    },
+    {
+      "titulo": "Mientras SpaceX sueña con un millón de satélites, Europa prueba otra idea: que los satélites se agrupen para pensar por sí mismos",
+      "url": "https://www.xataka.com/espacio/spacex-suena-millon-satelites-europa-prueba-otra-idea-que-satelites-se-agrupen-para-pensar-mismos",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T16:35:52+00:00",
+      "resumen": "La IA está avanzando cada vez más aquí en la Tierra, por eso no es raro que ya haya compañías que quieren llevarla al espacio. Algunas, como SpaceX, han empezado a trabajar para colocar centros de datos en la órbita terrestre mediante una constelación con un millón de satélites .",
+      "id": "073542133bed138f"
+    },
+    {
+      "titulo": "Atlántico reconoce a estudiantes y colegios destacados en la Excelencia Educativa 2026",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVl9taGVsMzBwb2VFZ25CQXhkX196WVJ2OFo3NnA1Znhpc05tdmpLZ3VyRHRtUVdTVEJjSmhIZXZxOGtIM2l1SmVIczRiR2pnakp3M25DdFM2eGFyUWRJWUJoR2F2REZMdzFIc0I0VTJ1OGY4QUtTSjBiVW8wbzdac2JtWWc0QWRyckxscEwwcjRSQTZlWWw0MzdQMmdvNzZYdkoxc2JOYmt0UzFnZVpLd1UzR0dNRmtWY0JCOHhGeVNsbGhXc0E?oc=5",
+      "fuente": "Diario La Libertad",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T15:23:16+00:00",
+      "resumen": "",
+      "id": "169a5eae6f687886"
+    },
+    {
+      "titulo": "Ministerio de Educación firma con Pies Descalzos y Plan Internacional dos nuevos convenios para recuperar escuelas golpeadas por el terremoto",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOOTFjS3VmRWE5VWttcmNoQktMMkNpUTZ3cUtkWXBJeVR5UVNuUWRjRzQ1Y2xKb3FORDJIN1hjVXlzVUNRVlFLMTY4dG5oYWhxU3JwakctRGVjV2liN1VFUGpvVFlwTGFWd1lyYWhBX29jTnd3NHRrV3V5LXQzLUhrNU9lTUJyUjc3WjUyZ1hnSGRVMk9aVjg2U19GS3FzbUhnZDJiNkp3OXVhVTZ5VXRBRldId2hmb3VpVmwyX3RVNGFjM0tnM2lRUmtZSVB0a0dWQm5BNktKN1VXQWwzekdsR1ZkalJSaU9IaVdxOWgyM1JBRE10YWdJT3R6VUkxT3pHMmtJX3ZRb0NxVGprQ3lleTFfNlpvVmlOYnRaTTR3RE1yQ1JxLVh0MzhkV3JSRk5vOEt6cg?oc=5",
       "fuente": "Ministerio de Educación Nacional",
       "categoria": "Educación",
-      "fecha": "2026-12-16T01:13:30+00:00",
+      "fecha": "2026-12-16T14:19:39+00:00",
       "resumen": "",
-      "id": "8083dc4c7fd6ec33"
+      "id": "46a64ab56c77055c"
     },
     {
-      "titulo": "De San Bernardo a la universidad: la apuesta de Edwin Palomino para que estudiar sea un derecho y no un privilegio",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZU54WHdPS3lia1Y1aE9CR1p3MTNScXlMaXRzaTZPQXpubVlTUC1zUGx0alpaTTNHRHBxTjY5WGlpUXd6ZmppbEV2Z2g0UkZhaWRGU1FWQTFvTVQ3QnA1NldCNkc5NF9QUFNUdHNzbE41WGQ4VGl2QlF4bWpBQzgxUXdaZVZSeFdzQzNESUl6ZW1HNmNST3dXaUpiMHFZNFhLVUdST2RmTVotQkhHMWpobXRZVzB0RWNISFJFX2ZCU0JzWFRULW5CaHBJUVQwM01MeWNkZjFIMWI?oc=5",
-      "fuente": "Las2orillas",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T00:56:06+00:00",
-      "resumen": "",
-      "id": "513718d456a39da4"
-    },
-    {
-      "titulo": "Donde la educación me salvó, nació mi propósito de transformar vidas",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzhjdWtfTlVGSjlOMmNUVHFpTjlkTF9rTmUwOE41b3dfNF96QkRMWGlQSnhDWGM4dHZZMWR5MW9URUt2ZkZtbVJrckdVQy1sZWlLYnprSjRoQkVZSk1sb2RMdTJJRmptX0xFOE1sMEN0QzRvVkt5YzZSNXpkS2xYMlNNbG5ON3JCNjlzSDhQc3A0QTBISDdRdUIybw?oc=5",
-      "fuente": "Las2orillas",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T23:35:57+00:00",
-      "resumen": "",
-      "id": "b72dcff421d6092e"
-    },
-    {
-      "titulo": "¡Más oportunidades! Erasmo Zuleta anuncia nuevos beneficios para estudiantes y docentes",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00VzZybDd5cXVjZUdxOFliRUdDQ0VBLW5FLUVCTFlZZzR6bjVhcEhxYWJDQTZ0azJxX0J4amZSaUZLcExKNUZfZWJ3TmJyVnI3NWZkVFZIa2FlS0JpSTJBN3ZBS015aU5YNmc?oc=5",
-      "fuente": "Chica Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T23:16:41+00:00",
-      "resumen": "",
-      "id": "4d143bd94311557e"
-    },
-    {
-      "titulo": "27% de pymes peruanas sufrió ciberataques, por encima de Colombia y Chile, según ASUS",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDRzNTR4R05VeXJSNGxURVBvTThJb05kcU41U3J6YVNaU2NPSEJ6aGFLNGE0TjNnRTNBZGoycmN4elZ5WUUwZ0w3NjRqaUJCSXdfRmQycF9OSEFvbmZYb0NXWi1XZ0Zud2pPdTFqSjZpWXRlalY4OXNVZG5IbXMzSDRjYi1tcXVIZ1c4cTVWZlhGTHA4LW5qM0R6aFQ3U1hPWklVdDBkT2ljNXpMWnlsYVhfeXo?oc=5",
-      "fuente": "Serperuano",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T22:56:05+00:00",
-      "resumen": "",
-      "id": "973e38c44c937345"
-    },
-    {
-      "titulo": "Más becas, bicicletas y bilingüismo para estudiantes en 2027",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RQ3c2VjR4VjZHQTFqaVQxQkVIb2o1UGlNVThPeXRvV3BGNFFUbUt5dV90Zk95ZkJGbWhsODhvT0pEZTVVOWt0U3g4Y21EWjJ3MFNqQ0tPSXBja2NPd2hhZUlCa3FUWmh0RjRBWEpuTXluZXVZQXJScDBB?oc=5",
-      "fuente": "Chica Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T22:07:45+00:00",
-      "resumen": "",
-      "id": "00788fd18879d060"
-    },
-    {
-      "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
-      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+      "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
+      "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
       "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T22:01:59+00:00",
-      "resumen": "Si hemos seguido de cerca los avances de la robótica en los últimos años , probablemente hayamos visto alguna demostración que nos haya hecho pensar que estas máquinas están cada vez más cerca de incorporarse a nuestra vida cotidiana. La inteligencia artificial ha ampliado las po",
-      "id": "aef21ba8fea0e158"
-    },
-    {
-      "titulo": "Bienvenido a la Universidad Católica de Colombia: inicia tu historia universitaria en 2027-1",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYU5BU1h1alJuT1JrQ2FPd1VhX1pqWHViMDJnVUc2Q0lYU05VLTR1YXpOekgtV0wwaTZnMmpnck55M1NZS0xHTlNQWUpURnBWaTg5TmRYUDZuYW8wQm8zVERsVmcyUWNGMDhZZlVOSVB0Q1pweExocWQ1bXFJMTJJWTdrdTNxNDg1Y0Z1M1dPV0M4M2ZXdExIdllCLTVkbHhqQWNGMi1EbGxYVlpvMjVSRHF0RTFCNnM5OHRNWms3SEJ6eHloVUlJ?oc=5",
-      "fuente": "Universidad Católica De Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T21:54:25+00:00",
-      "resumen": "",
-      "id": "f48f52cba01b9950"
-    },
-    {
-      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
-      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T21:02:00+00:00",
-      "resumen": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que proyectaba información sobre la palma de nuestra mano y prometía ofrecernos una alternativ",
-      "id": "5d4ac6675ff78945"
-    },
-    {
-      "titulo": "IA no autorizada: 34 % de los profesionales la usa sin permiso, según Thomson Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUtMcVN1a1J1WkU3Yi02S2lZem05WjRNTG16M19wS3dhcUN4M2ZsUHhxejVUOVdZcE5nOVhiQV9mcHAzd0pmUTl0eGZzeHdfNnZ0N3B0ZlJlaDF1bzcyd3NjcUg5MXRWd0Z1ZXd5TWFHQ1dVZktRVDU4SFdZRThrZUVyN3kyemprVUdtYzl0NlhXMGJMRXEyLQ?oc=5",
-      "fuente": "Impacto TIC",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T20:57:22+00:00",
-      "resumen": "",
-      "id": "760fa9b67755dc16"
-    },
-    {
-      "titulo": "Colombia | Claro empresas lanza Claro IA, una plataforma que reúne hasta ocho modelos de inteligencia artificial para los negocio",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdDU5cjd0ZEJFREVBa2h5Uk5WUEhBcEU4dWJBbFFrdEhpdm1uV1lNN0tZcnhZOUY2SUd5bXR2b05nQ2t5NnlIRERDSWxfWlZOR08tYjNWcExVNnYtNk5FYjlLWFN1cTFUYk5qaURZcm5xdjQxNnN2ZE1Ic0xjTy1VdXYyeWVLWWdZWWlvaGc1N2JIT1VDdXdPQnJKUG1yTDA2SllZMlUyb2dUNjB0elBZTVdmdTVlYnFpU2tQSEZDV2hralBsMmtGcUNYQXlleFpaUnctWmRpQ0tTZzRLcC1leA?oc=5",
-      "fuente": "DPL News",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T20:32:17+00:00",
-      "resumen": "",
-      "id": "d80b61fb5a092fcf"
-    },
-    {
-      "titulo": "Claro lanza Claro IA, una plataforma con hasta ocho modelos de inteligencia artificial para empresas",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWVscXppWUs3V0tHY0ExalA0ak1BSXVud1VWZUNkNVM1UDNINkJMZUhxdFA2WF9YZjdSZEVzajZsUlFsc21CZHJBT1ZKbkdGSS1jcWxwak15UU04d2FJNzYyb1VGM1dLRjlqM3V4TTF1cVV4YktSd1h4emJsRGVKZ0ZNOWtJRDdfZWpjVWlWOVo0c2hPWDRwU0VLckFVczNWc3kzMDl2TE82Y29mYXpRai11MDdTZ2pmUDhxSXNOLWJQU3M?oc=5",
-      "fuente": "Revista C-Level",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T20:06:26+00:00",
-      "resumen": "",
-      "id": "76b032db1ce84899"
-    },
-    {
-      "titulo": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
-      "url": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T20:01:53+00:00",
-      "resumen": "En los últimos días hemos hablado de tarjetas robadas, de aerolíneas con datos en manos de terceros y de ministerios desconectados de urgencia. Es normal sentirse inseguro si la ciberseguridad jamás estuvo, por volumen, tan expuesta. Pero al menos podemos decir que existen medida",
-      "id": "de8337802728a09b"
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-16T13:16:00+00:00",
+      "resumen": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy pequeños antes de tirarlas a la basura (pillé la manía de mi segundo jefe). Sé que esto n",
+      "id": "e77841abec3b8dab"
     },
     {
       "titulo": "¿Se puede ganar más de USD 55.000 trabajando en ciberseguridad?",
@@ -200,15 +209,6 @@
       "id": "7c1a6507952a1ccd"
     },
     {
-      "titulo": "Cada diciembre compramos la misma cantidad que el resto de meses, pero pagamos un 18,9% más: así es funciona el sobrecoste de la cesta de la compra",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-15T15:31:57+00:00",
-      "resumen": "En Navidad gastamos más. Mucho más. Y no solo lo dice el sentido común, sino también los datos. La cesta de la compra pesa casi lo mismo que la media del resto de meses, pero nos cuesta 1.394 millones de euros más. La primera intuición es que, en fin, los precios suben como la es",
-      "id": "6211299fb7e69eb8"
-    },
-    {
       "titulo": "Cuánto gana un profesional de ciberseguridad en Latinoamérica: los salarios pueden superar los USD 55.000 anuales",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVGltLU8zTVZ4blRWekJ0dlU2TnFSR01YdVFwOHpWRmVKYV9VTFRYdW5pZ2NXYmh4ZDB0bDhFYUlKSHZwUGJNLXdyOVJrVkZCNnNIX0FXbHRGTXVzTXBsbVFHRWVOZkw5YWxGUnNXdTE0cEVFQWduYVJ0a3ZoM3hpZFIyaWhCaHFMZi1oM0dHQTZfYUNwRlBEZGVBem0zTElPSjdtUGVmNE94cDlsMy1CRUxTZ3gxWkhLSXFXTmFSMS1IaElUQkFZX1F0aG0tOE4wM2UyN1J5eDJKUFZpVEp1NFlDNHBLaWU10gGDAkFVX3lxTE1jNjNyYm9QUkRJR01Tek5DZENBWFJRWE9ETUNlb2VUb0pWcVZ1NzB1dzNNRFlDQWEyTVBzdk9XSDFhRGs4clQ1VjB6aFpLU3htUFBSNXJfbUVleWpZRHZmRzI4aVFLUTVqblh0dEVSUDZMRlp3dU9ZNmRnR0xDRXdjZzh6dzl6NW5seVdpLUNFMWUyekRkYkJIdDdOME9GMERfc2NHejR0YVJjWV9HenFubHVxTG42bmpHamUtLXpyanUxc3JiTXhxMGl4Q0s1ZmVzVnVaUkJWTzY0dWloSVdFZUk4Y0tVd3RRVmlQTkhuMUZGX2lIWHB0b0dEOTRkUXFXZFk?oc=5",
       "fuente": "Infobae",
@@ -218,22 +218,13 @@
       "id": "9ea66f8e95be1e1c"
     },
     {
-      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
-      "fuente": "ENTER.CO",
+      "titulo": "SIC sanciona a Claro Colombia por uso de datos personales sin autorización para ofertas comerciales a usuarios de la competencia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMjctaTNxZ1BabWtQYlZqeUtvcTRMdUZIb1NFd2xQc0tIZ0kzbDJ0NzlzMVhFSWxxS1JOcmZvSV9JRUhtN0lKbXdZaV9YT0RHenJGb3NPTUpaOWU1MXZOUWFDZUFVZ0dZRmxhaVAwcEJXeWlGZTgtWVcydXhsU3d4X09jaFZJYjNueFFTY1JkcEZtckU2bDZJUmRuV2F1d0dzeE1IZjF2ZEdsWHdfcWRTQjBLUkZ1UWVyazR2amdBbTZja0NKYU9yUmNzWURzaDdX0gHWAUFVX3lxTE54LVdFbGZGYnlCUV9PNXhzdkotSWgxaGxOeG5BbXlXd0M0ZWJORTBtYUwzaGtpVHFVcm5FTUo3UHhMYVIzR1ZJZmNGU0wtU1FKclZ3SG96UmE0VWdzNkpVTzNQcmhYX3N4SGNHSEFPN1BqMzNTYWtfUDY0aDlBRzJYSFNOOW01d2E1eFJ4RmFFVXFWeGx0VnFQS3hha3QyNUdILTluVUNoOTNEMnY4RVhIWEdvbTlhbEM1TFRJWEZBc3QwNVl0VS15THNIcTFPRjNRQVZ0QXc?oc=5",
+      "fuente": "Pulzo",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-14T19:18:08+00:00",
+      "fecha": "2026-12-15T08:00:00+00:00",
       "resumen": "",
-      "id": "5b4fcc020141ec3d"
-    },
-    {
-      "titulo": "Asocapitales y Resecurity se alían para apoyar a las capitales en ciberseguridad y capacitar a jóvenes talentos en inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTMwOHlOdFlPNDRuMDNFd1NiVUJsUVhoZFBrSDhsV0publByYjNfVkhnQlpIdnVwX013MFEzTzdWY2M0Uy05UllheFpHNlZVd1FfMjB3Ykx5Sml5bVVzY0hoZTZiZ1Y4N2xqVHMwbm5VOXJ1MnhFVDZnZmY0MERrbGEtaGpZNHZiVUwzdV9YLWc2WTQtQTBzZHV3QUpRSEpXU0RMMUdHMGxGSGd0OHVxTGtsMEtzaFRTWHpvcHZMdm5PVHc?oc=5",
-      "fuente": "Asocapitales",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-14T15:54:53+00:00",
-      "resumen": "",
-      "id": "57c883f7c2a9f4f9"
+      "id": "89e336853625cc2c"
     }
   ]
 }
