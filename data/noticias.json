@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-16T15:07:32-05:00",
+  "actualizado": "2026-12-16T18:56:19-05:00",
   "ventana_horas": 48,
-  "total": 20,
+  "total": 11,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -11,20 +11,20 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": true,
-      "items": 1
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": true,
-      "items": 3
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
-      "ok": true,
-      "items": 65
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "fuente": "Xataka",
@@ -35,25 +35,34 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
-      "ok": true,
-      "items": 63
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
-      "ok": true,
-      "items": 7
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "noticias": [
     {
-      "titulo": "Universidad de Cundinamarca: así es el modelo educativo detrás de su acreditación de alta calidad",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN3pZaFlqclNFQmxmTTJjbG9DMGZoOWdSdmVZbWc5TEowTnFyaHpjazhYaTNfSlRRamNNWXhBSXZkX3hKLTQyblN5NUNkdnRNU0ctQ3MwcDZVdHlSeVgzdDdTYzdCME14MU5LaTBmd0FRWDEyNkNfMU85aXJNWkFyY3JkU0w5bDJaTUJzZGVfbWFxZlIzMjBHbWdLeDJHLXVLdkRKRmJ5Qk9PSnRCWUlhMmJGVFlheUsza2NoSTR2Y1JzdGloR1FWdDVWeVFGX2M1RHlGWkt3Ml9iS0ZDTkRhRHhkYnZRQdIB6wFBVV95cUxOdWZveFV2WDYxT2NyN3pVTnpIT0hPU0tkLTZzMXByWFdvQ0lJcEhKazdMcW0tUXllTUpRc3lWQmdKT1N6a09TbnR3eUcxLV9LQjdOYTlFYUdidkxyTFRac1hBUWJfeUFTSVVqWmRYZU9rVDJlTFlEVklOV2J4SnQ0ZnhpbmR1VWE0R1lJYUxlTE9pQmRZd1lUMEM1SXlfUVM1aUd6RERkbjdHdDlZWV81YktLcUJxQUIyeWE2TVlNTEt1bmFyQjlJUW5wSDFjd0h6aGV3SFBJOGw4YnZ6aWZxcjhYNHBBcTdJVlJj?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T19:58:09+00:00",
-      "resumen": "",
-      "id": "092918c82a4ec22c"
+      "titulo": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
+      "url": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T22:54:27+00:00",
+      "resumen": "Desde hace más de tres años, un pequeño empresario de Kansas mantiene una disputa legal con Airbnb por una marca comercial. A un lado están los abogados de una de las plataformas de alojamiento más conocidas del mundo y, al otro, un hombre que, según cuenta él mismo, no tiene exp",
+      "id": "87981db3408f0b16"
+    },
+    {
+      "titulo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
+      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T20:30:05+00:00",
+      "resumen": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las compañías que están detrás de estos servicios desarrollan y ponen a prueba modelos",
+      "id": "4259b610b23cca99"
     },
     {
       "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
@@ -61,44 +70,8 @@
       "fuente": "Xataka",
       "categoria": "Tecnología",
       "fecha": "2026-12-16T19:49:00+00:00",
-      "resumen": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. Tras conocerse los ciberataques a Redsys y a la plataforma de pagos de Indra, Aena y SEUR han confirmado que también han sufrido incidentes de seguridad . El gestor aeroportuario investiga u",
+      "resumen": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han confirmado que también han sufrido incidentes de seguridad . El gestor aeroportuari",
       "id": "d71156d8a4a8647c"
-    },
-    {
-      "titulo": "Avance médico en Bogotá: realizan el primer trasplante renal con tecnología 3D 4K en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGgxaTBEYzdvXzVlTC1pSVFwQjh5Zkk5OE1ob1Y2bVN3Y0JGaU1yamZPeTNzZjE5Vm51QnV0ZnFqdUpFTVZVUmJZSXRPRWp2MHFZWERIRzhMaUdpWll3WXJfOS1Jc2RfaVBmdlpmUldZU1ZOb0QtYUM4c1FlQWRXNkJreGVtREZHTzljUHNFeHhZWXlSS3VaYUNacFIzOWNiTnfSAaIBQVVfeXFMT2dtTUlBTl9kUkRHTW5vVXNOT2hrbmUydEpjNlBNUFBPWW93bkdDSk15aER6SjRNYlA2bFBiM0h1a2lDb1FvWVlwVjRtRU9Wb2VxY0lYVS01bElmMWZLX3BFV2ZJRnV0aTB2RktYYy1vZWZ0R01vOFpRZkVsTGg0bGhqVHp5QU5zdlJ0Y1J4V2wzcUdBOXpyZ0xvUHpWS0Vla0Jn?oc=5",
-      "fuente": "La FM",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T19:41:15+00:00",
-      "resumen": "",
-      "id": "48ead67ff275c78e"
-    },
-    {
-      "titulo": "Hungría ofrece becas de pregrado, maestría y doctorado para bogotanos",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEVzNWFmOGJtdHYtRGxaWWcyVlF2eDRWaURnY0lCR21fMlFZWDZIdEdLZV9HMTZOSTY2YXBWQkRKX0c5WmQwMW5GaFk5S09IcnJNZXdGN3k0SjM0Wi1oV25DUFdwYXQwQmxwV1JCalNmN1ROWHg4TEppRU12M1lYQjVkVDBIMzE1WXRqRmFJNy1ZZ2VEcmdoQ0Y1QzJ0cVRuZ0k3VFRRUWlSRTZXenFrZjlfcGhmUQ?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T19:40:06+00:00",
-      "resumen": "",
-      "id": "ef1aed617e8d9d59"
-    },
-    {
-      "titulo": "Mazda CX-5 Híbrida: así se siente su nueva tecnología en ciudad y carretera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFRUNHJrQ00wejhtSmpBN1JuZC11WjdDV1ptX0dGcmV5OW5WZVAtclBxVjktZVRNQjZsejI4VzczT0RfOF81X2xSalMzMVM5WmhOaGY4QXBoeDFxOWpIdkFRQmx1UnBPVE5rOHBWQlg2cVJTdHVZUXlYaUFSd216REt0dzBlUEphNmtMUGo4bVFOMmxmaktrM1BfV204V1VqaE9uTG91Rms?oc=5",
-      "fuente": "El Carro Colombiano",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T19:38:25+00:00",
-      "resumen": "",
-      "id": "95ec6073dc10372f"
-    },
-    {
-      "titulo": "¿Quiere estudiar una carrera en 2027? Estas universidades ofrecen becas y descuentos en matrículas",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNM283clFTdzdIZkFZQUNxQV9acjB1cHNjWFdfd0YxNXVVMkhpUEZXZ2JsTFBhMGIyVy10cDN2cEJseWVrUlI0QXc3ME04Vi01RXRzSEtmMVdER0tkakZERkJXYUkwNEtiMWFCLXFEYk9OcURReEZVVXVvam1OZUh2eEdXdVlxazZubmpvUUVpLTBWS3ZQRHJ3U2w1NGFUV2J5Tk12Z0hYVlJid1VHTzR4Qlk3LUp5d3g4WWY1WmFJbUJ6cmo5SThTWGdqamVBWl9VUGk1ZlVINWQzSEl2V0HSAesBQVVfeXFMTlRxUW5KWWJjdldWSTlCTnUzMnBqNHBrT1kzQnBzdnZ0TTYyVzdlckI5eHdxVUFLdk1BTG5tUy1PNVgzZ3RicE1QSUx0YmFoX3ZIWWw1MHJlOEVoWkttbkxyQlFHd1o2SU90T3pkeWhzb25oVFVLM09nbFRGckpmN0lxTS1Wc1BzOWY5MUIyUFg3V0lBbkhvWnoyRU5sc2NobWdOT3hJLWR6NnVqWGtSRUxwRElrcEY4aGt5VllodUFpSWFOTmZpVjQyaE5XRm5QV0c1Sk5tQTZwbkJFRU5WVFMtNWxkUGloN3ZfMA?oc=5",
-      "fuente": "Blu Radio",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T19:29:44+00:00",
-      "resumen": "",
-      "id": "2979f7c2bdfa39cb"
     },
     {
       "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
@@ -108,15 +81,6 @@
       "fecha": "2026-12-16T19:01:26+00:00",
       "resumen": "Si pagaste por internet a finales de noviembre tecleando los datos de tu tarjeta, es posible que estos días te preguntes si sigue siendo segura. Redsys, la empresa de los bancos que procesa buena parte de los pagos en España, ha reconocido un ciberataque que dejó expuestos los da",
       "id": "73e6e3adca4900c3"
-    },
-    {
-      "titulo": "El DANE midió 8,53 % más costos en las instituciones de educación superior: las públicas subieron 9,16 % y las privadas, 7,93 %",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5scUNqRmZONXNsa1pVOUZiNE1YM0ZaRFpyYnVhS3duU1JJNXBBY1NOU3h1aWszSE5sWVNtd1BuZUxIUEppMUZDNDlNUTJPS0xFREpLR0gwbzZ0ZUstMDFRQ1J5czBuUQ?oc=5",
-      "fuente": "Mas Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T18:57:07+00:00",
-      "resumen": "",
-      "id": "a77a2412a43697ca"
     },
     {
       "titulo": "Valencia pone a prueba un aerotaxi sin piloto para rescatar heridos",
@@ -155,15 +119,6 @@
       "id": "f3a7cba21df97f24"
     },
     {
-      "titulo": "Primer trasplante renal con exoscopio 3D 4K en Colombia: así funciona esta tecnología",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1dudGlIcHQyejBHYl9pTmhCdUZDNTJGTmEySTdfb1hsZVRvYTZNaDdwQndHc3FYWF9xVnFXWDRGQUdQVmh4LTlEdzFMbDFQa0RJNGxTcEZGMnp2MklmOUdVM3c3LU85M2dGLVc5eTJYTjE5bnVSazZNQURfVFB4Rk5RQXRPMDlHYzVtMXl0bldDQTNpMWFnZ0xqTWdfSmJwNUwyVHczSVAwejNOakHSAa4BQVVfeXFMUEtYcnZMTUNOZW9uSC1IRDd1MU1RU2FTbWJoUkJEZkFOZzNscnlkLXlUNDFuSkZYOU1wbVFmYWZnTVdpOTFXU1JzbWZBYS1FU01yOWZMSUpSUDdKQnpBNVJhSTJ5Y1RXaWlqUVQxMF94NkxJQXlMc0VPWHludjB4TVZSMU5aaUFnRzZzSVlhVGFJcTNGVnJKb0xmZXdraWl0bGFBT0JiWVdJN19aQTBR?oc=5",
-      "fuente": "La FM",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T16:45:55+00:00",
-      "resumen": "",
-      "id": "b9a7bb3dab5802a2"
-    },
-    {
       "titulo": "Mientras SpaceX sueña con un millón de satélites, Europa prueba otra idea: que los satélites se agrupen para pensar por sí mismos",
       "url": "https://www.xataka.com/espacio/spacex-suena-millon-satelites-europa-prueba-otra-idea-que-satelites-se-agrupen-para-pensar-mismos",
       "fuente": "Xataka",
@@ -173,22 +128,13 @@
       "id": "073542133bed138f"
     },
     {
-      "titulo": "Atlántico reconoce a estudiantes y colegios destacados en la Excelencia Educativa 2026",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVl9taGVsMzBwb2VFZ25CQXhkX196WVJ2OFo3NnA1Znhpc05tdmpLZ3VyRHRtUVdTVEJjSmhIZXZxOGtIM2l1SmVIczRiR2pnakp3M25DdFM2eGFyUWRJWUJoR2F2REZMdzFIc0I0VTJ1OGY4QUtTSjBiVW8wbzdac2JtWWc0QWRyckxscEwwcjRSQTZlWWw0MzdQMmdvNzZYdkoxc2JOYmt0UzFnZVpLd1UzR0dNRmtWY0JCOHhGeVNsbGhXc0E?oc=5",
-      "fuente": "Diario La Libertad",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T15:23:16+00:00",
-      "resumen": "",
-      "id": "169a5eae6f687886"
-    },
-    {
-      "titulo": "Ministerio de Educación firma con Pies Descalzos y Plan Internacional dos nuevos convenios para recuperar escuelas golpeadas por el terremoto",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOOTFjS3VmRWE5VWttcmNoQktMMkNpUTZ3cUtkWXBJeVR5UVNuUWRjRzQ1Y2xKb3FORDJIN1hjVXlzVUNRVlFLMTY4dG5oYWhxU3JwakctRGVjV2liN1VFUGpvVFlwTGFWd1lyYWhBX29jTnd3NHRrV3V5LXQzLUhrNU9lTUJyUjc3WjUyZ1hnSGRVMk9aVjg2U19GS3FzbUhnZDJiNkp3OXVhVTZ5VXRBRldId2hmb3VpVmwyX3RVNGFjM0tnM2lRUmtZSVB0a0dWQm5BNktKN1VXQWwzekdsR1ZkalJSaU9IaVdxOWgyM1JBRE10YWdJT3R6VUkxT3pHMmtJX3ZRb0NxVGprQ3lleTFfNlpvVmlOYnRaTTR3RE1yQ1JxLVh0MzhkV3JSRk5vOEt6cg?oc=5",
-      "fuente": "Ministerio de Educación Nacional",
-      "categoria": "Educación",
-      "fecha": "2026-12-16T14:19:39+00:00",
-      "resumen": "",
-      "id": "46a64ab56c77055c"
+      "titulo": "Apple era la misma en todo el mundo. Ahora cada gobierno está consiguiendo la suya",
+      "url": "https://www.xataka.com/empresas-y-economia/apple-era-todo-mundo-ahora-cada-gobierno-esta-consiguiendo-suya",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T15:01:56+00:00",
+      "resumen": "Comprar un iPhone en Tokio, en San Francisco o en Valencia daba prácticamente igual. Podían cambiaban las bandas de radio, el adaptador de carga (cuando venía en la caja) o el obturador de la cámara, que en Japón suena siempre, aunque el móvil esté en silencio . Todo lo demás era",
+      "id": "c99973fac001610c"
     },
     {
       "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
@@ -198,33 +144,6 @@
       "fecha": "2026-12-16T13:16:00+00:00",
       "resumen": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy pequeños antes de tirarlas a la basura (pillé la manía de mi segundo jefe). Sé que esto n",
       "id": "e77841abec3b8dab"
-    },
-    {
-      "titulo": "¿Se puede ganar más de USD 55.000 trabajando en ciberseguridad?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGdrYnpCZTRPV2traHJhZnRjbUpfYXVPd0JENEJfbzl0d1FYbGVQR0xkUk9OMUFOdzJRNTZWSHdvRUxlRHJKeWc3Q2FPN05iSDVCUXAxUngzRGlkZkhQUjVMdmNmNXN0U200N0ZseENwNDZfdkY2cU1tSkd1TUpWU3g0cUk0LVBmZk5sN2IzTGN3eElXT2pj0gGcAUFVX3lxTE9zc1BDdzFoTU5KczMxUXhwanY5VGUtTUpldHVpTGdWWjBPSk5CRXF1Sk5TbGtDYWJLT0xQQ3Nja0p3d1p1aVBPTWZHOHRMN2NaZjYyUjZlY0VPUTk0VGJabVMtSHVhUi0ydVIyeGtRei1ET0FDMXhnVFQ3dmlqLTk0QUlxbk5NSEt4YXRHXy1VcTBaQ2hBTEZMNnUyZA?oc=5",
-      "fuente": "FM Mundo",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-15T17:50:00+00:00",
-      "resumen": "",
-      "id": "7c1a6507952a1ccd"
-    },
-    {
-      "titulo": "Cuánto gana un profesional de ciberseguridad en Latinoamérica: los salarios pueden superar los USD 55.000 anuales",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVGltLU8zTVZ4blRWekJ0dlU2TnFSR01YdVFwOHpWRmVKYV9VTFRYdW5pZ2NXYmh4ZDB0bDhFYUlKSHZwUGJNLXdyOVJrVkZCNnNIX0FXbHRGTXVzTXBsbVFHRWVOZkw5YWxGUnNXdTE0cEVFQWduYVJ0a3ZoM3hpZFIyaWhCaHFMZi1oM0dHQTZfYUNwRlBEZGVBem0zTElPSjdtUGVmNE94cDlsMy1CRUxTZ3gxWkhLSXFXTmFSMS1IaElUQkFZX1F0aG0tOE4wM2UyN1J5eDJKUFZpVEp1NFlDNHBLaWU10gGDAkFVX3lxTE1jNjNyYm9QUkRJR01Tek5DZENBWFJRWE9ETUNlb2VUb0pWcVZ1NzB1dzNNRFlDQWEyTVBzdk9XSDFhRGs4clQ1VjB6aFpLU3htUFBSNXJfbUVleWpZRHZmRzI4aVFLUTVqblh0dEVSUDZMRlp3dU9ZNmRnR0xDRXdjZzh6dzl6NW5seVdpLUNFMWUyekRkYkJIdDdOME9GMERfc2NHejR0YVJjWV9HenFubHVxTG42bmpHamUtLXpyanUxc3JiTXhxMGl4Q0s1ZmVzVnVaUkJWTzY0dWloSVdFZUk4Y0tVd3RRVmlQTkhuMUZGX2lIWHB0b0dEOTRkUXFXZFk?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-15T11:58:00+00:00",
-      "resumen": "",
-      "id": "9ea66f8e95be1e1c"
-    },
-    {
-      "titulo": "SIC sanciona a Claro Colombia por uso de datos personales sin autorización para ofertas comerciales a usuarios de la competencia",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMjctaTNxZ1BabWtQYlZqeUtvcTRMdUZIb1NFd2xQc0tIZ0kzbDJ0NzlzMVhFSWxxS1JOcmZvSV9JRUhtN0lKbXdZaV9YT0RHenJGb3NPTUpaOWU1MXZOUWFDZUFVZ0dZRmxhaVAwcEJXeWlGZTgtWVcydXhsU3d4X09jaFZJYjNueFFTY1JkcEZtckU2bDZJUmRuV2F1d0dzeE1IZjF2ZEdsWHdfcWRTQjBLUkZ1UWVyazR2amdBbTZja0NKYU9yUmNzWURzaDdX0gHWAUFVX3lxTE54LVdFbGZGYnlCUV9PNXhzdkotSWgxaGxOeG5BbXlXd0M0ZWJORTBtYUwzaGtpVHFVcm5FTUo3UHhMYVIzR1ZJZmNGU0wtU1FKclZ3SG96UmE0VWdzNkpVTzNQcmhYX3N4SGNHSEFPN1BqMzNTYWtfUDY0aDlBRzJYSFNOOW01d2E1eFJ4RmFFVXFWeGx0VnFQS3hha3QyNUdILTluVUNoOTNEMnY4RVhIWEdvbTlhbEM1TFRJWEZBc3QwNVl0VS15THNIcTFPRjNRQVZ0QXc?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-15T08:00:00+00:00",
-      "resumen": "",
-      "id": "89e336853625cc2c"
     }
   ]
 }
