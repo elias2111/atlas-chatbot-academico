@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-15T08:48:16-05:00",
+  "actualizado": "2026-12-15T23:55:00-05:00",
   "ventana_horas": 48,
-  "total": 21,
+  "total": 17,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -17,14 +17,14 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": true,
-      "items": 3
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
-      "ok": true,
-      "items": 64
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "fuente": "Xataka",
@@ -36,204 +36,168 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 55
+      "items": 60
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 9
+      "items": 10
     }
   ],
   "noticias": [
     {
-      "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
-      "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T13:22:44+00:00",
-      "resumen": "Google ha empezado a desplegar la nueva interfaz de Android Auto que presentó en mayo. El rediseño es de los más profundos que la plataforma ha recibido en mucho tiempo, y de momento solo llega a quienes forman parte del programa beta de forma gradual. Se espera que la versión es",
-      "id": "22804f9580e908fd"
-    },
-    {
-      "titulo": "Cómo activar ChatGPT Skydive en España: requisitos y pasos para controlar el Mac solo con la voz",
-      "url": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T13:01:59+00:00",
-      "resumen": "Para manejar un ordenador es necesario utilizar dos elementos: el teclado y el ratón. Puede sustituirse el primero por la voz y el segundo por un touchpad (o una pantalla táctil), pero estos dos métodos de entrada han continuado inamovibles casi desde que Steve Jobs introdujo el ",
-      "id": "eae97b840630d031"
-    },
-    {
-      "titulo": "Consejo Superior de la Universidad del Atlántico exalta la trayectoria y el legado institucional de Guillermo Rodríguez Figueroa — NoticiasBQ",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5lZDlrTlNZTGkwQlBXYTFuSFpPU3VGNnZCQ3dnNWRnWG5GcU5qNDBtdHFhbmt6XzdCeFhn?oc=5",
-      "fuente": "Howl.Link",
+      "titulo": "Un atentado contra la educación",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlFwNXEwUDlNSnFpTDVaSmpBN2xTdS11enJsUTV3Vm15NU9WQWVreWNhbGptZFpUYlhRUlY0dlJhemhycmRTc2puYWNJRi1vVkZJMWVCVnpkMXptXzI0V20zaW1uandtdkdsdnFobjhmTE9MU2RYV25UMjEtaHBTNVdxV0p4c2dx0gGOAUFVX3lxTE5vN0Jpa2s2d2pTVDBpUnFweEVhdFdtYUxsU2gyMVl2UGk4MnhzM21tbUJ4QWQxcXhxUV9OWXZaeU1hWVR2eE5NdVV6WndIYjVET1VEMWczSF9aMDBBaUkzbENta2VUVkhlejQyQlpPblc2bUVmc21RUW4tM1Q4TGQ3V1JxYVdPaEVUbmlCSnc?oc=5",
+      "fuente": "Portafolio.co",
       "categoria": "Educación",
-      "fecha": "2026-12-15T12:45:39+00:00",
+      "fecha": "2026-12-16T04:05:23+00:00",
       "resumen": "",
-      "id": "b9a76cc68b2cacb4"
+      "id": "28e5940ddda8cb74"
     },
     {
-      "titulo": "Indra ha tenido que desconectar su plataforma de pagos: un ciberataque ha puesto en jaque a Nuek",
-      "url": "https://www.xataka.com/seguridad/indra-ha-tenido-que-desconectar-su-plataforma-pagos-ciberataque-ha-puesto-jaque-a-nuek",
+      "titulo": "Hungría ofrece becas de pregrado, maestría y doctorado para bogotanos",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMEVzNWFmOGJtdHYtRGxaWWcyVlF2eDRWaURnY0lCR21fMlFZWDZIdEdLZV9HMTZOSTY2YXBWQkRKX0c5WmQwMW5GaFk5S09IcnJNZXdGN3k0SjM0Wi1oV25DUFdwYXQwQmxwV1JCalNmN1ROWHg4TEppRU12M1lYQjVkVDBIMzE1WXRqRmFJNy1ZZ2VEcmdoQ0Y1QzJ0cVRuZ0k3VFRRUWlSRTZXenFrZjlfcGhmUQ?oc=5",
+      "fuente": "Bogota.gov.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T03:01:48+00:00",
+      "resumen": "",
+      "id": "ef1aed617e8d9d59"
+    },
+    {
+      "titulo": "De San Bernardo a la universidad: la apuesta de Edwin Palomino para que estudiar sea un derecho y no un privilegio",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZU54WHdPS3lia1Y1aE9CR1p3MTNScXlMaXRzaTZPQXpubVlTUC1zUGx0alpaTTNHRHBxTjY5WGlpUXd6ZmppbEV2Z2g0UkZhaWRGU1FWQTFvTVQ3QnA1NldCNkc5NF9QUFNUdHNzbE41WGQ4VGl2QlF4bWpBQzgxUXdaZVZSeFdzQzNESUl6ZW1HNmNST3dXaUpiMHFZNFhLVUdST2RmTVotQkhHMWpobXRZVzB0RWNISFJFX2ZCU0JzWFRULW5CaHBJUVQwM01MeWNkZjFIMWI?oc=5",
+      "fuente": "Las2orillas",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T00:56:06+00:00",
+      "resumen": "",
+      "id": "513718d456a39da4"
+    },
+    {
+      "titulo": "Donde la educación me salvó, nació mi propósito de transformar vidas",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzhjdWtfTlVGSjlOMmNUVHFpTjlkTF9rTmUwOE41b3dfNF96QkRMWGlQSnhDWGM4dHZZMWR5MW9URUt2ZkZtbVJrckdVQy1sZWlLYnprSjRoQkVZSk1sb2RMdTJJRmptX0xFOE1sMEN0QzRvVkt5YzZSNXpkS2xYMlNNbG5ON3JCNjlzSDhQc3A0QTBISDdRdUIybw?oc=5",
+      "fuente": "Las2orillas",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T23:35:57+00:00",
+      "resumen": "",
+      "id": "b72dcff421d6092e"
+    },
+    {
+      "titulo": "¡Más oportunidades! Erasmo Zuleta anuncia nuevos beneficios para estudiantes y docentes",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00VzZybDd5cXVjZUdxOFliRUdDQ0VBLW5FLUVCTFlZZzR6bjVhcEhxYWJDQTZ0azJxX0J4amZSaUZLcExKNUZfZWJ3TmJyVnI3NWZkVFZIa2FlS0JpSTJBN3ZBS015aU5YNmc?oc=5",
+      "fuente": "Chica Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T23:16:41+00:00",
+      "resumen": "",
+      "id": "4d143bd94311557e"
+    },
+    {
+      "titulo": "Más becas, bicicletas y bilingüismo para estudiantes en 2027",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RQ3c2VjR4VjZHQTFqaVQxQkVIb2o1UGlNVThPeXRvV3BGNFFUbUt5dV90Zk95ZkJGbWhsODhvT0pEZTVVOWt0U3g4Y21EWjJ3MFNqQ0tPSXBja2NPd2hhZUlCa3FUWmh0RjRBWEpuTXluZXVZQXJScDBB?oc=5",
+      "fuente": "Chica Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T22:07:45+00:00",
+      "resumen": "",
+      "id": "00788fd18879d060"
+    },
+    {
+      "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-15T12:21:00+00:00",
-      "resumen": "Nuek, la empresa de pagos de Minsait, filial tecnológica de Indra, ha sufrido un incidente de ciberseguridad en algunos de sus servidores que ha obligado a interrumpir el servicio de forma preventiva. Según recoge la a gencia EF E , la caída ha afectado a varios de sus clientes y",
-      "id": "f11d9207e6f08da4"
+      "fecha": "2026-12-15T22:01:59+00:00",
+      "resumen": "Si hemos seguido de cerca los avances de la robótica en los últimos años , probablemente hayamos visto alguna demostración que nos haya hecho pensar que estas máquinas están cada vez más cerca de incorporarse a nuestra vida cotidiana. La inteligencia artificial ha ampliado las po",
+      "id": "aef21ba8fea0e158"
     },
     {
-      "titulo": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
-      "url": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+      "titulo": "Bienvenido a la Universidad Católica de Colombia: inicia tu historia universitaria en 2027-1",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYU5BU1h1alJuT1JrQ2FPd1VhX1pqWHViMDJnVUc2Q0lYU05VLTR1YXpOekgtV0wwaTZnMmpnck55M1NZS0xHTlNQWUpURnBWaTg5TmRYUDZuYW8wQm8zVERsVmcyUWNGMDhZZlVOSVB0Q1pweExocWQ1bXFJMTJJWTdrdTNxNDg1Y0Z1M1dPV0M4M2ZXdExIdllCLTVkbHhqQWNGMi1EbGxYVlpvMjVSRHF0RTFCNnM5OHRNWms3SEJ6eHloVUlJ?oc=5",
+      "fuente": "Universidad Católica De Colombia",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T21:54:25+00:00",
+      "resumen": "",
+      "id": "f48f52cba01b9950"
+    },
+    {
+      "titulo": "\"Me gusta La Santoto\": la campaña que apoyó a una universidad a volver a la conversación pública",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaFIzX1pvUFljaEpuRUNNTHdPd1VwT0NyOFhYdWlCVUNUQVkxOWY0SDhNSE9OV09NLWFNbWhPOTNESjhndjU1SExfanBoU0h5STBodGNEaUZva3pPdGNuRGZ1TzJ6ekpXZjJQX1NZOVM0RE5KdlRTTHdGZGI5Z1J2eW00ZUMzcW1XNkxKM2NMRVJfRlZRNWRhUTB0MDdteW1Gck04UkdXZExtc2RHREVmMFlra1dERldsbkU3QmoyMTNyeGNxRmVTZ1NtRWZoYWdpMmJ1cDVNRHd0NGFjQ3c?oc=5",
+      "fuente": "La Nota Económica",
+      "categoria": "Educación",
+      "fecha": "2026-12-15T21:54:04+00:00",
+      "resumen": "",
+      "id": "d07702a89452480e"
+    },
+    {
+      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-15T12:13:45+00:00",
-      "resumen": "El lunes 14 de diciembre, Google anunció Gemini Agent , una pestaña nueva dentro de Gemini que funciona de forma distinta al tradicional chatbot. Este nuevo agente de IA es proactivo y quiere hacer muchas más cosas por ti e incluso adelantarse a tus necesidades. En esa pestaña en",
-      "id": "1437be58406980d8"
+      "fecha": "2026-12-15T21:02:00+00:00",
+      "resumen": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que proyectaba información sobre la palma de nuestra mano y prometía ofrecernos una alternativ",
+      "id": "5d4ac6675ff78945"
     },
     {
-      "titulo": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
-      "url": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
+      "titulo": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
+      "url": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-15T12:09:00+00:00",
-      "resumen": "La presentación de Skydive , la nueva herramienta de OpenAI para controlar el ordenador mediante la voz, ha dado bastante de qué hablar. Es una de esas demostraciones que te dejan con la boca abierta, pues en el vídeo promocional de la herramienta veíamos a una persona utilizar s",
-      "id": "32805146fb9e593b"
+      "fecha": "2026-12-15T20:01:53+00:00",
+      "resumen": "En los últimos días hemos hablado de tarjetas robadas, de aerolíneas con datos en manos de terceros y de ministerios desconectados de urgencia. Es normal sentirse inseguro si la ciberseguridad jamás estuvo, por volumen, tan expuesta. Pero al menos podemos decir que existen medida",
+      "id": "de8337802728a09b"
     },
     {
-      "titulo": "Cuánto gana un profesional de ciberseguridad en Latinoamérica: los salarios pueden superar los USD 55.000 anuales",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVGltLU8zTVZ4blRWekJ0dlU2TnFSR01YdVFwOHpWRmVKYV9VTFRYdW5pZ2NXYmh4ZDB0bDhFYUlKSHZwUGJNLXdyOVJrVkZCNnNIX0FXbHRGTXVzTXBsbVFHRWVOZkw5YWxGUnNXdTE0cEVFQWduYVJ0a3ZoM3hpZFIyaWhCaHFMZi1oM0dHQTZfYUNwRlBEZGVBem0zTElPSjdtUGVmNE94cDlsMy1CRUxTZ3gxWkhLSXFXTmFSMS1IaElUQkFZX1F0aG0tOE4wM2UyN1J5eDJKUFZpVEp1NFlDNHBLaWU10gGDAkFVX3lxTE1jNjNyYm9QUkRJR01Tek5DZENBWFJRWE9ETUNlb2VUb0pWcVZ1NzB1dzNNRFlDQWEyTVBzdk9XSDFhRGs4clQ1VjB6aFpLU3htUFBSNXJfbUVleWpZRHZmRzI4aVFLUTVqblh0dEVSUDZMRlp3dU9ZNmRnR0xDRXdjZzh6dzl6NW5seVdpLUNFMWUyekRkYkJIdDdOME9GMERfc2NHejR0YVJjWV9HenFubHVxTG42bmpHamUtLXpyanUxc3JiTXhxMGl4Q0s1ZmVzVnVaUkJWTzY0dWloSVdFZUk4Y0tVd3RRVmlQTkhuMUZGX2lIWHB0b0dEOTRkUXFXZFk?oc=5",
-      "fuente": "Infobae",
+      "titulo": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
+      "url": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T18:45:57+00:00",
+      "resumen": "Hoy en día, no es tan habitual como nos gustaría que los teléfonos incluyan espacio para tarjetas microSD. De hecho, los mejores móviles del mercado rara vez suelen ofrecer este tipo de ampliación, debido a los malabares que deben hacer a la hora de diseñar los teléfonos para ofr",
+      "id": "ed33a1d008b3d4df"
+    },
+    {
+      "titulo": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
+      "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T18:04:00+00:00",
+      "resumen": "Tras conocerse el ciberataque a la infraestructura de Redsys , en el que al menos unas 500.000 tarjetas bancarias habrían quedado potencialmente expuestas, los bancos se han puesto las pilas informando a sus clientes sobre lo sucedido y ofreciendo algunas recomendaciones básicas ",
+      "id": "0705bba8c513b870"
+    },
+    {
+      "titulo": "Hasta Apple se ha subido a la ola de la longevidad: iOS 27.3 ya te calcula una \"edad biológica\"",
+      "url": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T17:31:57+00:00",
+      "resumen": "La nueva actualización del sistema operativo del iPhone, iOS 27.3 , estrena en la app Salud una pestaña llamada Longevidad y, dentro, una cifra: tu \"edad biológica\". Para llegar a ella, el Apple Watch cruza tus patrones de sueño, las métricas de tu corazón, tu movimiento y unos c",
+      "id": "186782b53d03bb4f"
+    },
+    {
+      "titulo": "La última actualización de iOS viene con una sorpresa: desbloqueo facial con la cámara, para el iPhone Duo",
+      "url": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T17:00:00+00:00",
+      "resumen": "Los usuarios del iPhone tienen una nueva actualización en su teléfono: iOS 27.3. Es una versión no precisamente menor, ya que tiene un peso de unos 20 GB. Viene con notables cambios, como la nueva app de Salud con la pestaña de Datos y su información diaria. También añade revisio",
+      "id": "dfea0da60a9e4e0f"
+    },
+    {
+      "titulo": "Los mejores chollos en Amazon hoy, 15 de diciembre",
+      "url": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T16:45:58+00:00",
+      "resumen": "La semana previa a la Navidad sigue repleta de chollos en Amazon que llegan a tiempo para Nochebuena. Estas son las mejores ofertas disponibles hoy, martes 15 de diciembre. Amazon Alexa Tablet 8 279,99 € -50% 139,00 € Amazon whatsapp facebook twitter Con 4 GB de RAM y 128 GB de c",
+      "id": "c608e61bddc478b9"
+    },
+    {
+      "titulo": "Cada diciembre compramos la misma cantidad que el resto de meses, pero pagamos un 18,9% más: así es funciona el sobrecoste de la cesta de la compra",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
+      "fuente": "Xataka",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-15T11:58:00+00:00",
-      "resumen": "",
-      "id": "9ea66f8e95be1e1c"
-    },
-    {
-      "titulo": "La NASA ha conseguido que Voyager 1 vuelva a enviar datos. La solución estaba en un ordenador de los años 70 y en documentos de 1981",
-      "url": "https://www.xataka.com/espacio/nasa-ha-conseguido-que-voyager-1-vuelva-a-enviar-datos-solucion-estaba-ordenador-anos-70-documentos-1981",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-15T11:57:35+00:00",
-      "resumen": "El pasado mes de noviembre, la sonda Voyager-1 hizo historia al convertirse en el primer objeto creado por el ser humano que se aleja a un día luz de la Tierra. Lo hizo activa, pero no en plenas condiciones. Lo que muchos no sabían mientras celebraban su récord es que en esos mom",
-      "id": "16bf52c900c5ad77"
-    },
-    {
-      "titulo": "Los empleos amenazados por la inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdUlySVB3ZlZUOEVsaUNfSTBNNGtFRlZxTU1RS3lrbDd4MEdtUTVlYy1pc04wWGNEV2RGOXgzdmJ4MUZFZHVRUFFBNE9PWjUwWEU3dUNBWVlnR25BRjlsWThLT1hJX3pubV83TTZkRE5pOVlCeHVYUHVLcF8xNDBUMU9RdDU1bE5DRmtRYk9Teld3UTV6eGpV0gGrAUFVX3lxTFAtS0RLaHZYRW1WbHpqUWMycTNveWhsekNmUFpNYVRyT1Y0WHAyNGNsdjljYXNMWFIzdnhBeU9oX2V2b0EtdmFTNk4zeG1nV0czYkJ5SmRwQ2MyV1dDNGZvalY0dzJJLW1PaW0yeGNUZnNfOEtxbzQ2R09TX2ZSWnpUb0RrbFlWWXRoeDU4eEZWbThSWjF3TkpSTThzMXNWTHRsM096cnFLYTc1RQ?oc=5",
-      "fuente": "El Espectador",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T11:55:10+00:00",
-      "resumen": "",
-      "id": "3a80a5c6028eedb4"
-    },
-    {
-      "titulo": "Los maestros de infantil lo tienen claro: \"Cada vez hay más niños que llegan a la escuela con tres años y apenas hablan\"",
-      "url": "https://www.xataka.com/medicina-y-salud/maestros-infantil-tienen-claro-cada-vez-hay-ninos-que-llegan-a-escuela-tres-anos-apenas-hablan",
-      "fuente": "Xataka",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T11:14:57+00:00",
-      "resumen": "En las aulas de infantil hay una sensación bastante generalizada en la que se ha detectado que los niños de tres años no hablan como antes. Aquí tenemos el testimonio de docentes como Francesc Martín, maestro y director de la Escola Sant Jordi de Vilanova i la Geltrú, en una entr",
-      "id": "45841183906b06a5"
-    },
-    {
-      "titulo": "La universidad, la verdadera autopista digital",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1J2QXg3aTJRbjlZVzhzOHJYa1dsbkRQQ01WOXpkaWc2VUdlbDdRMzVaSXU1SEpRN28wT3VqaldHaWIzUFFSV0hLZjZSX1k5dG51WW94X2FfX21iREJ6X1hzNndnQW5SSDZ0VUxvYktKeHRscl9ORDNBQ2pWUjNKTWh0MHcwSWgxVkNEWXA5VGJka0N2UHkyd9IBngFBVV95cUxPcTNCVkJFa0JDMGhBcHNMVXJjYi1ZS1JJaDg0N0M4emdnR2d2cm9qUEQ5ekEyUC1fZ2RuYVBoLWRhem01dzdNRTZxeE04cEc4Qy1uZGtwTk9FZUZ6VWlPUV9LODhNNzVNNFAweWRhTFpwODBXUENteElQR0t3S3NneEdVVkxRVGdnUlloc3hqUzhjYWpLX3BpQVIzQ05Pdw?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T10:55:22+00:00",
-      "resumen": "",
-      "id": "fd0da2b61948db32"
-    },
-    {
-      "titulo": "PcComponentes está liquidando esta tele QLED de 65 pulgadas con Google TV y Dolby Atmos",
-      "url": "https://www.xataka.com/seleccion/pccomponentes-esta-liquidando-esta-tele-qled-65-pulgadas-google-tv-dolby-atmos",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T10:45:23+00:00",
-      "resumen": "Si estás pensando en dar el salto a un televisor grande para el salón, ahora en PcComponentes tienes rebajada esta smart TV TCL 65T69C , que ha alcanzado su precio mínimo histórico antes de Navidad: 469 euros (frente a los 799 euros que suele costar). TV TCL QLED 65T69C 65\" 4K UH",
-      "id": "5131b2fc1ab61ac9"
-    },
-    {
-      "titulo": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
-      "url": "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T10:45:00+00:00",
-      "resumen": "Ayer, lunes 14 de diciembre, ocurrieron tres cosas aparentemente no relacionadas: Apple amplió las capacidades de Siri AI en iOS 27.3 . Claude anunció que su app para iOS permite crear widgets personalizados a golpe de un simple prompt . Y OpenAI anunció Skydive , su capacidad pa",
-      "id": "d2b2251526130b67"
-    },
-    {
-      "titulo": "Atlántico y Bucaramanga, referentes en la educación media en el país",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3c1LV9VdVRDdGhHSmlxcnBNNW5CdWNLb1ZfSlREbktoWkJnX0ZHcTkwaGNMN2VQN2xtVU56czd5U09CZ3lqVkxmTVJRVG8yRnFaazVTTnpKUklOOGRiT0NBMzhlYkNWZVJUa2pRWnN0b3VfYmJJZDJ1amlPOWpYTUx6VHQ1WTN4bWhDQ0VSQVQzVGxnOHc4UnhSR2ZHRVdpRFZSbVNCWkw3Zw?oc=5",
-      "fuente": "El Nuevo Siglo",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T06:35:03+00:00",
-      "resumen": "",
-      "id": "b20fb2b557b92af7"
-    },
-    {
-      "titulo": "Abren 100 becas para programas de pregrado, maestría y doctorado en Bogotá",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ25lMHJ0N3Z6UnZNN2hSbVVIT1NHSU9RSVBxQzRHUm1wU2sydW9hazRUTk5USmQ5eUhHZ3BaRktDMHJHY05fT1ktaWdmbjJGZTFNbTFYc2VtZFhUcmhLRks2OWxwTFdwbHczOWJVRFB3Q0duWGdVUlQtUDRHcHAyZWhVek1hakJPZzZJb2Zpb2R3MzBSTUR4czMzYTdrdEpXVEppbmFkeEJlZHZqN1NJb1ZsTGZQOEZkNFHSAboBQVVfeXFMT1JiTEhERmlUYmhDNUN0ZEdkZ0Yzbndoc2hlUmlEU292aEZBMEhwYnIzS1FTX21yS3BobExvVnBpSWdPeU9ROEs5UldGZmd3S3NJLXFOa1hnWkkyd1dhblJaX290QVJxU1FHaWJvckpRZkdVdlJwLWdxMHdjSlNyaHh1cTZreWdNX0VneW5GWHI4QTJqeTk4Z2tqU2tYZW55SldST0psWmdFQTFQUEFJZnBPbkt1eFRvWWx3?oc=5",
-      "fuente": "Noticias RCN",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T05:39:45+00:00",
-      "resumen": "",
-      "id": "ce0739658ff0dfa0"
-    },
-    {
-      "titulo": "Estudiantes de la USS conocieron en Colombia las realidades de mujeres migrantes",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXhfSDVPUzBSVGJJR3ZFMmxPckRWa2QtQU8xek5IX2I4U2pTLXlFbHVtYW41cWsxbHpHUEVWX2VhNzIxS0RtMnVnWm4wT1hzMkZVVS1WTi1HZ0lSOWRQX2NCYTJ6VlhhRjNYN01Oai1TS2dyZFNnRjktTk5vMlhiLTYxeHVGU1RDSW1mNmxuTGMtMGxuRG1weXVLYlJqWkpLU0l4a3M3TQ?oc=5",
-      "fuente": "Portal Educa",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T02:23:19+00:00",
-      "resumen": "",
-      "id": "e572d72bb9cc953c"
-    },
-    {
-      "titulo": "Alianza Educativa celebró la graduación de 812 bachilleres de sus 11 colegios públicos en Bogotá",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPX3NXOXpoSUdpTnYxOThRcmVpcFZLQmV4NXNqSTgwLUk4OGlJWDhzQlJVU1ZfTVpjSHRrTm8wY3lieWpkWWdkYzExUHpyc2szMWtyLW5BOXJXWEJuLUpLcDhiWmtWV0ZfcnlmNmxjUThNQThrVTYxZnNLN21XNnVwYU45UnpyN3UzOUZPSnV4TmhheGhic3R1TDZkY1ZHRUtzX1JFYzVGSms0b0pEZVc2dWM0U085R3hycVJPR3pzYXRRRy1YUXp1ODNYMVpMWlFxODFpaDlicEYxLUFORERv0gHkAUFVX3lxTE5KLWxsTlZDcG1BN2tJcTJTb091RExyaDhEYmRscUlobWswZFF0WU0yOGtDYjN5N2RHYXd3YW5nQnNTQkNaZ0lKODhNQm9TQXlJX19xc2NmbUVDYkRkdURaLUpVQWFrTDdEY1FKUjVHOGpyZTlEYzBpeU9KOW5kRk8teEVldWJVZW8zdl9OM1cyNzM2amJwRE1VZ1dBbi1KS0lnNDBNeDhUNE53emlHcWctcGl4WGdlTUhpSy1RVzlXUW9BbFdScjI5eXYyQUFSNi1kQmJad0JJQXNjNFlCbzk4bVZ3Mg?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T01:49:02+00:00",
-      "resumen": "",
-      "id": "797abb08a3722fc0"
-    },
-    {
-      "titulo": "Ministerio de Educación cambia para siempre las clases: Colegios deberán atender nuevas necesidades de los estudiantes",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdnhBd2JMWklJbG9nTTVjMnRvMThfYmJKZm4wazRGcUNqOGhXdG93VWVreWFjbWE2Wjc2Zi12MEtCdU1mWlBIMUNqWlp5WWpiUHpYbThJX2dsZGFDRXZGa2xoamE4b0RVOFBRZUlpYzVxVVN0bUdmM1MxTjB1S3k2Y05IdU5HbVI1RXJ3QUZrMndfRVQ0ekt5RjlLdUZtNzZQNm93MFNWVzFGMTk4RjlpU2ZpcTNzZU12Q0NnMFVKQVJZUUZxSzlXM2taTmIzLVNyQUtLSWJzUGp4b2hqSGRfWTZOQmF2R014NTV5X0Y4Wk5KWGsxd3FvMmdNSQ?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T00:52:51+00:00",
-      "resumen": "",
-      "id": "de1c4b5d0e67938f"
-    },
-    {
-      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-14T19:18:08+00:00",
-      "resumen": "",
-      "id": "5b4fcc020141ec3d"
-    },
-    {
-      "titulo": "Asocapitales y Resecurity se alían para apoyar a las capitales en ciberseguridad y capacitar a jóvenes talentos en inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTMwOHlOdFlPNDRuMDNFd1NiVUJsUVhoZFBrSDhsV0publByYjNfVkhnQlpIdnVwX013MFEzTzdWY2M0Uy05UllheFpHNlZVd1FfMjB3Ykx5Sml5bVVzY0hoZTZiZ1Y4N2xqVHMwbm5VOXJ1MnhFVDZnZmY0MERrbGEtaGpZNHZiVUwzdV9YLWc2WTQtQTBzZHV3QUpRSEpXU0RMMUdHMGxGSGd0OHVxTGtsMEtzaFRTWHpvcHZMdm5PVHc?oc=5",
-      "fuente": "Asocapitales",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-14T15:54:53+00:00",
-      "resumen": "",
-      "id": "57c883f7c2a9f4f9"
-    },
-    {
-      "titulo": "Cloud Gaming y la eliminación del hardware costoso",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaVJTUXI2bk9xd2YzeWJuU3FheHlPVUdYUFdSY2RvVHlvTk82bjR0MFc0THNVOW02cGNCRm00WmxWVXdDTzJjX2M2c2dSVEl4Uk40U2htTlNxVGtKQWdIZncwUWVtVjJwdmdmLXVQQUJiZHI0Y3FXNFRma240Y3lWY0JiV185MWhEUnlPTGc1TQ?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-13T16:14:46+00:00",
-      "resumen": "",
-      "id": "87ac993ff735ea90"
+      "fecha": "2026-12-15T15:31:57+00:00",
+      "resumen": "En Navidad gastamos más. Mucho más. Y no solo lo dice el sentido común, sino también los datos. La cesta de la compra pesa casi lo mismo que la media del resto de meses, pero nos cuesta 1.394 millones de euros más. La primera intuición es que, en fin, los precios suben como la es",
+      "id": "6211299fb7e69eb8"
     }
   ]
 }
