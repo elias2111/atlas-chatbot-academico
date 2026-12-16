@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-15T23:55:00-05:00",
+  "actualizado": "2026-12-16T03:26:43-05:00",
   "ventana_horas": 48,
-  "total": 17,
+  "total": 21,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -17,14 +17,14 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 64
     },
     {
       "fuente": "Xataka",
@@ -47,6 +47,15 @@
   ],
   "noticias": [
     {
+      "titulo": "Project Vellum: así planeaba Meta comprar y destruir millones de libros para entrenar su IA",
+      "url": "https://www.xataka.com/robotica-e-ia/project-vellum-asi-planeaba-meta-comprar-destruir-millones-libros-para-entrenar-su-ia",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-16T07:31:55+00:00",
+      "resumen": "Meta llegó a plantearse gastar hasta 80 millones de dólares en un millón de libros en papel en una o dos semanas para cortarles el lomo, escanear sus páginas y usar el texto para entrenar a su IA. Así lo muestran documentos internos de la compañía que se han hecho públicos en las",
+      "id": "6068fb3207036cf4"
+    },
+    {
       "titulo": "Un atentado contra la educación",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWlFwNXEwUDlNSnFpTDVaSmpBN2xTdS11enJsUTV3Vm15NU9WQWVreWNhbGptZFpUYlhRUlY0dlJhemhycmRTc2puYWNJRi1vVkZJMWVCVnpkMXptXzI0V20zaW1uandtdkdsdnFobjhmTE9MU2RYV25UMjEtaHBTNVdxV0p4c2dx0gGOAUFVX3lxTE5vN0Jpa2s2d2pTVDBpUnFweEVhdFdtYUxsU2gyMVl2UGk4MnhzM21tbUJ4QWQxcXhxUV9OWXZaeU1hWVR2eE5NdVV6WndIYjVET1VEMWczSF9aMDBBaUkzbENta2VUVkhlejQyQlpPblc2bUVmc21RUW4tM1Q4TGQ3V1JxYVdPaEVUbmlCSnc?oc=5",
       "fuente": "Portafolio.co",
@@ -63,6 +72,15 @@
       "fecha": "2026-12-16T03:01:48+00:00",
       "resumen": "",
       "id": "ef1aed617e8d9d59"
+    },
+    {
+      "titulo": "MinEducación reunió a los secretarios de Educación del país para impulsar la gestión territorial y avanzar en la transformación del sector",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOWWRMZmItb1JCbUhMRWhYcTJ0NWVTd0wtcHFkbGFmUklkQUg0SXJCUzNBNEtuaDFObnRDQlZHU3lrTmN2SnI0TTBFMWQtNllDQTVSYjRGbGlhbmRFbUNoQUVJU0g4clRMa2ljNmd1VFpuRkJiN09DNlI1aUNNeFdIX3czM2pmQ0RPT3VnaG50S0Z4UF9zdVFlV0FHa3BVQzhNRUcwaG5JWVN0LWZMLWpzMkhmLVdISXhpTENHcHhhaGNCTEs3N1V1MEZsU2RzMk1WeEhoRVBUMmQxTFRxV3VBQlZiNkh5SWNVQ18yRjBNcEhaRXY4VjNQemdZZThBQk1Rc1FTckhCbktaV09mcVJnT3l0YV9oUVVtM2x3OXZqVXJiRDl2TnhPV08xMjF2VGVm?oc=5",
+      "fuente": "Ministerio de Educación Nacional",
+      "categoria": "Educación",
+      "fecha": "2026-12-16T01:13:30+00:00",
+      "resumen": "",
+      "id": "8083dc4c7fd6ec33"
     },
     {
       "titulo": "De San Bernardo a la universidad: la apuesta de Edwin Palomino para que estudiar sea un derecho y no un privilegio",
@@ -92,6 +110,15 @@
       "id": "4d143bd94311557e"
     },
     {
+      "titulo": "27% de pymes peruanas sufrió ciberataques, por encima de Colombia y Chile, según ASUS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDRzNTR4R05VeXJSNGxURVBvTThJb05kcU41U3J6YVNaU2NPSEJ6aGFLNGE0TjNnRTNBZGoycmN4elZ5WUUwZ0w3NjRqaUJCSXdfRmQycF9OSEFvbmZYb0NXWi1XZ0Zud2pPdTFqSjZpWXRlalY4OXNVZG5IbXMzSDRjYi1tcXVIZ1c4cTVWZlhGTHA4LW5qM0R6aFQ3U1hPWklVdDBkT2ljNXpMWnlsYVhfeXo?oc=5",
+      "fuente": "Serperuano",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T22:56:05+00:00",
+      "resumen": "",
+      "id": "973e38c44c937345"
+    },
+    {
       "titulo": "Más becas, bicicletas y bilingüismo para estudiantes en 2027",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RQ3c2VjR4VjZHQTFqaVQxQkVIb2o1UGlNVThPeXRvV3BGNFFUbUt5dV90Zk95ZkJGbWhsODhvT0pEZTVVOWt0U3g4Y21EWjJ3MFNqQ0tPSXBja2NPd2hhZUlCa3FUWmh0RjRBWEpuTXluZXVZQXJScDBB?oc=5",
       "fuente": "Chica Noticias",
@@ -119,15 +146,6 @@
       "id": "f48f52cba01b9950"
     },
     {
-      "titulo": "\"Me gusta La Santoto\": la campaña que apoyó a una universidad a volver a la conversación pública",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaFIzX1pvUFljaEpuRUNNTHdPd1VwT0NyOFhYdWlCVUNUQVkxOWY0SDhNSE9OV09NLWFNbWhPOTNESjhndjU1SExfanBoU0h5STBodGNEaUZva3pPdGNuRGZ1TzJ6ekpXZjJQX1NZOVM0RE5KdlRTTHdGZGI5Z1J2eW00ZUMzcW1XNkxKM2NMRVJfRlZRNWRhUTB0MDdteW1Gck04UkdXZExtc2RHREVmMFlra1dERldsbkU3QmoyMTNyeGNxRmVTZ1NtRWZoYWdpMmJ1cDVNRHd0NGFjQ3c?oc=5",
-      "fuente": "La Nota Económica",
-      "categoria": "Educación",
-      "fecha": "2026-12-15T21:54:04+00:00",
-      "resumen": "",
-      "id": "d07702a89452480e"
-    },
-    {
       "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
       "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
       "fuente": "Xataka",
@@ -135,6 +153,33 @@
       "fecha": "2026-12-15T21:02:00+00:00",
       "resumen": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que proyectaba información sobre la palma de nuestra mano y prometía ofrecernos una alternativ",
       "id": "5d4ac6675ff78945"
+    },
+    {
+      "titulo": "IA no autorizada: 34 % de los profesionales la usa sin permiso, según Thomson Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUtMcVN1a1J1WkU3Yi02S2lZem05WjRNTG16M19wS3dhcUN4M2ZsUHhxejVUOVdZcE5nOVhiQV9mcHAzd0pmUTl0eGZzeHdfNnZ0N3B0ZlJlaDF1bzcyd3NjcUg5MXRWd0Z1ZXd5TWFHQ1dVZktRVDU4SFdZRThrZUVyN3kyemprVUdtYzl0NlhXMGJMRXEyLQ?oc=5",
+      "fuente": "Impacto TIC",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T20:57:22+00:00",
+      "resumen": "",
+      "id": "760fa9b67755dc16"
+    },
+    {
+      "titulo": "Colombia | Claro empresas lanza Claro IA, una plataforma que reúne hasta ocho modelos de inteligencia artificial para los negocio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdDU5cjd0ZEJFREVBa2h5Uk5WUEhBcEU4dWJBbFFrdEhpdm1uV1lNN0tZcnhZOUY2SUd5bXR2b05nQ2t5NnlIRERDSWxfWlZOR08tYjNWcExVNnYtNk5FYjlLWFN1cTFUYk5qaURZcm5xdjQxNnN2ZE1Ic0xjTy1VdXYyeWVLWWdZWWlvaGc1N2JIT1VDdXdPQnJKUG1yTDA2SllZMlUyb2dUNjB0elBZTVdmdTVlYnFpU2tQSEZDV2hralBsMmtGcUNYQXlleFpaUnctWmRpQ0tTZzRLcC1leA?oc=5",
+      "fuente": "DPL News",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T20:32:17+00:00",
+      "resumen": "",
+      "id": "d80b61fb5a092fcf"
+    },
+    {
+      "titulo": "Claro lanza Claro IA, una plataforma con hasta ocho modelos de inteligencia artificial para empresas",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLWVscXppWUs3V0tHY0ExalA0ak1BSXVud1VWZUNkNVM1UDNINkJMZUhxdFA2WF9YZjdSZEVzajZsUlFsc21CZHJBT1ZKbkdGSS1jcWxwak15UU04d2FJNzYyb1VGM1dLRjlqM3V4TTF1cVV4YktSd1h4emJsRGVKZ0ZNOWtJRDdfZWpjVWlWOVo0c2hPWDRwU0VLckFVczNWc3kzMDl2TE82Y29mYXpRai11MDdTZ2pmUDhxSXNOLWJQU3M?oc=5",
+      "fuente": "Revista C-Level",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-15T20:06:26+00:00",
+      "resumen": "",
+      "id": "76b032db1ce84899"
     },
     {
       "titulo": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
@@ -146,49 +191,13 @@
       "id": "de8337802728a09b"
     },
     {
-      "titulo": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
-      "url": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T18:45:57+00:00",
-      "resumen": "Hoy en día, no es tan habitual como nos gustaría que los teléfonos incluyan espacio para tarjetas microSD. De hecho, los mejores móviles del mercado rara vez suelen ofrecer este tipo de ampliación, debido a los malabares que deben hacer a la hora de diseñar los teléfonos para ofr",
-      "id": "ed33a1d008b3d4df"
-    },
-    {
-      "titulo": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
-      "url": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T18:04:00+00:00",
-      "resumen": "Tras conocerse el ciberataque a la infraestructura de Redsys , en el que al menos unas 500.000 tarjetas bancarias habrían quedado potencialmente expuestas, los bancos se han puesto las pilas informando a sus clientes sobre lo sucedido y ofreciendo algunas recomendaciones básicas ",
-      "id": "0705bba8c513b870"
-    },
-    {
-      "titulo": "Hasta Apple se ha subido a la ola de la longevidad: iOS 27.3 ya te calcula una \"edad biológica\"",
-      "url": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T17:31:57+00:00",
-      "resumen": "La nueva actualización del sistema operativo del iPhone, iOS 27.3 , estrena en la app Salud una pestaña llamada Longevidad y, dentro, una cifra: tu \"edad biológica\". Para llegar a ella, el Apple Watch cruza tus patrones de sueño, las métricas de tu corazón, tu movimiento y unos c",
-      "id": "186782b53d03bb4f"
-    },
-    {
-      "titulo": "La última actualización de iOS viene con una sorpresa: desbloqueo facial con la cámara, para el iPhone Duo",
-      "url": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T17:00:00+00:00",
-      "resumen": "Los usuarios del iPhone tienen una nueva actualización en su teléfono: iOS 27.3. Es una versión no precisamente menor, ya que tiene un peso de unos 20 GB. Viene con notables cambios, como la nueva app de Salud con la pestaña de Datos y su información diaria. También añade revisio",
-      "id": "dfea0da60a9e4e0f"
-    },
-    {
-      "titulo": "Los mejores chollos en Amazon hoy, 15 de diciembre",
-      "url": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-15T16:45:58+00:00",
-      "resumen": "La semana previa a la Navidad sigue repleta de chollos en Amazon que llegan a tiempo para Nochebuena. Estas son las mejores ofertas disponibles hoy, martes 15 de diciembre. Amazon Alexa Tablet 8 279,99 € -50% 139,00 € Amazon whatsapp facebook twitter Con 4 GB de RAM y 128 GB de c",
-      "id": "c608e61bddc478b9"
+      "titulo": "¿Se puede ganar más de USD 55.000 trabajando en ciberseguridad?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGdrYnpCZTRPV2traHJhZnRjbUpfYXVPd0JENEJfbzl0d1FYbGVQR0xkUk9OMUFOdzJRNTZWSHdvRUxlRHJKeWc3Q2FPN05iSDVCUXAxUngzRGlkZkhQUjVMdmNmNXN0U200N0ZseENwNDZfdkY2cU1tSkd1TUpWU3g0cUk0LVBmZk5sN2IzTGN3eElXT2pj0gGcAUFVX3lxTE9zc1BDdzFoTU5KczMxUXhwanY5VGUtTUpldHVpTGdWWjBPSk5CRXF1Sk5TbGtDYWJLT0xQQ3Nja0p3d1p1aVBPTWZHOHRMN2NaZjYyUjZlY0VPUTk0VGJabVMtSHVhUi0ydVIyeGtRei1ET0FDMXhnVFQ3dmlqLTk0QUlxbk5NSEt4YXRHXy1VcTBaQ2hBTEZMNnUyZA?oc=5",
+      "fuente": "FM Mundo",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-15T17:50:00+00:00",
+      "resumen": "",
+      "id": "7c1a6507952a1ccd"
     },
     {
       "titulo": "Cada diciembre compramos la misma cantidad que el resto de meses, pero pagamos un 18,9% más: así es funciona el sobrecoste de la cesta de la compra",
@@ -198,6 +207,33 @@
       "fecha": "2026-12-15T15:31:57+00:00",
       "resumen": "En Navidad gastamos más. Mucho más. Y no solo lo dice el sentido común, sino también los datos. La cesta de la compra pesa casi lo mismo que la media del resto de meses, pero nos cuesta 1.394 millones de euros más. La primera intuición es que, en fin, los precios suben como la es",
       "id": "6211299fb7e69eb8"
+    },
+    {
+      "titulo": "Cuánto gana un profesional de ciberseguridad en Latinoamérica: los salarios pueden superar los USD 55.000 anuales",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVGltLU8zTVZ4blRWekJ0dlU2TnFSR01YdVFwOHpWRmVKYV9VTFRYdW5pZ2NXYmh4ZDB0bDhFYUlKSHZwUGJNLXdyOVJrVkZCNnNIX0FXbHRGTXVzTXBsbVFHRWVOZkw5YWxGUnNXdTE0cEVFQWduYVJ0a3ZoM3hpZFIyaWhCaHFMZi1oM0dHQTZfYUNwRlBEZGVBem0zTElPSjdtUGVmNE94cDlsMy1CRUxTZ3gxWkhLSXFXTmFSMS1IaElUQkFZX1F0aG0tOE4wM2UyN1J5eDJKUFZpVEp1NFlDNHBLaWU10gGDAkFVX3lxTE1jNjNyYm9QUkRJR01Tek5DZENBWFJRWE9ETUNlb2VUb0pWcVZ1NzB1dzNNRFlDQWEyTVBzdk9XSDFhRGs4clQ1VjB6aFpLU3htUFBSNXJfbUVleWpZRHZmRzI4aVFLUTVqblh0dEVSUDZMRlp3dU9ZNmRnR0xDRXdjZzh6dzl6NW5seVdpLUNFMWUyekRkYkJIdDdOME9GMERfc2NHejR0YVJjWV9HenFubHVxTG42bmpHamUtLXpyanUxc3JiTXhxMGl4Q0s1ZmVzVnVaUkJWTzY0dWloSVdFZUk4Y0tVd3RRVmlQTkhuMUZGX2lIWHB0b0dEOTRkUXFXZFk?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-15T11:58:00+00:00",
+      "resumen": "",
+      "id": "9ea66f8e95be1e1c"
+    },
+    {
+      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-14T19:18:08+00:00",
+      "resumen": "",
+      "id": "5b4fcc020141ec3d"
+    },
+    {
+      "titulo": "Asocapitales y Resecurity se alían para apoyar a las capitales en ciberseguridad y capacitar a jóvenes talentos en inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTMwOHlOdFlPNDRuMDNFd1NiVUJsUVhoZFBrSDhsV0publByYjNfVkhnQlpIdnVwX013MFEzTzdWY2M0Uy05UllheFpHNlZVd1FfMjB3Ykx5Sml5bVVzY0hoZTZiZ1Y4N2xqVHMwbm5VOXJ1MnhFVDZnZmY0MERrbGEtaGpZNHZiVUwzdV9YLWc2WTQtQTBzZHV3QUpRSEpXU0RMMUdHMGxGSGd0OHVxTGtsMEtzaFRTWHpvcHZMdm5PVHc?oc=5",
+      "fuente": "Asocapitales",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-14T15:54:53+00:00",
+      "resumen": "",
+      "id": "57c883f7c2a9f4f9"
     }
   ]
 }
