@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-16T18:56:19-05:00",
+  "actualizado": "2026-12-17T12:02:00-05:00",
   "ventana_horas": 48,
-  "total": 11,
+  "total": 18,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -11,20 +11,20 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 1
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 4
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 63
     },
     {
       "fuente": "Xataka",
@@ -35,115 +35,178 @@
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 61
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
-      "ok": false,
-      "error": "HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 10
     }
   ],
   "noticias": [
     {
-      "titulo": "Se enfrentó legalmente a Airbnb usando ChatGPT sin abogado. Ahora afronta sanciones por usar Codex",
-      "url": "https://www.xataka.com/robotica-e-ia/se-enfrento-legalmente-a-airbnb-usando-chatgpt-abogado-ahora-afronta-sanciones-usar-codex",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T22:54:27+00:00",
-      "resumen": "Desde hace más de tres años, un pequeño empresario de Kansas mantiene una disputa legal con Airbnb por una marca comercial. A un lado están los abogados de una de las plataformas de alojamiento más conocidas del mundo y, al otro, un hombre que, según cuenta él mismo, no tiene exp",
-      "id": "87981db3408f0b16"
-    },
-    {
-      "titulo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
-      "url": "https://www.xataka.com/robotica-e-ia/algunos-modelos-ia-no-han-llegado-al-publico-demanda-alerta-que-eluden-controles-coordinan-ciberataques",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T20:30:05+00:00",
-      "resumen": "No sabemos exactamente qué se está cocinando en los laboratorios de inteligencia artificial de vanguardia. Mientras nosotros descubrimos nuevas formas de trabajar con ChatGPT, Claude o Gemini , las compañías que están detrás de estos servicios desarrollan y ponen a prueba modelos",
-      "id": "4259b610b23cca99"
-    },
-    {
-      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
-      "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T19:49:00+00:00",
-      "resumen": "Los incidentes de ciberseguridad siguen sucediéndose en España en plena campaña navideña. En una semana marcada por los c iberataques a Redsys y a la plataforma de pagos de Indra , Aena y SEUR han confirmado que también han sufrido incidentes de seguridad . El gestor aeroportuari",
-      "id": "d71156d8a4a8647c"
-    },
-    {
-      "titulo": "Unos bloquean, otros vigilan y otros renuevan: qué está haciendo cada banco en España con tu tarjeta tras el ciberataque a Redsys",
-      "url": "https://www.xataka.com/seguridad/unos-bloquean-otros-vigilan-otros-renuevan-que-esta-haciendo-cada-banco-espana-tu-tarjeta-ciberataque-a-redsys",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T19:01:26+00:00",
-      "resumen": "Si pagaste por internet a finales de noviembre tecleando los datos de tu tarjeta, es posible que estos días te preguntes si sigue siendo segura. Redsys, la empresa de los bancos que procesa buena parte de los pagos en España, ha reconocido un ciberataque que dejó expuestos los da",
-      "id": "73e6e3adca4900c3"
-    },
-    {
-      "titulo": "Valencia pone a prueba un aerotaxi sin piloto para rescatar heridos",
-      "url": "https://www.xataka.com/movilidad/valencia-pone-a-prueba-aerotaxi-piloto-para-rescatar-heridos",
-      "fuente": "Xataka",
+      "titulo": "Universidades advierten desafíos de la IA; debaten sobre impacto de la tecnología en educación superior",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWh1anNaY0RlVG5yXzJtdzFiN3owSEVZTHltT000MVE4U3B0QldmdnhYSU9ReF9WX3I5UWdFbmxSZnJXeW5MQlRySF84OEtyTU8xWk9HY0R1UmJvWUU3Z1E5MG1vVFE0eEFqQlM2Q0hkeVBCcUpGMFIwcXNoR3BuX0U4bzJnc1k4NlZlSG5XNENKazlmU01kRm0xR0I1a3R3MEhjaXBGQl9EN3RVYkROZUk5LVN4Si0wNEhHQmNYV0JLamRwWE8xQUxkTnlPbUNXUzA5ZnNOONIB6wFBVV95cUxQODUzNlEtWG80V3dteHlDeWdVWGlISV9Bdm1DOFhXdTBtbXhzd0JkNExLa0hydEtaZVh3eE16MTBnZ1lobWZmYVhUQmpXOEtEWWREQzgxNTRFMFZZT0xnSmdwMU1UdmlCejFLaUZCc1JxOE80cDQ5YWpVQ3AwSDE4eWdXdllRWElheDBYeld1TTkxTTR4T1hDZUg4ekg0alE2OTBpSVF4OHlFdmtsT0NmaWoyeUV0VVJTX2FFWldGQ2lhNVItWk1KOTk2RnNfR3BCZ3Q1ZjQtOEp0UDRhX29kY1dKdE5XMHdTcXFB?oc=5",
+      "fuente": "El Universal",
       "categoria": "Educación",
-      "fecha": "2026-12-16T17:18:38+00:00",
-      "resumen": "Un aerotaxi eléctrico autónomo ha participado por primera vez en España en un simulacro de emergencias, según la Universidad Politécnica de Valencia (UPV). Ocurrió el 3 de diciembre en el polígono industrial Les Carrasses de Llíria, Valencia, en la demo del proyecto ALAIRE, que c",
-      "id": "680ee355f137a326"
+      "fecha": "2026-12-17T16:53:46+00:00",
+      "resumen": "",
+      "id": "b0920c6e6d24250e"
     },
     {
-      "titulo": "Entre no tener móvil y el primer smartphone para niños hay un paso intermedio: los relojes inteligentes como estos de imoo",
-      "url": "https://www.xataka.com/seleccion/no-tener-movil-primer-smartphone-para-ninos-hay-paso-intermedio-relojes-inteligentes-como-estos-imoo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T17:15:58+00:00",
-      "resumen": "No es nada fácil elegir el momento perfecto para comprarle a un niño o preadolescente su primer móvil. Las necesidades de cada familia son diferentes y lo que buscamos no es necesariamente que nuestros hijos tengan acceso a todo lo que ofrece un smartphone. En esas tempranas edad",
-      "id": "f9235fc7a59fb8a1"
-    },
-    {
-      "titulo": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI",
-      "url": "https://www.xataka.com/televisores/ia-no-solo-ha-acelerado-ciberataques-tambien-ha-ayudado-a-saltarse-proteccion-anticopia-hdmi",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-16T17:10:00+00:00",
-      "resumen": "El investigador de ciberseguridad Xusheng Li ha conseguido saltarse el sistema de cifrado que protege las películas y series que se visualizan en televisores y monitores conectados mediante un cable HDMI . En realidad, el investigador solo ha sido el cerebro de la investigación (",
-      "id": "8ce49a9905ef0057"
-    },
-    {
-      "titulo": "A precio de outlet en Amazon este portátil económico de la marca HP que es ideal para estudiantes",
-      "url": "https://www.xataka.com/seleccion/a-precio-outlet-amazon-este-portatil-economico-marca-hp-que-ideal-para-estudiantes",
-      "fuente": "Xataka",
+      "titulo": "Universidades plantean el desafío ético de regular la IA y su impacto en la empleabilidad",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82bGxUUG5JMkNpODc2Y3REM2NtOXRmVFBsM05SNng2dEJ1WnpfeHlJaDZOY2phWHI1Q2YwdE9IbFFUcjcxMU4yTll3QU1mejVMTDVDS215UlZvclJSRk9FUjhLdHFmclR4YV9xeTFOLTJ5Q0FEeFJqanR3VGs?oc=5",
+      "fuente": "MiOriente",
       "categoria": "Educación",
-      "fecha": "2026-12-16T16:45:55+00:00",
-      "resumen": "A la hora de comprar un ordenador portátil debemos tener claro para qué lo vamos a utilizar. Si, sobre todo, vamos a escribir texto, navegar por Internet y editar algunas imágenes, podemos encontrar ordenadores tan económicos como el HP 15-fc1009nsx que ahora se encuentra de ofer",
-      "id": "f3a7cba21df97f24"
+      "fecha": "2026-12-17T16:51:24+00:00",
+      "resumen": "",
+      "id": "7bd0eb6ab347ed00"
     },
     {
-      "titulo": "Mientras SpaceX sueña con un millón de satélites, Europa prueba otra idea: que los satélites se agrupen para pensar por sí mismos",
-      "url": "https://www.xataka.com/espacio/spacex-suena-millon-satelites-europa-prueba-otra-idea-que-satelites-se-agrupen-para-pensar-mismos",
+      "titulo": "El ICETEX abre tres oportunidades de formación en Singapur para que servidores públicos colombianos fortalezcan sus capacidades",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPXzdzc1lUb3h1YTBNSEU3eXFtVGJIbDQzQjFtb2ZrbHFOdWFQV1p4c2gxX0FoLXg0c3ZkeXR1bUpkcFNueU5WOGlWMEVwODF4RnJVMVcwajBoV3l5ZTNaSlhSMUNnejhRcEZJb2lRSmFHcDQ1eGw1ZjZCcjk5LVhuUUF0aHNHcl9EMmFGVE9SVlJILW83XzRzVU11YmJQTG4wSE9wdUxfUl9yUDNQR2xkVkZmdzRUTllkMzRKWEF0UnJ6N0FjbVZSU0JqUm1XTkN1dHNXRXFvWnBLSy01Mkc1UA?oc=5",
+      "fuente": "ICETEX",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T16:43:34+00:00",
+      "resumen": "",
+      "id": "4f4d92ed7e23338f"
+    },
+    {
+      "titulo": "John Ternus sabe arreglar casi cualquier hardware. El problema de las Vision Pro es que el hardware funciona perfectamente",
+      "url": "https://www.xataka.com/realidad-virtual-aumentada/john-ternus-sabe-arreglar-casi-cualquier-hardware-problema-vision-pro-que-hardware-funciona-perfectamente",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-16T16:35:52+00:00",
-      "resumen": "La IA está avanzando cada vez más aquí en la Tierra, por eso no es raro que ya haya compañías que quieren llevarla al espacio. Algunas, como SpaceX, han empezado a trabajar para colocar centros de datos en la órbita terrestre mediante una constelación con un millón de satélites .",
-      "id": "073542133bed138f"
+      "fecha": "2026-12-17T16:31:56+00:00",
+      "resumen": "Según ha explicado Mark Gurman en Bloomberg , solo tres de las 269 Apple Store de Estados Unidos permiten recoger unas Vision Pro , y no antes de febrero. Los empleados no esperan reposición de un stock que ya empieza a agotarse, y Apple ha declinado hacer comentarios a su artícu",
+      "id": "51d4bf3e3551a4d4"
     },
     {
-      "titulo": "Apple era la misma en todo el mundo. Ahora cada gobierno está consiguiendo la suya",
-      "url": "https://www.xataka.com/empresas-y-economia/apple-era-todo-mundo-ahora-cada-gobierno-esta-consiguiendo-suya",
+      "titulo": "Alcalde Char entregó 60 becas universitarias a jóvenes de colegios públicos",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnIzUXBId1BnNHMwWF9iUTloQlZnY2RPLV8yX2JEUFJJeFUzeEktMkZTV2daekJoZ3V3SlBfaEZoUEdEMm54czlKY2ctWVVkdVRBYTM5Rm5OMDE3YzhXT1dUcnhBQzE3dHVRRUQybEZZd3oxdnE5bm1QRWp1Znowd2FScGV4aW8yQVRGQWhpQjFXNVNycllhbDBUMzB4Z25EX2d5R2ZXcw?oc=5",
+      "fuente": "Zona Cero",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T16:25:00+00:00",
+      "resumen": "",
+      "id": "c4fa46348828cf33"
+    },
+    {
+      "titulo": "Universidad de La Sabana reelige a Rolando Roncancio-Rachid como rector: estos son los resultados que han marcado su gestión",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOWJSeXcyTVU1SnZIeWo1bW5OZGVnb3VMV2lFS2lva1E2bGtpdTZCV0hIaXNLTjlsOWNETTBIZFJnSVFsdGZtVnZPSl9CZFlwZW5VenBsZUdSWV9GRmxPNFhoLWVPVUpEbkVVeHlaMGpTQ2dNNk1ZbnNkYm5KSGtQS0FGSGZyYUZ0TkpxRHcyMnZobG4xNlItRnVXNEpHdG9hbG11VXBmN21aM19mbmtkRHQya3h3RDgybGY2djVYY2xLZnE1M0oxcVd1ZjFpX0E0UUlyUXVLaURTMWQtSDJOUXdCZTFLYnpMM3JrNEhrUWtZWHdGb0HSAfsBQVVfeXFMTTRvd1RsU2cwMmttZ1BfSzY4Tm5BSlg5S0ZLeDJZOEFIb2JnVExyU1FicmF1N3g5U1hsTFAyRGpNbUtOc29qT3d6SnpQNXR2dy1BZ2lCUXk0X3R4UlFhYnlJY0tLMUYwbExFZWxiTC03RWNQWkIwVGc4T0dvQThJMTFXOWh2Zk5xWjNnVUdpMjFQdDN2REE0MEtKbWp5SzRGWmk5V0FEVFRpWWVmNXpSTlpTcjJnaE1sS2JRMFlQMHBRRlBHdmJOeE5xcFcxYkhPNFV0UGxSR010cjRWYS1NcWVDU0tVUGtlVmVvQTBBdy1RZFBZZlQ4N0NSaFU?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T16:17:40+00:00",
+      "resumen": "",
+      "id": "1cd08ebcfc885658"
+    },
+    {
+      "titulo": "Nueva tecnología permite tratar una de las arritmias cardíacas más frecuentes en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzl1X0dxdGJ0c3BMMFhTN1FTMWQ0SkVCdXNYTEUxcVNLV1JYSElRUW1EOWpGUDBqR1psZ3ZVb0hPMEV6NjlNVEhZYUNkUFVEUlZfckFxaFlpSmpIQm1pS00yUFgtWmFkUzluNnpnanFTRzQ5ZjdNS091eHRqVzdrVzNaTzJnNzFSeEVSZDhRT2twdV8wdTdrakRqWXlJb0syamJySzFpWl9ocUxSQU00OWNUbDJBQ0c0M21SQ2Y1SDBHcE5oUFYw0gHMAUFVX3lxTE5uUnFaUkVZYWhLM0Jsd0xOaWsyQmxzMmZBcXR2YXB1MlhSRzBRMVNzRHU0Vi00cTlEMHpKVkxvbTZCcnNVV1owbTYwT2g5bWZ5ZU94UWJKaEZDeE83UWcxU2RRR3VqbGppNXZUSHlSeVltLXp0SjZoNWV2QmxMUnJoVXBwU0lORlhpMHJEMnNnZk5WM0hqT0xmZURKYVVzQ3hmREhnQUp3QlNnSlA3VU9MOEg5Sk56SnpqS2FTYkdiUFplZGR3VWxnTHZFVw?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-17T16:13:22+00:00",
+      "resumen": "",
+      "id": "c95f8a2e57780a94"
+    },
+    {
+      "titulo": "Alcalde Char completa la entrega de 160 becas universitarias del 100% a estudiantes de colegios públicos",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1STnRaV1ppTG50QmZPZ0lDWTdJeDVfU2R0akZEcktLVEhLQ2NoNW5yNTlrR2RZNEtOeERr?oc=5",
+      "fuente": "Howl.Link",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T16:04:16+00:00",
+      "resumen": "",
+      "id": "2141cb75f574414a"
+    },
+    {
+      "titulo": "Instinct, Dots y Muse, cara a cara: así son los agentes de IA que quieren hacer los recados por ti",
+      "url": "https://www.xataka.com/robotica-e-ia/instinct-dots-muse-cara-a-cara-asi-agentes-ia-que-quieren-hacer-recados-ti",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-16T15:01:56+00:00",
-      "resumen": "Comprar un iPhone en Tokio, en San Francisco o en Valencia daba prácticamente igual. Podían cambiaban las bandas de radio, el adaptador de carga (cuando venía en la caja) o el obturador de la cámara, que en Japón suena siempre, aunque el móvil esté en silencio . Todo lo demás era",
-      "id": "c99973fac001610c"
+      "fecha": "2026-12-17T16:01:58+00:00",
+      "resumen": "La IA ha ido evolucionando desde la primera ventana de chat a la que le hacíamos preguntas a toda una amalgama de herramientas capaces de crear cualquier cosa. Y los agentes de IA son uno de los derivados más prácticos en la rutina diaria, porque pueden encargarse de tareas en se",
+      "id": "b1069c019d50e776"
     },
     {
-      "titulo": "Rompí una factura en 112 trozos y GPT-6.3 Astra ha recuperado la mayoría de sus datos a partir de siete imágenes",
-      "url": "https://www.xataka.com/robotica-e-ia/rompi-factura-112-trozos-gpt-6-3-astra-ha-recuperado-mayoria-sus-datos-a-partir-siete-imagenes",
+      "titulo": "Becas universitarias para bachilleres de Barranquilla",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tWkFvN1dTMHVDZzVBQkh3LXF2LTZMenJSQVR5RG9zSTA1emNQY1J6WEVkczU5TVNFTlVqQkc2WF9xenU4cXlmZWFmUnV0eTJQVTBMUWhhRHBtYnhySXR5dW5uOUMyZWhkNEFjOHhBRl9tRlN3NWc?oc=5",
+      "fuente": "Estrella Digital Colombia",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T16:01:43+00:00",
+      "resumen": "",
+      "id": "988271c905780a7c"
+    },
+    {
+      "titulo": "Ana Valdivia, investigadora de Oxford, alerta sobre los centros de datos de Aragón: \"Tenemos que poner en cuestión cuántos realmente necesitamos\"",
+      "url": "https://www.xataka.com/energia/ana-valdivia-investigadora-oxford-alerta-centros-datos-aragon-tenemos-que-poner-cuestion-cuantos-realmente-necesitamos",
       "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-17T15:41:26+00:00",
+      "resumen": "La inteligencia artificial tiene una dirección física. Son enormes edificios, plagados de servidores que se alimentan vorazmente de electricidad y consumen agua para sus sistemas de refrigeración. Tanto que su crecimiento empieza a suscitar una pregunta incómoda: ¿contamos con lo",
+      "id": "665ddbaebc298392"
+    },
+    {
+      "titulo": "Distrito de Barranquilla completa la entrega de 160 becas universitarias completas a bachilleres de colegios públicos",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZXhUTjBtS1NVdVVoU2dxVnVEVTg1dUo2NVNJdGJrNU1uMnFfSkU1QUp6RmhEYVJEb3doS21TMjJTVW9zWWtSR3lBVkFHeXN5YlZSTXJfUDdkcHNyOXNETVNHZmJudDZXcElVX0E1b2xVMDMtd01qVmNfSURoQXN0czJPVDJiN1dEQ0NqM0Juc2pwTU5uRzFTdEl5c1lOR09hZG0xS2JxNEV4ZExpLWxQb200VDhOaDNrQUJNVE1LcnJfUmk2S3pzU2xnY3BPODBneWJqVVdrczNEME9LX3lMTERmWjduQVVVSGNPaHdWbUdhQUFhZldtamo3aDJ4Wmk0MzBFVHVEOG7SAaMCQVVfeXFMTy00ekpvT2UzYm9TdEFyanFoQmNzQmlVZWtldTdyR0lHWEhRZzNaZlRaMXN6Yk9HYXQxVDRQWDIyclJYV2tQMFdzVEtvWWxlM2tCdzg5bVljSmZ1ME5MVmlJT0ZxVDV5TXdYTEFYNXVxZGpVTmlvM2lfNUgydWl0M0lCVHdKcjlpRE5fN3RnVG5LUFRTY3VNRjhBaVpieFlmVkRNanAxaDg4QmUwU1Z3eG1sQkRyZ0FyV2pZbkJaeW96WUdRUHNRdXItRllSRXYtVkJBdl9tcUZxcHh0a0ZLTVBPV2QyRDlDc1BqWDJ6ajJMNVZKTFNjRmRKOHVnaE5hek92T2FWRF9WQ1JySENvdE1ZTmctaXJYdFVQTWFHVzZfa3hB?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T15:35:59+00:00",
+      "resumen": "",
+      "id": "0b1d3e703f98cd2f"
+    },
+    {
+      "titulo": "\"Echo de menos a los desconocidos de internet\", la tira de xkcd que ha tocado la fibra a los lectores nostálgicos",
+      "url": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-17T15:32:05+00:00",
+      "resumen": "En la tira, una amiga de internet del protagonista propone cocinar juntos delicias turcas si algún día se conocen en persona. Muchas viñetas después, quien insiste al protagonista con cocinarlas es una inteligencia artificial. Hay un significado oculto en esta elección: es el dul",
+      "id": "a3f2ff361afc1b94"
+    },
+    {
+      "titulo": "Del espectáculo a la vigilancia: los robots empiezan a buscar trabajo en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbXlfTmZaWFBWMHhvdUIzZjh5cTVzYzVrRU9kMi1vS296cWhWUlFnNVdKYUNLQl9Ud3p0UWc2Q2g5Ykk3QnNRV3dITDVCSUJDNFdfR3g1RzNYeGVKcWNoazZFUDdBSkVmY3hSMXBYdG9pYjRoc2xxOGpYOTRvc0lKVjhMV0k0WjRzeWhpSFJlT0ZoQkp5dzBfN2ZqLVBiSlBmYVZMdXRNc3hfSDhBdlJHVFl2VXIzZEotVjl6TGd1SmFpT01KWTU3Nk5jRXB0Q01PUFZ6LdIB2gFBVV95cUxQX3lDZi1qRWZqeTV3cDFpWlFxTGRXbDQyWWJKNzBLMWM3SFlDTk1wQ29UcTBEZ3JxOGFWZldDX1FjU2pvOG5ZYUE1MFhTNDZEeGstUTNycnVBSkJIejloa3F0bjQ0RDBnN21NRGdQLWJ6ZVR3UmgweXlOSUdybkFsRUJTS1I2OTV5b2ZnV19BZXRNcXpkd2tPN0hGUjZMVnVLZEN1ZVBPWDk0Y2huTTMwalB3bWdKUjFXSFRwYU9yWW9ZTFhUV0xLSVhEZ0NHVWVFcFUxcUUwQTJUdw?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-17T15:17:03+00:00",
+      "resumen": "",
+      "id": "846bfa0f0cf2058c"
+    },
+    {
+      "titulo": "Rediseñar antes de automatizar: empresarios proponen siete apuestas para que la tecnología impulse la productividad de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5Ucm9rV21hWkVnNWxpbDhIWXh0d2E1Skd0cjhGcE0taXNJd1MySHZsc2NtUW1kdW51SmVZ?oc=5",
+      "fuente": "Howl.Link",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-17T15:06:22+00:00",
+      "resumen": "",
+      "id": "bf155b769d862243"
+    },
+    {
+      "titulo": "Impacto de la tecnología en la autonomía, productividad y participación social de las personas mayores en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3kzUkdSSUZZTGxVeWgwU05iMzMwRnFpNjNaRFFHRzY4OXBFc25MYlBnQkVsbGExeE5adjhXbm01US1ua0RqWVNqRWFfSGJPSFhFOUozblNvSVNjLW1Dd2F4cDJEekFrUTBnTkxvUGg5OEl4UkgtM0ZNbG5UaEZTWmlDRW5KeUZwR0p0M0lNY2lKR3FIdXBROHBuak14UTd3NFhrUERvdGthSzRaeDVyWURuU1AwUEItUXJYRC1SNVhadHpBQUZB0gHMAUFVX3lxTE1UQTN1RkkxUFhMM0RROGdQVmh6ZzBSdWwtc0ZkMTBheE9QbEhmTmpScmI4WTlRdF9FWHZwX1RRV3VlOFhCeW1nYldUc2t6SXg2Sm90aEl2Z3Uxd3pJNlNTMkZEQ2RnWTRtNTBNd1lOa09icE5vQ25oSl9mQXVxaVN5QjVxR1JoVHNWOWRXMGdhbWRjYWxIcWp4ZjU4Sy1DU0d1RTB5OVo5cTFxRFFPbzktWEUycU1yQ3hLT2pQUVFuNUJWdDhoUDhOUWJGcQ?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-17T15:06:11+00:00",
+      "resumen": "",
+      "id": "27e5f827091cde37"
+    },
+    {
+      "titulo": "Talento en ciberseguridad: Hackatones para jóvenes en Bogotá, Medellín y Barranquilla",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHlOMHltUGhLamRtTGlLM1dKV2llUnVmRjVrZkpSTnpBZHJZMklNdDBfYVdLRnpHWnZLaVJfUzRqdmloU0IzdmllclJGNWpWSl85Z2lfUzgxajVKQ0tHSmFmZ1FUX0FMVGFiN0h5ai02aVF5R2Z6b1BWWW5XcFdwY2h4Sk1PQQ?oc=5",
+      "fuente": "Impacto TIC",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-16T13:16:00+00:00",
-      "resumen": "No me considero una persona paranoica, aunque sí que tengo ciertas prácticas que procuro aplicar en mi vida diaria. En lo que respecta a los documentos, siempre rompo las hojas en trozos muy pequeños antes de tirarlas a la basura (pillé la manía de mi segundo jefe). Sé que esto n",
-      "id": "e77841abec3b8dab"
+      "fecha": "2026-12-17T13:30:00+00:00",
+      "resumen": "",
+      "id": "e83fcd1f2cba36bd"
+    },
+    {
+      "titulo": "¿Se puede ganar más de USD 55.000 trabajando en ciberseguridad?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGdrYnpCZTRPV2traHJhZnRjbUpfYXVPd0JENEJfbzl0d1FYbGVQR0xkUk9OMUFOdzJRNTZWSHdvRUxlRHJKeWc3Q2FPN05iSDVCUXAxUngzRGlkZkhQUjVMdmNmNXN0U200N0ZseENwNDZfdkY2cU1tSkd1TUpWU3g0cUk0LVBmZk5sN2IzTGN3eElXT2pj0gGcAUFVX3lxTE9zc1BDdzFoTU5KczMxUXhwanY5VGUtTUpldHVpTGdWWjBPSk5CRXF1Sk5TbGtDYWJLT0xQQ3Nja0p3d1p1aVBPTWZHOHRMN2NaZjYyUjZlY0VPUTk0VGJabVMtSHVhUi0ydVIyeGtRei1ET0FDMXhnVFQ3dmlqLTk0QUlxbk5NSEt4YXRHXy1VcTBaQ2hBTEZMNnUyZA?oc=5",
+      "fuente": "FM Mundo",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-15T17:50:00+00:00",
+      "resumen": "",
+      "id": "7c1a6507952a1ccd"
     }
   ]
 }
