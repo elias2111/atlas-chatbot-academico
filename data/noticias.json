@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-17T16:56:34-05:00",
+  "actualizado": "2026-12-18T11:35:55-05:00",
   "ventana_horas": 48,
-  "total": 18,
+  "total": 22,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,7 +12,7 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 7
     },
     {
       "fuente": "Google Noticias",
@@ -36,24 +36,150 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 51
+      "items": 45
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 12
+      "items": 10
     }
   ],
   "noticias": [
     {
-      "titulo": "La colombiana que convirtió sus últimos US$5.000 en una empresa de inteligencia artificial",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVhLMC01YXhLMVh5dFIyTDVlY0NZREJjMUJVV3dJSzlpcnc0aG8zTDZ4UGRJZDZzRkR6Mmx3Z1UtNDFuU3UzODZ1WDBxWEQzbF9lUVl0VlFxcFl0ZENVMDZ5NzZLdlQ1ajkyeXRMNFpoTElHcC1ZaWpoR0F0Z2FIWkdBT2xxUGxPeFp5MGpZR2tNYzF3N2p5b1VRYWpzWWI0UjRnQUJNNmp4LVoxNW9lNWtrRi02dDNtcU41VWw2a2kyVmlXYnFnMlRGWlR5dw?oc=5",
-      "fuente": "Forbes Colombia",
+      "titulo": "Colombia busca crear un escudo antidrones con tecnología de Ucrania",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSzJ4WUNYRHRJTmgyc1k2dGd3b1lTbXFuSFdfajhBRWsyZXhkYkJqWU9MS2U1Y084WVlNaWVpYThUdXF5djlhMzJVenJpSHNJMG14VVFCMXZUR2ZWOHZXUkdOVkZRYk9hTlp0TE1MYlNhU2dXM1JUa290Y3RFeDNfZThDb1FrSEVhWE9wcERnSjE?oc=5",
+      "fuente": "LA RAZÓN.CO",
       "categoria": "Tecnología",
-      "fecha": "2026-12-17T21:48:13+00:00",
+      "fecha": "2026-12-18T16:25:41+00:00",
       "resumen": "",
-      "id": "4b1d7e54485ecf96"
+      "id": "cc3478cdf1cd96dc"
+    },
+    {
+      "titulo": "Facultad de Ingeniería amplía el plazo de inscripción para la Especialización en Ingeniería de Software",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGdWTVQzXy1SVjdXQ2lHNFFndnltRXRoQVRCU21sQl9sOEdnbm5Sc1JrUExlNldlTVl5dTh3ODBKWVQ1dFdjLVRHQVBoS01zVl92QmQ2R1ZONDRhM1k4QUgtbWVFWUxZTkZGUzh3anNQajhLOEIyS1d1T3NCMTVldTZtdC1yRGJvY0NuRUt1ZlJCYWc0ZENfQjVNWGtsT1cySF9FRFUzNXVxZjl0emtqbEoyd0t6aTJvcld0WkVsalM3TjRiR3Y3LTI1dGJRUQ?oc=5",
+      "fuente": "Universidad Distrital Francisco José de Caldas",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-18T16:19:40+00:00",
+      "resumen": "",
+      "id": "404016a1675eafe6"
+    },
+    {
+      "titulo": "Ibagué ya tiene 150 nuevos programadores con becas internacionales",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVQzMy1kY0xiS29ZQU5hbU1qTW1uak1QbHFsNTdIOWlYVHNOMC14UkViOEdLZXRTNjJ4MmdmNHFjYkVrVjJfY083ZzBjWnFTeHVYS1lFb0dwb3FrekVrUWVHdHhwRFNiandCQWpqY09LWXNvWjRJOFhEdk0tVGw0OEZvZWQ0S1NfY3JjQ1I0OTlPSDM4WFl6YjFCMHEzN20wODBTdExxVQ?oc=5",
+      "fuente": "https://tolima7dias.com.co/",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-18T16:03:33+00:00",
+      "resumen": "",
+      "id": "22d1a54bf92755d8"
+    },
+    {
+      "titulo": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros",
+      "url": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T15:30:00+00:00",
+      "resumen": "Los mini PC suelen asociarse a equipos de oficina o centros multimedia baratos, pero el nuevo Asus ProArt GR1X juega en una liga completamente distinta: es una estación de trabajo ultracompacta de 1,1 litros diseñada para ejecutar modelos y agentes de inteligencia artificial en l",
+      "id": "b7c007f4d3fec8da"
+    },
+    {
+      "titulo": "De la Espriella y Zelenski pactan crear un escudo antidrones en Colombia con tecnología ucraniana",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV3VaalpWcVNkNk1Yc2prTDVqNjF0WGplcG5RM2xJMzhVTmxYU1pnTEg0TW1WN3BWcF9JNzdCRGJ0Z3A0VG53ZTFleWx2SXd0Z184bjBxNDhPVVMzTl9VUUtKeFZKZXdfcFVjZl81NmFFRkZmWk92cVdkOW1uVkd4RnQwMHoyZWlqSW8zTjZJVGR0ZzJqWXpUVjMwTEdsOVl3cjV3MXJvX19NMFJJQUtTQkJTb0FzQTIzQ25XQlU2THFtajhOTC1VUGtwTXRVV05uTlQ00gHYAUFVX3lxTFBrcDhPRk50VE43eGttMEpaNUs5U0xSZnYwM254S2pBLWg5dE5SbUJHMF9FWTBkZncwbWxzVGJfektBM0lPWWJyYU92cHl3YnBhUERTYTdUczA0eUZ6c2pzUVBSUkdIM1pEY0NDZ1hERkNYbE5aVTV6cldvaDdSMGhEQk5sdkdIVmloTVl2OHJOYnp1LTVhRS1NMXFrcXdZcWZiMUF6ZVY1bTVpRUJKbm1DdVBJekdFZVhpYXB1RUxOaUVtazZ3cG9zYUJyaGthcWdJSUNUZF9oVQ?oc=5",
+      "fuente": "Demócrata",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T15:26:32+00:00",
+      "resumen": "",
+      "id": "5d5476da140ffd6c"
+    },
+    {
+      "titulo": "Alianza estratégica entre Bogotá y Kiev: Colombia implementará tecnología ucraniana para defensa aérea y protección de nacionales",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVTcycE8tc3hadjB4Wk5adzNPTUxfRjhOUGZ2SzFoNmxaenRqY2pmVWFJbXFyWGpxbVp1Q1I3blIxZm4xeVlsUThhMWd1RkF3a2JPLW1RYW0xLTNrOUJwdVdSUk0tRWRUcEdFSndFX0hxUkVxUGVhNmdSOGwyU191V1MwQVExTjNNb2R1ZFI0cVpVUm5pcjRYc0p3ZmVMU0V1d2xNNk1mRUlfWW5vV3VtRVdIaUxaeUVxakdHQ2lRa1JJbUZSelZwQzQ3MXRFN25BOHQ0TmxocmxneTBxc3BsRms1aUIwNVpJV0Z1UEVGN3RPOEVn?oc=5",
+      "fuente": "IFM Noticias",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T15:10:03+00:00",
+      "resumen": "",
+      "id": "f5879891cb38e43c"
+    },
+    {
+      "titulo": "50 millones de móviles tendrán RAM reacondicionada en 2027. Ya sabes por qué",
+      "url": "https://www.xataka.com/moviles/50-millones-moviles-tendran-ram-reacondicionada-2027-sabes-que",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T14:31:17+00:00",
+      "resumen": "Imagina estrenar móvil el año que viene y que su memoria RAM, o incluso su almacenamiento, haya tenido otra vida dentro de otro teléfono. No es una rareza ni un caso aislado: según Counterpoint , los envíos de smartphones con memorias reacondicionadas pasarán de alrededor de 20 m",
+      "id": "6eac1e658d0f56fb"
+    },
+    {
+      "titulo": "Ministerio de Educación cambia el futuro de los estudiantes: Clases no volverán a ser iguales por transformación en los colegios",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPNlhNaVFrSUQwWE1UT0VYZWdpSGZqU2tFRGRrcGpVeVdfOXFLX2tYVFVucGsxemhsSHp5Z2VEbUpzaTk5aS1fRzNDZ1hSQ2o1VVBOTU1rMFhRMDNUWW9IRXNXRnE1UWJTV2syTmZGQXFTUS1HUERHbWhZbnpieG9LSlFjaThCZllWVEtXd0hvZ3FTSllfTTFpTnhtMTBZaFVMcXpnRm9hb0NsSDR4aTlXTFhiNFZfS3lub2JTSE92cmxrM21aUjNKQ2tFMTBwa3R0UWdiT21rRlpCdnRwaE1aWW14bFVmZUZRSXJJM2ZGYzA3VFRRZ2FmbjVTRUkzYTFHZ096TTJfSTc?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-18T14:08:34+00:00",
+      "resumen": "",
+      "id": "38a79178676927b8"
+    },
+    {
+      "titulo": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
+      "url": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T13:31:13+00:00",
+      "resumen": "Faltaba Google por llegar a la gran fiesta de los agentes de IA, y eso que ya tenía varios en el camino. Con el más reciente Gemini Agent , Google ha querido ponerse a la altura de Muse, Instinct y Dots , los tres más populares actualmente. Y creo que lo ha conseguido: tras proba",
+      "id": "933c66426429e710"
+    },
+    {
+      "titulo": "Colombia lidera en América Latina el uso de chatbots en tareas: el 45 % de los estudiantes los usa cada semana",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRHpmLXVDel85dGc3VXlyaGEtVEtsT0xiNHgzbFVfQjg0MWY2UnZNeDlyYnRtSFg3SjZqWW9nb1ZDMEkxMXhiNldzN0tXMU1sQWJySHNaSEh0SkVwUEIyVUROeEFBbG41Qmo1X1ZmcGI5bFRPR2JkSEl5bEdjRzhjU3FIak95RDFLVGNNU0EzT2xVQTc5Zk53d3lkSEV5bTNaS3VVRWk1Q0d5TFJLbXhjZVBIdl82NXV2Y0M1UF9qcGlJb3RUMC1wTjB5YXU0WC1sT2xUMExBSEhzUnhRM28yamFMc9IB6AFBVV95cUxNTTEtSFZvUTZVRzBqUVYxSjBIQ0dOT29iQTVNbTcyYWo4NVpOUHoxb05TVF9wajdXREY1Sy15ZXFRVlVvOFNSNlpuc2ZvcG9GMjRwdnJ2SDZHSldBQzRIR21mMHJSVjh2bnZtb1Y3YUx2X0JGbUstUW9SRVdQRnBDb0N2Y2Q1VUdVTVFLSmdQWUNGVHBNZW9EcWFpWnplVGt3SVN1THhDNEtUY1I3OFIxQnpEdFVQaHByVnFKbE5NQWlMbjZNNndUaExkTmFKU21wd3IxUVNhcjhETk1jcTZrSHNvX0JnM2Nl?oc=5",
+      "fuente": "Portafolio.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-18T13:30:00+00:00",
+      "resumen": "",
+      "id": "c9c8a1b93445b4c5"
+    },
+    {
+      "titulo": "\"Si no frenamos la IA, los seres humanos quedarán obsoletos\", un investigador de Anthropic advierte sobre el futuro del empleo",
+      "url": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T13:07:00+00:00",
+      "resumen": "El mensaje de una ingeniera de software en su perfil de X reflejaba el sentir de muchos empleados tecnológicos. En él reflexionaba sobre el que la IA pronto podría dejar obsoleto su trabajo como programadora. La ingeniera se consolaba recordando que, a los tejedores, a las telefo",
+      "id": "c2b2e8c5f9b3b864"
+    },
+    {
+      "titulo": "Unos científicos han creado un gemelo digital del James Webb con algo muy parecido a la IA",
+      "url": "https://www.xataka.com/espacio/crearon-gemelo-digital-james-webb-para-restar-brillo-estrellas-tecnicas-ia-ia",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T12:55:00+00:00",
+      "resumen": "El brillo de las estrellas es mucho más intenso que el de los planetas que giran en torno a ellas, por lo que a menudo detectarlos puede ser muy complicado. Ni siquiera el potentísimo James Webb es capaz de detectar algunos exoplanetas cuya estrella sí distingue con claridad. A v",
+      "id": "dba9c812c1aa3a30"
+    },
+    {
+      "titulo": "DigiCampus Valle del Cauca: la universidad pública que no ne",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUG03TnZWZUdJZ2lBV0dsWHhPZUkydGkzdjNUa0JodlVIb2JfTVVmc1I2bENrZ3cyc3JXWE5ubTY1a18xY3hURTk2WUd5SHBobVNicGRJSVpyYW9HZ25vMEt4enR6RGdiX3BoWFk0S1BaZVNNejFJRF9IREdtNFB4RFVWdUo2bkZUR0x1dklVSlE1S2N0OGd5Rk10Z1BvbVBscHA5VGl0aV9zbkctZ2s4?oc=5",
+      "fuente": "Diario del Cauca",
+      "categoria": "Educación",
+      "fecha": "2026-12-18T02:22:43+00:00",
+      "resumen": "",
+      "id": "6a18b2bd2705f8c1"
+    },
+    {
+      "titulo": "Universidad Libre Seccional Barranquilla celebra la Acreditación en Alta Calidad de los programas de",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQR0d2bXhJT1gtR1lodXpGWDh5MDdhRXE4VGE3MHpJRG9KelpHQXpFam5ycG1mOTBURkVtMGRNTklSWG5ZYkN6WUxBRlZ4V1c4TmtrYmhMck05UTBqNll6cDVfUk94a19MQ2dycVplbWFRRFlHNkcwb0YzUS1GeVZIUmstS3hoeE93Qkd6MFI5TExOZGM2YmQxQnpuLXBQYmptSU1WeV85elNiZ0ZyRExWSUY4eWJ1bFZlRk5TMjdUYTlMcVFURk13Q3Nqc3hDNnpMSjFhWFJuVkVXLVhBNFlpUlRSRzJPODYxcE1JTjRuMEx5LVdaMU1LMlZrMThiX2xrVThkWjVUMlU1OXZlMlM1bGhXeEtzVldhc1ZPeEJ5XzFobjhyVkh0REJhVEFyUjEz0gG4AkFVX3lxTE5WM0tfcU5LZDVqRGw1RzJiNlN0Z3ljZVVGbmdWT2RYRk9pQXBWY3h2X185XzNaeVZUa1NBQVJyZlFORmJ0SXBicXJkZnpkOUNJS1NwRXZhYnNRd3lKWkFLVWpuOV8yWFgyc3VMWkhFNXpjY3c5TUVCdmZ4TFM4MEdpTnkxcV9SVk9XR043WG9zS2pLSFoyam5QSmFDdC1qaEl2R3BjY19UOVBNRHFOTmFqTHowVzc1bmVfN2VnRDNBakk3cW1TcFhlRWJzWG9iWmxVaS1CR2lsYjJwWkZkcEdsalFxaldXdllQZDJFYXZMQjNZVzF3S18wdHFQbm5vdExJSzE4Si1FSzU5YVJJcTRMZS1UMldPbmY5dGEyaDFZU2ZCckVaX2dWd0JkcnhqRFZBTFFfYTVwVQ?oc=5",
+      "fuente": "Emisora Atlántico 1070 AM",
+      "categoria": "Educación",
+      "fecha": "2026-12-18T00:25:38+00:00",
+      "resumen": "",
+      "id": "be35805b7b72f8e8"
+    },
+    {
+      "titulo": "Digicampus gradúa a sus primeros 19 profesionales de programas técnicos. Este es el primer resultado de la alianza entre la Gobernación del Valle del Cauca, las universidades y el sector productivo, que busca acercar a jóvenes y adultos del departamento a nuevas oportunidades de educación superior.",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMGpTSUZXaUZMUlJ3R2V3MVlaN0kxbDRNcFA2VlFaR2xVcHZxWThBRVdXRXBqdEFTOHZGNFJHQkdFeDlGa3drWmdZVkVINC1ZSGJPQ0NYTjFuQWR1ZndjREl6UjNRUWZzT0dVX3BRMHVwSEl2S25RRXR0MUhsb2xpVmZ0UDE2ck1YS2lUdEJzRm9HRHJvcmZOWV9hMV9FWC1BOUtnRHh6czhXc2I0WXcxLTg3YWdydk5tb0w5RWRZRU0tM0V0ZldNLV94WjU5NkZ2czFRR1doUDJRQW96VFgtWlc5a2tBZXJzZ0VoWGRSTVg?oc=5",
+      "fuente": "Facebook",
+      "categoria": "Educación",
+      "fecha": "2026-12-17T22:22:24+00:00",
+      "resumen": "",
+      "id": "33224b0c7efdad3c"
     },
     {
       "titulo": "Abren 150 becas para jóvenes líderes que impulsan proyectos sociales y ambientales en Colombia",
@@ -65,13 +191,13 @@
       "id": "940720995737ea15"
     },
     {
-      "titulo": "La IA podría descubrir la clave de su celular con un video",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWE9BVEstcXlXUzQ3SjVFcHZ6YlkyMm9lWnpSTU02TGZncmhzZDllYWJmUjVlRkxneUQ1QWxXM2NXX0l4WTc0aldZYlAtWVdkb0pRbERydmk3YThPbEU0dF81UVBObmotc2hSVC1FNHIweUd0UnpoYlgwMzJBSlktS3o4ekx4TkpDdGlUMV9vLUJTTENSQ2dveTJleFkzb1JON0tYUUFiekxxeGozUUE?oc=5",
-      "fuente": "Colombia.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T20:41:00+00:00",
+      "titulo": "Superindustria sanciona a Claro, Tigo y Movistar por fallas en protección de datos y atención al consumidor en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOFkxMTNIVnQ2cUxCOXB3dWx0MkwzSkxWQ2tjVll1Nm1oYW85ZmdHU1pDLVIxVHliRVBpNFQzUElMQW0wQ1RmajVqdUlDdFlhdDNsUUE2MWd1SlNHZWpHX0RfbklEdk9IdEFrbUtjd0ZXX1hwSmh4Q0J4NTJNcC1HS2hhYTRMcXJSOWVlVTBRbkRiSkJ6cWVsNkFSYlNqdGtWbjNQZFJUeFc2ZEc1MzRLUkFsUGRHZ1BLTFYxZTRNcHZmaWI4aDlCUW5PSkt0VHh1QWFrYnRR0gHbAUFVX3lxTE5IdGRDN2NvZXhaeVZzczJzV1pQT1Z2NmgwR3R6Z2VGbnlmQmpKcDJTSEtDOW1HcnBudWhMem1oSGNQay16U1BHYVV4SGNKYzlMTzNzNXd0dG0xOG9yVXFzbDIxOXE5T2Jua2h4VWZySDFaTk82bnFxa0tETFhmYUlQR05WSGt0VUZUbE92bERKS2prZDFYaU1NLTdveWR1eVJDVWk4QXFDa1hMeXFfSkhoTV9RTGV5YmdsS0Vfc29nR3BCZEJQMmw2Zk5LYjcwZXNvbjY2T1dpM2lGUQ?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-17T20:41:17+00:00",
       "resumen": "",
-      "id": "274fefd463f122a8"
+      "id": "84ab17c9740d8faa"
     },
     {
       "titulo": "Consejo Superior Universitario define inicio y final del periodo de José Ismael Peña como rector de la Universidad Nacional",
@@ -83,15 +209,6 @@
       "id": "552df6bf15d421bb"
     },
     {
-      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta. Los NemoChonks apuestan por hacer más con menos",
-      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T20:32:00+00:00",
-      "resumen": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el informe AI Index 2026 de la Universidad de Stanford . Estados ",
-      "id": "7e445eaa97a98086"
-    },
-    {
       "titulo": "La Universidad Nacional extiende el periodo de Ismael Peña en la Rectoría hasta 2029",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaEh5SzRRb1pzR0dFd3p6XzlqNXFqY1JHQW9hazNCcm5vdXFSN3FjSmNPQk5OY0tRdTFUTXJkZkt3U1UzTDJQY0dRR0RIM2RiZmV4MVh5RXBzOWptV3dJMF9uX0ZOd2JxVFMySU9fa3BwUVA1dTUxVDlLb0FVMjZkU3pCQWxKT2NQLWtvQmlUZ0FULVFYbjY0RkJhRDFaYVM0ZF9rNGxQY0VQUDNaMHZVSDQ0UTlKOXMwd2tCMGM3T3hLMTBaTEd6bE5DVTRSa3hVMHfSAeYBQVVfeXFMTk0tQ05BUFMwNlFRa3YwbGFtb3A1NmJ3eVN4THV5ckplc2xOWVk2dzdXR2JkajV5NXplWnVLWHZZdEtBOG16TWpsS19lelljc2ZfNnFfa2plWThwN0Q1NUc4cGtXWmoxSkZxcHE3ZXV1dzRmMExTbDhUY0lXUHBxSzJNck1qN3VIeXBHRXpuVmliXzJ6TjF1RjV4cl9adEFMNXJiNkVnSldOYmRBRUE0WTNKM19PWjdqc3pEWmhWRExOWENMMnROTmM5Q2V5S3dBSmp4UmFZUVAxbk1yb29kRlJvTnEwUFE?oc=5",
       "fuente": "EL PAÍS",
@@ -99,33 +216,6 @@
       "fecha": "2026-12-17T20:12:02+00:00",
       "resumen": "",
       "id": "112f8a9613168a04"
-    },
-    {
-      "titulo": "La voz humana frente a la inteligencia artificial: Juliana Cuevas y el reto de la automatización en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblROcWIyRUZmSU1OZWdVVlpvMHk5cTlCaWpIUW9PNzRQUF90VUZYXzhnU0xKRzFWVkVGR0l0VDlLOEprVHM0RDF4N2FrN0c2TDhodVFRZDZEUTNaVXI5WWpuaXA1RXY4eXo3MTVCQ1BTNjJsRktEai12czlhQnMtVHFsNjNtZkJzXzJfVFZEcjdubVpVQkZqQl92eXpLN2ttQ0Z0clg5U04tMEFKQzZSbVVHTVE0UXR4ajBnZFc4M0pYck9fSVHSAcsBQVVfeXFMTTg3YzRnNTBfdGdxeXE5VzN5c3g1UjlMVGVFX3FNR1FadHpaZVNxNVBMS0pfeHQtX0ctT0h4YnhvZnFkd1piSXA5LVQwXzlnRjk2UjhmVWgydUM1RmRaRjJRSy1qa1pia0RxVWhZbi1QbVFheDVRY3hWNzF2SU54OWo0dUhwN0wycGR2QzR6WkRmcmhBcDRsYkpWVUd4ZlZoS1U2SzNpZGR1R2VkZWRPRE9DdHh6UFo0UV9oQ0pnaF80X0d5a1hlYm9MM0k?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T20:00:55+00:00",
-      "resumen": "",
-      "id": "9e9c83e86c91ba89"
-    },
-    {
-      "titulo": "Cambian para siempre las clases en los colegios de Bogotá: Alcalde Galán avisa a profesores y estudiantes sobre ajuste en 2027",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVWtTR0c1bnJSUDhUdkVGemdNM3lkNmx0Yk9Lb0ZqTWFtSmk1TFYta0pmYXFMUTh3NXhYc0FNSEtiSk9rT0hDYTdIeW96eWEyU2JWdkQtZGhER2ZzM2RHbkVvNV9xaXpKbkpCWXRNSzVwNnFMUEZvcFhnc2tpQkpBa1RyLUJQbWlhWVd0QjJIZ2t5WnY2U0hpVnhqWUVHenQ1aXJVakR3MmdRN1FNUXNTcmJhTndqTUY1ZnhtMzIwaUtpMmd1MHRyTktjd1J1RTliNVVvSkRjZm04MG9EbnJFaGtzWkk0Rld5QlA2VTNVY1FvbmQzRDhWOUdHalJjb0IzZG9pbXVn?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-17T19:57:08+00:00",
-      "resumen": "",
-      "id": "ecdb4b3fc5d688d3"
-    },
-    {
-      "titulo": "Rolando Roncancio-Rachid, reelegido rector de la Universidad de La Sabana por tres años más",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSW5KSGk5R3RDRlc5YUpCZDVWQ3F0YnN0ZTRHaUhSN0FBUUpMTjhpOFJRQmV3ZndlODdZS2cxQUh2WFNyS2VOYjBFN1dxZ2k2eFJYcFdPYzRXemdhYVRPVzFoZ1MxdnNuVE5nUVE1R2NOTVJJUlNtdTNfeGMwbzRrOEZpdllhUTNlSXcwRGhmREVNZ3RsVDdmWkFNZ0ZzR1JZMzV3c29zLWNyZTlZVFdQa2FKdkpEN2NlQ291VzZFZlRGWTJtQ1ZZQ3l5N2V6eExW?oc=5",
-      "fuente": "Forbes Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-17T19:48:11+00:00",
-      "resumen": "",
-      "id": "997242158a943e06"
     },
     {
       "titulo": "Pronunciamiento de TransMilenio sobre una falla técnica y el descarte de problemas de ciberseguridad",
@@ -137,69 +227,6 @@
       "id": "972b542eab8c6304"
     },
     {
-      "titulo": "¡Ojo, padres! Bogotá cambiará el tiempo que sus hijos pasan en el colegio",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbXQtZERJZUhtdWwwRkxzR0JBUHhKQTdOdWYyVF92MV93TUYwWTY2SXc0c1dLQ2lka21feVNuS1Q1a1g3a0hNUE1nc2hiWWpBeXktdC16cFdDWGNWSTBieVdXWHNpNUhMc09adUFndXhhbVkyMGhtT2p5Sm5Ga0pwUDJ5dW9pZlR3WXZZLW1aZFIyNzZmemdYVV93cDlHN3hyakkxZ0JFbHZpRUhjMmoyRzdyU0g2dw?oc=5",
-      "fuente": "Colombia.com",
-      "categoria": "Educación",
-      "fecha": "2026-12-17T19:40:55+00:00",
-      "resumen": "",
-      "id": "fe9dfc933b8d6114"
-    },
-    {
-      "titulo": "Consejo Superior de la Universidad Nacional decide que José Ismael Peña será rector hasta febrero de 2029",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVVFzQTJvZ1lNcGlFR0pRRjJfaGN6dFp0eGRuYzNkbXAxcFRsX0tYeDhDaVNiUFRBS2lRMnJLNzh1RlpIczU5czE2RzFwUlhCbHNxdGJBRWhwelk4RWU3Vkk3bzF3VTJVMUtfQ0dxMThhNHFGdTRuTmIwREtZV0ZHMUd0RThKUjdTaWNCQ1ZRb3dmUmJCaTNva0lkbW9BZ1RTRlRSWmlDZkZWUGJnSjRDUnk2TDVvM0hTTkJHQUxKS0xKbWRCMWo2V0x2V2ozUkR1VGRMX010MWZzb20yQUFzdl8tU2t2WWV2ekViWms0aWhjOXJqZHF4d3B5MUw2SEZKcVlMWDNVNDI3UzZT?oc=5",
-      "fuente": "CAMBIO Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-17T19:40:11+00:00",
-      "resumen": "",
-      "id": "043c40b1c2475849"
-    },
-    {
-      "titulo": "Postobón, de Ardila Lülle, y Grupo Argos transforman la educación en Colombia: alianza cambia el rumbo de estudiantes",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWlPQ2ZwcTAtRUlmVkVwaTgtdzBra05YaXRRY3N0QjlqN0lCUm92TENYZEc2NG5zVUlFQ2ExUmY1QVppdUNNVzJxWDhWZm1TOGtsWC01QWFTTkV5aE9DTndsbmM0dmpCOVdWQkYxTHhMcHZQdF9TMktMdER5ZHZ2QnhxYV9XQzBfUWFOREJhUnRpREhJN1A0UG9ROWNRamNhVTlzUU44MTN5bHZXd1JwdHRYcXA5d1dWNUEyM242UFlCSE4wT2JwLWhBcVNIaWR1UlhVSHBWck9jYWVFem02cmt2UXhaNTJDZ2k2M3k0eG1DYWVrNDRTWFhn?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-17T18:56:03+00:00",
-      "resumen": "",
-      "id": "3d246fcae4d8af47"
-    },
-    {
-      "titulo": "MinTIC lanza buscador con inteligencia artificial para facilitar más de 70 trámites con el Estado colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY2VjTVoydHdtNzliT2NKQnduTldYR2huVzdXYlZKZUU1elFxQmxhLXdyV1FWRGl1bjhTR21wTjFuWW9fMExlOXpZYVh3VE1QZXpncDBlVHYwR1RXQnFMSG5pTUJCVmd4N29JOHd0UGxGd1FZNHc1YTlHalhzbWVQcUotWTMtUTJuT2diMUZjQzBLTktfV19MMU1fSEw1Y2dkT0ZNdVFxWHZGcDBsQklEdFk1MzlBMkNGSkxINFg3aWhybTdma05YVkpfakUxOVlkSkI3SEZIR1N5MHpMbHdLd3BtUDAxbkRjMTZJWDNMYmc?oc=5",
-      "fuente": "Agencia de Periodismo Investigativo",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T18:11:15+00:00",
-      "resumen": "",
-      "id": "33b0f76cbe76c20c"
-    },
-    {
-      "titulo": "La Agencia Tributaria reconoce consultas no autorizadas de nombres y apellidos a partir del NIF en la Sede electrónica",
-      "url": "https://www.xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T18:11:00+00:00",
-      "resumen": "En plena oleada de ciberataques en España, la Agencia Tributaria ha informado de que alguien consultó de forma masiva nombres y apellidos de contribuyentes en su Sede electrónica. Según se indica en el comunicado, el incidente se produjo entre el 4 y el 9 de diciembre, cuando se ",
-      "id": "f5b40b6660f5f811"
-    },
-    {
-      "titulo": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
-      "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T17:28:34+00:00",
-      "resumen": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una de las últimas terapias que ha salido a la luz es la combinación de \"intismeran aut",
-      "id": "7d1e66aa31b4e9dc"
-    },
-    {
-      "titulo": "Universidades advierten desafíos de la IA; debaten sobre impacto de la tecnología en educación superior",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWWh1anNaY0RlVG5yXzJtdzFiN3owSEVZTHltT000MVE4U3B0QldmdnhYSU9ReF9WX3I5UWdFbmxSZnJXeW5MQlRySF84OEtyTU8xWk9HY0R1UmJvWUU3Z1E5MG1vVFE0eEFqQlM2Q0hkeVBCcUpGMFIwcXNoR3BuX0U4bzJnc1k4NlZlSG5XNENKazlmU01kRm0xR0I1a3R3MEhjaXBGQl9EN3RVYkROZUk5LVN4Si0wNEhHQmNYV0JLamRwWE8xQUxkTnlPbUNXUzA5ZnNOONIB6wFBVV95cUxQODUzNlEtWG80V3dteHlDeWdVWGlISV9Bdm1DOFhXdTBtbXhzd0JkNExLa0hydEtaZVh3eE16MTBnZ1lobWZmYVhUQmpXOEtEWWREQzgxNTRFMFZZT0xnSmdwMU1UdmlCejFLaUZCc1JxOE80cDQ5YWpVQ3AwSDE4eWdXdllRWElheDBYeld1TTkxTTR4T1hDZUg4ekg0alE2OTBpSVF4OHlFdmtsT0NmaWoyeUV0VVJTX2FFWldGQ2lhNVItWk1KOTk2RnNfR3BCZ3Q1ZjQtOEp0UDRhX29kY1dKdE5XMHdTcXFB?oc=5",
-      "fuente": "El Universal",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-17T16:53:46+00:00",
-      "resumen": "",
-      "id": "b0920c6e6d24250e"
-    },
-    {
       "titulo": "Talento en ciberseguridad: Hackatones para jóvenes en Bogotá, Medellín y Barranquilla",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHlOMHltUGhLamRtTGlLM1dKV2llUnVmRjVrZkpSTnpBZHJZMklNdDBfYVdLRnpHWnZLaVJfUzRqdmloU0IzdmllclJGNWpWSl85Z2lfUzgxajVKQ0tHSmFmZ1FUX0FMVGFiN0h5ai02aVF5R2Z6b1BWWW5XcFdwY2h4Sk1PQQ?oc=5",
       "fuente": "Impacto TIC",
@@ -207,6 +234,15 @@
       "fecha": "2026-12-17T13:30:00+00:00",
       "resumen": "",
       "id": "e83fcd1f2cba36bd"
+    },
+    {
+      "titulo": "Crecen los graduados en TIC, Datos e IA pero las empresas demandan pensamiento crítico",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb1FuR0FDMHdtT1ZZVEloa3VxR04tYXBTVHNGUmxVR0F3ZXlBUEdBT0p2Rm5MU3NSQ29xM0hHQWd5RDJjdUlvaXd0M3BnamhWNXJLWTloWUlONDk5VTdnLTh0clA5MDBuTFdRMzlhTkFtSnh6VjZyU1JQZmFiMHdGSXlwXzhNQ09NclNkQ1Zxd0xMRHplSXJTd1p1YTRkR1dlZjNPLTBkMEVwRXc2Um5oY0hsSnlCc1hDVEdHNGo0MXRsX0hkSTlJbllkdEpSTGpxeUZj0gHuAUFVX3lxTFBvT1I0RVppdkNvSWU3dkxNWmtVYV9yMDJiZVg0RVJieEZQMHExRlhQSHRRNEppcGEzd0JNeHZ2ckRORjJYcHZRTkdPbGxLMnpMNUxtWjZ1dTNJOXJDLXRaYV9PWkZ2dGlZNVJwUE93OWtWR0x6TmR5cllSOG1odFB6Sm14Q1Y2WEFOTXRHZjEyVU5zcmtEQmJuVWlJYXYtRmdaT0JrS2RVcW1RS0xNbjl3VDdMMHpWYzVlRGhKaG5ib3RMWXh6Y1NRanNDZVFMbmtadFJmWFYxWWNNVFI0cVVleWcwOWN5X18wT01Qb1E?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-16T18:17:00+00:00",
+      "resumen": "",
+      "id": "7def1dda06a86b70"
     }
   ]
 }
