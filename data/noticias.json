@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-19T10:40:08-05:00",
+  "actualizado": "2026-12-19T16:05:56-05:00",
   "ventana_horas": 48,
-  "total": 24,
+  "total": 22,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 1
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
-      "ok": true,
-      "items": 75
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "fuente": "Xataka",
@@ -36,13 +36,13 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 47
+      "items": 49
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 8
+      "items": 6
     }
   ],
   "noticias": [
@@ -72,24 +72,6 @@
       "fecha": "2026-12-19T14:31:10+00:00",
       "resumen": "¿Qué le exigimos a la cámara de un teléfono móvil? La pregunta parece sencilla de resolver: una serie de especificaciones, una serie de avances técnicos, una serie de soluciones de software que nos faciliten la forma de capturar imágenes. La realidad es más compleja. La relación ",
       "id": "fe7d25a509fc19ea"
-    },
-    {
-      "titulo": "¿Cuáles son los empleos que están más amenazados por la inteligencia artificial?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSnBtUUxabEZFaVM3TTN2Q3l3eG43V29jamlSYlBfdXdjM3lOYnc4THZjelZTRlEtX1pldjBGWnZYOUlYN2NQempHcnpfcVFEd0FBOGJFcHA2WEx1ZmQ0c0kyc0twWndWUFVSUlY2Yjh3bHE0bzBkcEtraTRhNWJEOUFVREh2eWw5Sll0WGhKSDBMNUFVRWItczhGdzRNcTYzWm1aY2I2ZF85RnBQTUZnVk43V3NMV1p2V3NYU2xCRHHSAcABQVVfeXFMTXl0Q0YzUjhYdE5tZ2tsWVQyRTlLdHFoUzJ1UWdYWnBubTYySTVjYUdiakVzZnp1UjFWMkdKOHNTQ19Cb2Jvd19tb21qMVdCekRNb2VDOThoTWxwUi10Q2lNUjB6OW9jaHNwMWZibTV2MWNmQWYtM2pDYXFYNVRjTWZjZGZhaVRtc016c2ZrajlrdnA4ZGhjbXZvSTRLc0RFN0w4c3JTMUFMWnc4S1JuRExJMnJocHo5YldUdHgzeVpH?oc=5",
-      "fuente": "Noticias RCN",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-19T13:30:39+00:00",
-      "resumen": "",
-      "id": "d8ae97812e99f2db"
-    },
-    {
-      "titulo": "Ucrania brindaría apoyo a Colombia en tecnología antidrones para combatir a los grupos armados",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFdqdlJ2SUZoMjZ0cGhjWDdDOHFvSER1a1hNY0ZnQ1Frb3VDN24xZGcwSHZSNmJyTDJtdHNRZ01iTW0yNHlQLXFlbmctWE5DVzlYTUdOZTNDQk9xeWNyeFRrLVFfMFJCM05EZ1RKTmo4RjVPVGtmYWpFNGRBaG50YnhWQjdHQVcyMlQ3U3VOb3NzU1lDMG1IX21sal9MUmtmV1V6bmVxZDVVY1I1VGg1NmVJdzFSOE5EZTVQZVBuY25tV2xm?oc=5",
-      "fuente": "Latitud 435 Noticias",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-19T13:16:48+00:00",
-      "resumen": "",
-      "id": "3a51cd468452d3cc"
     },
     {
       "titulo": "El gran tesoro de China no son sus robots ni sus astilleros militares: está bajo sus pies y \"hay reservas para miles de años\"",
@@ -146,6 +128,15 @@
       "id": "8606432f5bd9961c"
     },
     {
+      "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+      "url": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-19T06:52:18+00:00",
+      "resumen": "\"Buen dentista Pamplona\". No hace falta que te explique cómo buscar en Google porque imagino que ya lo has hecho. Al fin y al cabo, ha sido el pilar maestro de internet desde 1998. En teoría, lo que primero aparecía eran los resultados más relevantes e importantes relativos a tu ",
+      "id": "7a614c218c4f74e1"
+    },
+    {
       "titulo": "Saco pecho por la educación pública en Barranquilla",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXU1Q09FM3ExNmhRVUg3d0pDRG5sbElraTYxd2xCQ1RPWG9nOEtHQzNZOEc4cDJ6bVpkM1NuWmVoNWdRNE1oLVlCNlpaTjJIczNlekZLY1lWWTVjRkN2NXVfS2tOZXUtZHBxc0I5MjR1cE9YVFNOR2xxZGZjNFJsVTJvcVFuZUFBbDNPM3VRRkNIU2xYVnV0V0xIYW9hM213QTg1VUZ6Ujl3UGFx0gHHAUFVX3lxTFBRV2lhcXBBaHlKc24tdE00V0RWQ1gtY0lORkpjdTdSeGFDYjBBcHJKSkd0ZGhXM0hlNDYweW1RRG53MElVa1M3blc2RjVxRzZPYlY4M19UNl9OX0FKcEJWVkZiTW5Kenk5Vy1PMEVUR2VZQThXN203cmRmVjIwZlZhclFxNC1RNTNidFM2eE53UlkwdHltU1ZjVEp4VkpPeVlVdGNGYmdfLXB4SzJkUlNQUndhd3RjRnVJREZWb3U1SV9uUUhvNUk?oc=5",
       "fuente": "ELHERALDO.CO",
@@ -180,6 +171,15 @@
       "fecha": "2026-12-19T00:29:08+00:00",
       "resumen": "",
       "id": "6aa1ee43f73a708e"
+    },
+    {
+      "titulo": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
+      "url": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-18T23:00:00+00:00",
+      "resumen": "Este viernes 18 de diciembre, a las 20:01, uno de nosotros recibió un mensaje en su iPhone que advertía de un incidente de seguridad que afectaba a sus datos personales. La comunicación incluía un enlace para ampliar la información, pero, después de varias semanas hablando de bre",
+      "id": "7f117d3e72abc770"
     },
     {
       "titulo": "Universidad de la Sabana reelige a su rector para un nuevo periodo",
@@ -243,24 +243,6 @@
       "fecha": "2026-12-18T16:03:33+00:00",
       "resumen": "",
       "id": "22d1a54bf92755d8"
-    },
-    {
-      "titulo": "Superindustria sanciona a Claro, Tigo y Movistar por fallas en protección de datos y atención al consumidor en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOFkxMTNIVnQ2cUxCOXB3dWx0MkwzSkxWQ2tjVll1Nm1oYW85ZmdHU1pDLVIxVHliRVBpNFQzUElMQW0wQ1RmajVqdUlDdFlhdDNsUUE2MWd1SlNHZWpHX0RfbklEdk9IdEFrbUtjd0ZXX1hwSmh4Q0J4NTJNcC1HS2hhYTRMcXJSOWVlVTBRbkRiSkJ6cWVsNkFSYlNqdGtWbjNQZFJUeFc2ZEc1MzRLUkFsUGRHZ1BLTFYxZTRNcHZmaWI4aDlCUW5PSkt0VHh1QWFrYnRR0gHbAUFVX3lxTE5IdGRDN2NvZXhaeVZzczJzV1pQT1Z2NmgwR3R6Z2VGbnlmQmpKcDJTSEtDOW1HcnBudWhMem1oSGNQay16U1BHYVV4SGNKYzlMTzNzNXd0dG0xOG9yVXFzbDIxOXE5T2Jua2h4VWZySDFaTk82bnFxa0tETFhmYUlQR05WSGt0VUZUbE92bERKS2prZDFYaU1NLTdveWR1eVJDVWk4QXFDa1hMeXFfSkhoTV9RTGV5YmdsS0Vfc29nR3BCZEJQMmw2Zk5LYjcwZXNvbjY2T1dpM2lGUQ?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-17T20:41:17+00:00",
-      "resumen": "",
-      "id": "84ab17c9740d8faa"
-    },
-    {
-      "titulo": "Pronunciamiento de TransMilenio sobre una falla técnica y el descarte de problemas de ciberseguridad",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY0c4UlFoUFcxM2V2Uno0OVlHcEFWLTJzRGZpQW1UQzcxeC1PLXhSQkt5Ui11M0tFSWVMSkFCcGdyVjVfYThyVUFGbGZvT3JxMGJUc1NCbFZYVGJOS3JOY2stR3l6VG40WEVCN0poVE1CWUZBVGpiQ1h3aGxIcVJpRnlKWVhwWFdtOXlJOUQ5RVBXR2RMaUQxQjZBVUNfVzduOEtMa1VRWkFYTDV4OHFWTHBuY3d6TUpBUWZEMDZuT3gzb1lQQzNqYmh0R0gtZy1oby1WTWN3Mk1hWk1aRmVIbmo1RQ?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-17T19:42:58+00:00",
-      "resumen": "",
-      "id": "972b542eab8c6304"
     }
   ]
 }
