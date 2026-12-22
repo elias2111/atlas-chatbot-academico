@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-22T12:49:33-05:00",
+  "actualizado": "2026-12-22T17:54:20-05:00",
   "ventana_horas": 48,
-  "total": 21,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 54
+      "items": 58
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 62
+      "items": 61
     },
     {
       "fuente": "Google Noticias",
@@ -46,6 +46,60 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "FODESEP y SONDA se alían para modernizar la tecnología de las universidades en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3aDFCS2lFaHhCNU00RVhvMXFDeWpsZ2lUR2dSMTJLanpTNTJ3V3EtUjlzeDM3TXpVYXdwMndBNXFRMkpzOV94dmQ1WVhjb01kanlMd1pULXloakpTNHhLMmh3NnhsQVgzenBrLUZ4Zw?oc=5",
+      "fuente": "Revista C-Level",
+      "categoria": "Educación",
+      "fecha": "2026-12-22T22:36:55+00:00",
+      "resumen": "",
+      "id": "0d8ded5dc774b3ef"
+    },
+    {
+      "titulo": "Vocero del Gobierno denuncia presunta manipulación de videos con inteligencia artificial para atacar a De la Espriella",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRnRJWmR5cWp3ci05REZiekw1ZlNReXo3ZWZXQWRXWHN5cmpjendFWTBNT1FyVFdoVTFsNG1ia3B0NTRMQ0hpYm5RQ0NENGc5VTZPVmk0YTc2ZFJDa05paUhiYUFhRng4LTZhdkxTaFZZVVZCdkRkeFNxR18tYlE5bk1rUEpEMzFJeDktRlA0bjU2aXdDU004M1BMX2NwUlc0MS13cERWWk1uSWJESURlOEpMSFp4TW9KRmdPQWhldXI2VFNpRW4tdGJWa0lPdUVFTUdMbGY2dnhSaC02QW14NUlUY1ZQcUV0dEdDcjFWR0E0d1FGdmVpZA?oc=5",
+      "fuente": "Publimetro Colombia",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-22T22:01:27+00:00",
+      "resumen": "",
+      "id": "f3d0ddc8ab683d84"
+    },
+    {
+      "titulo": "El programa de Psicología de la Unipamplona recibe la Orden Manuel Zapata Olivella por su excelencia académica: “Es un honor”",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVTdpTkhkTFdNNDJzMkNMRlVQelB4dDFqYzd2R0pibWt0LUtsZHdKalpLV2RvVlJtWDdDSGlZVF96VXkzQVkxV3F4VXR1WEhJZElTZVRTRklXdDNYNlVvTlp0QlB6aXZ0d094WkdmMUpGMGFEOE9nX1VUa0RhZXdRTVdZMzZ2UW1SQWZlcHFtdE00Y0FNTnBNOVFMb0JENURkOFdZaWxnZTM3RnROMHpZTUZZNWlwUlRteDlEUXhwYjNud0ZNcEdxcFlBTTBMajdrNEFpZ0hRWXZCV2ZjVWg1elhtYkIwc2JuWkFiZkxxMzEzcVBaUUtBbXE1OV9TYkxmakRxYnQ5c0HSAY4CQVVfeXFMT1FSWkZ6QzZzN1p2V1gtQlBTLVhfUTdiVC1VZDNlSEhBWmh5ZlFsVjRVcWZQUl8yay1lWW5QRmdwMEZVUmNOeUFrb05HcFZ1Wi1NaEIwYVhzVEFISGxLelltM0ctLWpzX1ZEOUNpVnJpeF82Y1B5c0lJaVdnZkpYdk9Jc0kzcXpYbm5BZXlkMFF5WGdhNWg5Q0pIRUVFTm1YeTZuVFFjSlZsVW05U0lfQlEzTFVlMkJHaVJBZEFQNkQ4b3hNS0sxZVZKM040SDU5YzhRN3hySG5ocnExa2doRlZ4VW9XTVpHcGEyckZfMzd5ZkljV2F4aUMyemRBa195SlpPczFSbnJWSzdZbzZB?oc=5",
+      "fuente": "Revista Semana",
+      "categoria": "Educación",
+      "fecha": "2026-12-22T21:52:39+00:00",
+      "resumen": "",
+      "id": "9da6df1d01c327f8"
+    },
+    {
+      "titulo": "Del colegio a la universidad: 886 jóvenes lograron doble titulación",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3E0cEFHSWhPSWFhaDdYNUdBLVBZTk9uSDl0MVJ4ZHhBSVNkVnZHNExxa0hnS3J2cFRGUkpkaWJMSm5HNFBLN0MxTU9Yb0RFcUZINzlwcGhnZXRIVEZ5bmp5M0psVUxUYjBBUVdNT19NVnZsb2ZYM0ZoQ05sclAwOTRsbG01M3JIS2xfUHVhaw?oc=5",
+      "fuente": "Kienyke",
+      "categoria": "Educación",
+      "fecha": "2026-12-22T20:55:30+00:00",
+      "resumen": "",
+      "id": "674ce40c1d2e5152"
+    },
+    {
+      "titulo": "El tungsteno, clave en la fabricación de chips: Colombia lo declara estratégico y su hallazgo en Caldas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOWFQRldlY1lRNkk4MkZtRUlHQmZoOE96V1RmQkJlLXo1TnNqdXc5YUUyY0N3cFVMNjk0OW5GeFFiMGNHdllyM1Voajd4RWNLd215dzNBemU5RENRaU9qQjZfQi1OTjFPa2c0Z2N6TE1fZmxvTGlrV3BWYy14LUxPNzVlYU9YUzJKYWhwUDZSYWxNZTFkblA5SWdtQ081WXl4OTRydUQwRk45WDdHbTZuRTRZRWYxOXMwM2NvWWZielp1RzVRSnZfbk0zQlhiTUVyWG5DS2VDQWVIOHBQLU1URkd4b1LSAeoBQVVfeXFMTWlsQWRyRmRZODZ3MjMzVmtnZnphTHJhWGVDNll6S2dIM2RJS2xlY18zYWRVRHZROVJOVEpjalJnUkYyUlI2YW9sWFItNTY5WS15Y0M3eTlXNFoxVlFQU0ViSEthM1Y2eldIV2J2QUtUYk81OVJtOXdjNC1DZ0RFVmh5UERnMnpVWkFXLXUyN3JFQ0tQQ2lSdTUxMWhiYUZVS0NhcjZuaVg5SmxtVktHWkxTNVBSSUV3MHF3RGJrekpLa1dqQTBnbS1QLUdYVmg1QTBZWm0yQjZzcUZadFFYNm9nY0sxWm84Z2dR?oc=5",
+      "fuente": "Valora Analitik",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-22T18:21:00+00:00",
+      "resumen": "",
+      "id": "6739bf8fd9978aa3"
+    },
+    {
+      "titulo": "Por la crisis de salud docente, el paro de Fecode en Colombia se prepara para el 28 y 29 de enero",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZW9sYnNJYXNJUmYwY3p5YlFXdFZDd25PLTdYVGQ3aldaME1XNHQwWEFFNHZ5bDlHdXhsblpURDZjeUo3ejBNZXEwalV1azROQmhzejBOTkt2SW41UnA2amN3cFhRVWFFdTNnbEh3RWdCSWFzRExYOFQwckJsS1I4SGh1NXZIY2IxdEVJdUFlbkJkODNRUFRvVDd1Skx1cEV3anh2U0JhcFBBU0JPTXJQR0xiOE9xVVJXWi1ZSHh0bw?oc=5",
+      "fuente": "Latam Gremial",
+      "categoria": "Educación",
+      "fecha": "2026-12-22T18:13:39+00:00",
+      "resumen": "",
+      "id": "54239e568717333a"
+    },
     {
       "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
       "url": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
@@ -60,7 +114,7 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY2RETlVab1RIeG53SEFJX3ZyLUgtWTB2TDBpekZSOHBPNHpSTG9CZ0ZfQm5VUFpIYWlQYm1hTHpvWnQ4VktFUi1PNE40UEJ3VF90MGdUSWRrSGc4TlV3dkhmWm1vdlpKQWw5ZGZyd3hoWE5kbkU4Umg2Smh4aWF2c0FUSjFaVVA5bFpKZWFKZjlPRm1GdkRfZENwc0xDLS1oMjdNZTRJQmRvNUJWYVZKR1NXWXZOZnpjQnQxWnhnek5hVXRxNzd3R19kY0VTNkk?oc=5",
       "fuente": "BusinessCol.com",
       "categoria": "Tecnología",
-      "fecha": "2026-12-22T17:33:33+00:00",
+      "fecha": "2026-12-22T17:33:04+00:00",
       "resumen": "",
       "id": "c5fe275687b210da"
     },
@@ -74,20 +128,38 @@
       "id": "6c8327f8869ea547"
     },
     {
+      "titulo": "Startups de Bogotá captaron USD 349 millones en el primer semestre de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSm1fT2lxUDdkd2JVWWpXNDNxWXFlbWtJUUdpN2VySG5HZV9JSmFOYzV1dkZ5SW9IRmhXRVUtM3EyVHd3Tmw5Q3g5aDRWMUgxN3ZxMmFaZ2ZheW1kdmtMejZGSnVJQ2FFNnFkQmxsckVfSko1YkoxQURxdFZORnZ1TGVxc0ZWUG9CQ1ROMWhzM1dzNWtuS1czWnVuUzQyalpWS3RWcXJEQ1hvLUdEWEQtUWhOcw?oc=5",
+      "fuente": "Bogota.gov.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-22T16:38:29+00:00",
+      "resumen": "",
+      "id": "8275b20f1789546a"
+    },
+    {
+      "titulo": "\"O lo manejas vos o me bajo\": divertida reacción de una mujer a la tecnología FSD de Tesla",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0RQN053TGNRbDI2elhGRGdIMjZCQmlra1FQTEg5ODFfOGtkQTdkZ1lNY3pQcGNpSWFNMFhWcVRwbF94RHNUVWJROVJldklkR2M5OXlsZ0ppNVVIS05QZW1sTzNGX0tqbmJSRTVWVFZJRXF2dnk1cEpfZHIxMnNGSjNIYXVTcUp2T2xPRVZteExYS2R4ejNLb3gtSdIBoAFBVV95cUxNR045cGktN25YY1VVWmhWV2taSjZ0d2ZpSXFidU5lY050a0xhRnIwZnpQa0dJZDZBRm5oRGRsRWV4Z2M1MXVTZEJ5My1jaDRjUkU4cERPSVRyUHhFb0hOXzhNRXhvREpvRjBZVjQ1TUlUQkZfR3A4SkxPVGdwY3pCbjQ4eWRWYU15U2ZtSVhUcGdENUNTWTVpVkRmblJoRGRY?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-22T16:37:04+00:00",
+      "resumen": "",
+      "id": "94021e4cca74ba41"
+    },
+    {
       "titulo": "UNAD alcanza el primer lugar en Universidades que Cuidan 2026 por su compromiso psicosocial",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmZocEM5MU1hNk5GUWROaXhNbjRjMjdkN0pTNVktazVyT3B2Z2RwVWhJSEpZQjlxN3ZXaF9kVmpNdVhhSk0zVXlkTVVRU3RsZnFOTmNsX2tYNEdSMjBtWnJidllNcm9nektaVFpLOWdEam1wRzJSREFaQUJtTlNXT0pRNHQxQmR4NUN2TXJsYzZJRzFtbk1yM1RiQXJKSXZQU010RUZUN2hmVldGWWZIQkZyNTEwNUpPVXlmbWJ2OWg1UmNxc3hmVmtnaXlSRXREY19fVVVGbGRtVmFR?oc=5",
       "fuente": "Noticias UNAD",
       "categoria": "Educación",
-      "fecha": "2026-12-22T16:18:08+00:00",
+      "fecha": "2026-12-22T16:17:41+00:00",
       "resumen": "",
       "id": "685be51de7365e39"
     },
     {
-      "titulo": "Manizales recibió 73 estudiantes internacionales en intercambio",
+      "titulo": "Manizales recibió 122 estudiantes internacionales en intercambio durante el 2026",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMG45dnJXVDMxTkx0emhydll0M1lZY0FtSFBnS1JTOGg1MVRIYnd5Y1FjRkZQS3pXWEFGOU1aOUJFWXdMdEs1OXF5RERTdDg5RGc3a2lqaVlFak5fRkhZb1V3YlFYNmJsQTF2bkhiM3A4cE9wcDlyUWpkdHZRN0lGbjRlempHN3FfVFl0eV9xMzJXeVdUdlg3Y3FiVlBDT2lXb1RqcWpjSnhTX1NORnc?oc=5",
       "fuente": "Centro de Información – Alcaldía de Manizales",
       "categoria": "Educación",
-      "fecha": "2026-12-22T16:00:56+00:00",
+      "fecha": "2026-12-22T16:02:00+00:00",
       "resumen": "",
       "id": "b7a938f87905e392"
     },
@@ -99,15 +171,6 @@
       "fecha": "2026-12-22T15:57:13+00:00",
       "resumen": "",
       "id": "3334b581e7a7e2b1"
-    },
-    {
-      "titulo": "De El Pando y Buritaca a Canadá: estudiantes de la USM hoy cumplen sus sueños gracias a la educación",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV1gtNDlHX2FOaFFwaHFzQ1I0UDUzRWhKLUtpampfdFVJS19KRHhfdm9mMnhhbUlnU21SVTQ2YnU2ZFdNcGtGLXB1Q0FkNndldTM4R1NlNFZabF9JQkdyNFBTQXlZLUY2WnNqSEdxUDNVVGRJQkR2TTRzY2Z1all0bWxjRDdkbTZndWJqMFJjZGhTUmtpdWJ3Q3ktNlBpNzE0UUE0NXpjOF9vN3Zxa2M4N2dRWktIcjdXaXZ2aFRFLWt2Q2pIOGhiaVRhZDRZa2tTTkJVMnFLQ08tYXpvaW0tZ2kteXVjN3lySm9IcQ?oc=5",
-      "fuente": "Seguimiento.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-22T15:36:00+00:00",
-      "resumen": "",
-      "id": "dde96ee804a1df12"
     },
     {
       "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
@@ -126,69 +189,6 @@
       "fecha": "2026-12-22T15:31:00+00:00",
       "resumen": "A tres días de Navidad, quienes tenían previsto dedicar parte de su tiempo libre a los videojuegos pueden encontrarse con un contratiempo. Xbox Live está sufriendo una caída que afecta al inicio de sesión y al juego online este martes, 22 de diciembre. Microsoft ya ha reconocido ",
       "id": "7733c6e61c22954e"
-    },
-    {
-      "titulo": "La angustia de los colombianos becados por el Acuerdo de Paz en Cuba para convalidar sus títulos de medicina: 'Estamos en un vaivén'",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVTMxV0tYTnlKNWtjYVFYS2dvRXA3NExpM3p4QWNia1E1VlRaNHFzZ2V2ZS1tNmRMczAxYVhCYnRQV1JmbXFBell5SFk0bEY1eFlpME1neno4MVN2R0ExYTVGcVRyN0lkZXFnSXRZdG5sNHBfZk5TcVl2c3d6aXhDam4zaE1Fbzgwci1HZmZYcW4tYy1RRjU1ZE8xbktTQXM1djlnNWxMV2Nwd1o1ZVpBNVBhMlZuWHFORGpxd2RYTE9Jd3UyMVZMZUV0TDBvWDlUUUdneWliMjdlVVcwTHY1WWVwX09PTVRYdUNBdVhiZGpIV2ZfeXp5Wlo0X2x3cExyQ1BuVmFEa0lNX3B3TDJCd2ljWHHSAZoCQVVfeXFMUHp0UjlEbktWVDhmT0FRVU1oaWIzblFwM1hENzdtZXpZRVAxUi1zSmlIb2VMaUFQLTI4aG1tQ2NOdlR0ZWkySzN3MWdoVkdzN2ZEQ2RiUWtTRXJqZXhacnVidGVrS3RVWTV2R1VOeHBGekMtN2c4V0JwVzhlN2lBZGVBNjAyR3I2Rkd4Q0VBRzZ5Mk5TVXp1R0JLalVkeldoX2RTZHNMWHJSamdzNmgwejJCRnVTUXJDOV83alFFdDA1aVI0b3FJWlJYbXlZM3ZsMWl5VXJDNUtKYlFWbFJHeTVucnNJQmJPeGZwcTJuSDljdUhteWVjei1LU3pCVGxKMVBBZl9oWlNFUG5WWVdXVnZaYzlOQU5velpB?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-22T15:29:57+00:00",
-      "resumen": "",
-      "id": "4837c58ff857c4d6"
-    },
-    {
-      "titulo": "Harry Reis, psicólogo: \"La mayoría cree que para sentirse querido tiene que mostrarse lo más atractivo y exitoso posible, pero eso solo logra que te admiren\"",
-      "url": "https://www.xataka.com/medicina-y-salud/harry-reis-psicologo-mayoria-cree-que-para-sentirse-querido-tiene-que-mostrarse-atractivo-exitoso-posible-eso-solo-logra-que-te-admiren",
-      "fuente": "Xataka",
-      "categoria": "Educación",
-      "fecha": "2026-12-22T15:05:28+00:00",
-      "resumen": "Vivimos en una época en la que nunca había sido tan fácil recibir la aprobación de los demás y, sin embargo, millones de personas se sienten solas . Para Harry Reis , catedrático de Psicología de la Universidad de Rochester y uno de los grandes investigadores de las relaciones hu",
-      "id": "00f69f7c16431c6b"
-    },
-    {
-      "titulo": "Más de 130.000 empresas en Colombia adoptaron inteligencia artificial en un año: el reto para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHJWU2tEYnNQRm5zOW4xV1Q3QkFDYk5iRm1HQTdYQzBJZ2JIMXFUUDhSY2tETkc1V1pWNFFaczNGeHg2V3lLUHlJMzlIN19jSFpkOEtncFdieVNZZC1rekZiRVdHMXhjZTF6TGZYeHR4Y1pOaWtwRzRJU2RIOU43NHFrSFFDRTNHRzZic1REaWNUOWxsdllfelp1d1lOSndwbkFYaXZHXzh6RFBjc2VleGNzVW56bk9sUW9iRVV3V2gxQTQ3YnpvYzZDaEdELVdYQ3hZRdIB4gFBVV95cUxNd0tpd3BIZ1dycXpIYTVQM1lFU3VEWndTcnd5Q0o3T0VYdnJaNGQ4MmZzN092alAwOGc0VDNXa1ZOY0hkaktpcDJ3dDljel9TZWdfTlNpeGRTWEEwSi1WN3hMVGV5R2s3d2QwQW1kYmotbHhVYmQwX3lpYS1EaW1DcHNrbUJ0WUZhOXpibUhNbEZ3b3F6ek9RNXJEVnhaZHVOZHctMUVDMl9jQjRMY3NicXZqRVdDVkRYWFpVRkRsdXdid3R0eEtfYW16R21HeTM2TmppRVl6dWVmc0ZRc3BVSFFn?oc=5",
-      "fuente": "Blu Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-22T14:34:11+00:00",
-      "resumen": "",
-      "id": "6b4bf37c37b4c229"
-    },
-    {
-      "titulo": "Atención: Ya está abierta la convocatoria 'Becas Cartagena 500 Años' para el primer periodo de 2027 y cubrirá el 100 % de la matrícula",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQaFRvVU9KZzhLSUw2Qno5NjFGYmx2SmFCRGJZN1VKZzdwX091Z2dKSHlvdVpPRGZoZFdrejZCd1k5ZTV2a0xjMGtVU091dFg3NE9GVFNUakxrTU5TZW1qR0gzbVh5SElFT2VuOGQtQ0tMaTFSMUJyMzVvY1dIZHZMX2VGWFBqVm9ZVVdmVjJFdmtSemV1VmV4LUtXRS12QU1jRlRFQTExeWRER3BQb09wNW96VkNpZWVCX2VBN3RnQ0VDNENvWHE1MEt2RzNPOHB3eUgyYWlxTUVNMEpkUkVpNHczcVBxWlp4REg5d2NlVko0aHFwSlJUR3llTUYyRGFqaThMcDYzVEY4T3JHZ2NwRWdyOHTSAZoCQVVfeXFMTjM1R3E3WXZSd0xuS2IwcEpRd1dZUG1BM3hoUU96RHk4UEV5TjA4S1pxZFUtSU1BVGxNWWk3YkFMV090YlZVU01LRXdOaVhTYnFXLUhMU0twT25vUU9XSkVLbDF2QXc3aVRvUXgwcXdrTk41RWxsdEJtWG54RERyalQwSS1SNnJYMVd2RHpJcFJLeXhVUFpia0VMODQtU21seWVGbkFOVndMSnR6TjlWQUlTWU4xQjVvWmU0aHRjckRYMTdrWWRkNUxrWVZwbWVpRzFxSDJFaWdMM0F1Q2tob1NnR1Vwal90MFBrTkkybkQxVXIyaGpDdTNZR2ZPU19kdVZmMnZBUnpheEpCUVhhMWZTNkNpbDFLUzBn?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-22T14:20:36+00:00",
-      "resumen": "",
-      "id": "009814b86f6d4cff"
-    },
-    {
-      "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
-      "url": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-22T13:16:27+00:00",
-      "resumen": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son los últimos ejemplos, según cuenta el medio South China Mornin",
-      "id": "8cbe5950fe1c74fc"
-    },
-    {
-      "titulo": "Hasta noviembre de 2026 ha habido en España casi tantas notificaciones de brechas de datos como en los cuatro últimos años… juntos",
-      "url": "https://www.xataka.com/seguridad/noviembre-2026-ha-habido-espana-casi-tantas-notificaciones-brechas-datos-como-cuatro-ultimos-anos-juntos",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-22T13:00:00+00:00",
-      "resumen": "Diciembre está siendo un mes de muchos avisos de ciberataques en España. Redsys, que procesa pagos para los bancos, ha reconocido uno ocurrido a finales de noviembre, Renfe y GLS han confirmado robos de datos y la DGT ha limitado sus servicios en internet. Las cifras oficiales mu",
-      "id": "00c4a69929f8546f"
-    },
-    {
-      "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
-      "url": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-22T12:21:12+00:00",
-      "resumen": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA . Esta tecnología permite automatizar las ofensivas y ejecutar miles de acciones en minutos, sin necesidad de hacer paus",
-      "id": "e19ddcfe3e6263de"
     },
     {
       "titulo": "Desde el Huila para Colombia: La FET estrena especializaciones virtuales en Ciberseguridad e Inteligencia Artificial",
@@ -225,15 +225,6 @@
       "fecha": "2026-12-21T02:33:11+00:00",
       "resumen": "",
       "id": "6a2a1c65478543d2"
-    },
-    {
-      "titulo": "Colombia tendrá una millonaria expansión de data centers hasta 2030",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1lDXzlJRTdOZ21nWjVnYmZTaEZnc1dYWktnaTRudUxXY1ItbVFFcGkxQ1VZZVNmd2pyMnM1bEMxa1ZPYnVBY0JlaEZuSU5fd1M3V1YtWFpYQ1ZKTzNwZ1hUVDhQMHNRSDM5WHNqYWl6R2g5ei12UVljeGx3VHNjem05QVZuNUhlSmRnU3l6dGhLUEpBbndpYlBHUEJLZWs?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-20T18:16:37+00:00",
-      "resumen": "",
-      "id": "f67ed36663c78a79"
     }
   ]
 }
