@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-21T15:01:26-05:00",
+  "actualizado": "2026-12-21T19:19:01-05:00",
   "ventana_horas": 48,
-  "total": 18,
+  "total": 23,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 5
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 2
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "items": 57
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 57
+      "items": 58
     },
     {
       "fuente": "Google Noticias",
@@ -47,130 +47,175 @@
   ],
   "noticias": [
     {
-      "titulo": "Cartagena abrió nueva convocatoria de becas universitarias para 2027",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWJZb01ZejBUbkNXeTBJRjJZQ3d4RXF3cEpjTFVEaWdxRnU4SU11OGpmRjk4cHh5TUt6MWJBbjBZTUlFZGdueVlQWXczVmx3bUZGRjVPM3BTbUJSaTJaeFk4WXhTV3NlcEVHWmZ1dXQzVTFDN0gtd3hfQjZSQWpLZTI5aEM0cFZoT1d0VnlZOTNCVHM3bDBoNTV1MWIxT0xUNU04dE1R0gG6AUFVX3lxTFBNN0NGa3ZYMzgzTVF5TWVYc0dxTUlfTjAxS1FxeUhyUkQyUWg0Uko2bDFOOGRQV0gtNTdudG11djE3NFp1VEp1bXNBSXlURzBBRnN2T3RzRU9uMzI1LXlPNXp4dkZyZ3JrV1ZoT1FCc0FGUE40NGhEdUNQTi05R3d0cHpVdTVVMnBEZEpUQWNWQW1NRmRMWjJKT0lkRHBsOG5zWWlMQktqakoyb0VYMnNCRnJRX1J0S0NyQQ?oc=5",
-      "fuente": "Caracol Radio",
+      "titulo": "MinEducación convoca a las Instituciones de Educación Superior públicas y privadas a participar de la estrategia de asistencia técnica orientada a transformar la gestión de la permanencia a un modelo de coordinación estratégica en la comunidad educativa",
+      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQSW9iV0RqUVFnY3ZMcEM3MWpxWWI0d3IzYTdXb1FYMzluNXVFV2k5eThvZ2Y0aFVqR25vZWpNUlBBNUlXN1ZJOE9MMkE5ekU3RzZwc0FUWGhvYjVZdVQ4aXk2TEdlY2d5aUdoRE1NdGRIb21PZWZzdThfVl84MXpleWl2d1FiZ2R1MmVlSDNZMGp0d3JKdmt5UktlRzRHNkxka29fVUxDaHhXUGUyUTFwT1REdTdMaXF5aUNzMUJSdDFTTWlZMGNUV1FXd2E4RzkzbnQySWwwcFRSTFAyQi16QzlVd0pqQUhYRGdGWmFSZDR2bDliSHhyRDZSczJKT0JxYXdaSm5wZDFYVTFsR3JIVzFtWWtZbW0yNjVpMlNBRGpxeURYU3M4VUFRN2ZIazJjdTNVMUtwZzA4cXhVTlhreG04Mkp5YmFwSjhnY2ozNFRYc0ltUjB2RWRZNnV6b19xdVhDRkJnT0RWN2t3Y2w5Y2RfWnNFaEdnR1NDVzdlRWRyVXlFa3JLVXdWS0E3SEhkVTZnZGtnNzFWWUt1dmNEaFlWVTlHRGVEQXIwN1NmSldycjBFc3dNUjNKVktXS0hwOXdUS3hLN0Q?oc=5",
+      "fuente": "Ministerio de Educación Nacional",
       "categoria": "Educación",
-      "fecha": "2026-12-21T19:34:20+00:00",
+      "fecha": "2026-12-21T23:39:31+00:00",
       "resumen": "",
-      "id": "f3e05e823312116f"
+      "id": "ad83e62fa8e66989"
     },
     {
-      "titulo": "¿Cuánto debe ahorrar al mes para la universidad de sus hijos? Expertos recomiendan iniciar desde el primer año",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ2JnZlFueGowN1g0NE5rXzRwZ0otNmlLNFd6dktILXAxRGhvVEV6b2hRYXdWMnpuTjVQeWdKQ3BveEY5RmF3R3cyOFd4WnFTZFdzRWRPTDFhZWhqUnRyTGhpcDFBcS1aVmV3SU1GbEp6WnFvVzJndkhFT3c0T2FmVGxYeFNhaERwNHRzcHJINmFEaktLQjV0a0lrVnpmWUFqZE9hcl9Qb0J5U09qTTgzLXVuQ1JEdS1jV2VDOHd0eHJMN25oUC1idkJucWVfN1VSaFlzcmFRMkFNVUJaekNSQTBtZUfSAeoBQVVfeXFMT25iX24yM3ZVZVpxUzUtR19iS01fbjFXYjcxQ3NDb0pJNlpyNFdycUNTaGFGQ2pxTWFsVWtjOUU0bXlFbkVvNWt3Rjh2d1JldDNSaHh1VURnWlppSFQwc2hWTWZRZmxCVXp5RU42OGVZa2duNzdxQ1hmTjE3anFoaGR0OWVuLTV4MkFaSjJkM0o4SnRkM2xfQ05rM1BaMTBXZUhJV2lkTEJWcHFNcm8yWGtoWnhHT2JmaTlwMmgzaTVGT2VVTVBiQlR3RmZjMDVwTUoyX3JHeWg1aDBQQ3hrajJVMVNCaXF1WWZR?oc=5",
-      "fuente": "Portafolio.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-21T19:22:17+00:00",
-      "resumen": "",
-      "id": "1889258daf05ff77"
-    },
-    {
-      "titulo": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
-      "url": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
-      "fuente": "Xataka",
+      "titulo": "Ucrania y Estados Unidos ofrecen tecnología antidrones a Colombia para crear un escudo de defensa — NoticiasBQ",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EeUQzSV9fS3hyd3FGN3hSd0ZpcVlIUVhJLXlxd2JZTlVxc0VKcHFyMlJpZkdvc1VCVnFr?oc=5",
+      "fuente": "Howl.link",
       "categoria": "Tecnología",
-      "fecha": "2026-12-21T19:01:14+00:00",
-      "resumen": "Satya Nadella publicaba este domingo en X una lectura ciertamente desalentadora sobre cómo la inteligencia artificial está cambiando las reglas de la ciberseguridad. Su conclusión es que la IA ha hecho los ataques informáticos más baratos, más rápidos y mucho más fáciles de lanza",
-      "id": "fff7b9eb2638c281"
-    },
-    {
-      "titulo": "El centro educativo de Cartagena, que pasó de ser conocido como ‘Mi primera puñalada’ a ser uno de los colegios con mejor Icfes del país",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOLTl2NTZkRWxqTXh2cVlHSlo2NXJuaWhqVkNCaDh0LTl0NzNfUC1kdVpLQXp4M2dKM0s0WWVRZzZHY1FvcVJBVDB1cGEzRW1YTmI5eVMyTjBnU2R4bzI4MEFuZkRlSXF2cklOVWNZaDJWN00wcWt0SHJmbzlUOXdTYWFRWDFYeWlWeG1WUldtZFlTbDNrY0pSMUpPd0YwemthT0E4TmZoOVNhZkpoZHdqMDdEbkQtcjlidjFjOTQtN2lFZ3p0bmNJbG1hekV6ekVJaUJBRzBRWE55NmFqcmRVcktTV0NrYUVPOUVET1hvWW9HRzV4ejJNa0lIWFg3MjM3c0FiMmEzdzdRVEttUHM1QU9FTGNSYUc4YVlZ0gGgAkFVX3lxTFB1Q3UtSmFTT09RNHl5N3NrWGszc0ZOaF9sbmd1UkhzeC0wb2Jkak5paHFuU3dyczA2el9BRFgzM2JwSlNuUG9NeFRwcGt0OWZvZElNeW13a0pDb3AtRlN0a2E3cENUSmtMYXVUOWt4N19sUlU0dUZRTXpuVExsLWNNVVkzRFIxR1VteTZMX3ZCOEhwb01XSHo3V2FKM19BY25keEEyaVJiX1Vtbk90czFGcVN5cWRrN3lrMEFrUEtGSWpZM3hPZS1TRHRWTUg4SS04NW1JTmN1YUd2TmVBRkhyWWlaVDl0RTg0OUROUFVUTDNabWV6V1BPRHdPUExPRDhob1FoRWRqRmNpbUozVWZSZHA2OWVFYl9rV2x3VFllYg?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-21T18:15:34+00:00",
+      "fecha": "2026-12-21T23:29:16+00:00",
       "resumen": "",
-      "id": "06b286a22fd2f541"
+      "id": "4a409e2c901056cb"
     },
     {
-      "titulo": "La DGT sufre un ciberataque que tumba varios de sus servicios online: miDGT y Sede electrónica no funcionan",
-      "url": "https://www.xataka.com/seguridad/dgt-sufre-ciberataque-que-tumba-varios-sus-servicios-online-midgt-sede-electronica-no-funcionan",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-21T17:16:00+00:00",
-      "resumen": "La Dirección General de Tráfico (DGT) ha informado desde su perfil en X de un incidente de ciberseguridad que hará que determinados servicios del organismo funcionen con limitaciones durante los próximos días. El comunicado no explica qué tipo de ataque ha sufrido ni si hay datos",
-      "id": "1bab4469e0d54aa7"
-    },
-    {
-      "titulo": "Por qué está habiendo tantos ciberataques en España (y en el mundo) este 2026: la IA ha disparado la productividad de los hackers",
-      "url": "https://www.xataka.com/seguridad/que-esta-habiendo-ciberataques-espana-mundo-este-2026-ia-ha-disparado-productividad-hackers",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-21T16:33:28+00:00",
-      "resumen": "Renfe, Aena, Redsys, la Agencia Tributaria, LaLiga, SEUR, Booking y muchas otras han comunicado en las últimas semanas que alguien ha entrado en sus sistemas y ha podido robar datos de sus clientes. Hace un año una noticia así era un suceso aislado. Como recordaban en Las Provinc",
-      "id": "f7d42018814cb99c"
-    },
-    {
-      "titulo": "Estos nuevos auriculares de Timekettle traducen más de 50 idiomas en tiempo real y hasta tus llamadas de WhatsApp",
-      "url": "https://www.xataka.com/auriculares/estos-nuevos-auriculares-timekettle-traducen-50-idiomas-tiempo-real-tus-llamadas-whatsapp",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-21T16:31:16+00:00",
-      "resumen": "Los auriculares traductores han pasado de ser una curiosidad de ciencia ficción a una herramienta muy real tanto para viajeros frecuentes como para profesionales que trabajan con equipos internacionales. El último gran lanzamiento en esta categoría son los Timekettle W4 Plus , su",
-      "id": "bd9e8db788f1360d"
-    },
-    {
-      "titulo": "Universidad Nacional en La Paz duplicó el ingreso de estudiantes y suma 323 graduados",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa19zOThBNjlGanYxMzk3MERfVDZVZ0FTcFVFMDJ4cExHVXdDa2dRQ3I4YW94SUxVNDdveFVLVjc5MERaYkYyU3VmazVsRlkyMWxQWVNjTmZXV1I1emJTSDJIazhDNGxMZmFBa182bGlDeGhTd0NkS3lRTHFQQ0NYVDdWTk9HbGtfNmgwYVdUUFh0aWhaNzVZX3Y2VGpHTl9sc2hXRnFCSDVVNkxoQXJjcE5jSWFIeGxIZmNSMHg1eXdtXzhmdVBjbjF1VdIB5gFBVV95cUxQWFVBVEZ2VjEtRFdXT0VOaS1TSVhfWjJQYk9iSndKTjFSaklndF9tc0lSWTVTd0t2dkRtZHJiQy03UWtVX24yMFN3V3RPQVJsMXowaTFSM3p0bEZFNEpWQ01ZMjFUSlMzMVJrWVhlSWU3Z2JPMmp1S0dkZFo2NzQ3WTV5ZVBRUW1FcnB4d21aNnJKaHBKbHRzS3BNSld4LW1IaTdoZ01CSnBOdlRmbTQxMDFucExETllobVQ2RFdvN2ppc21XNGpBQlRMZzYwTllEZ3ctdFFDR2tFTXpKNzZMWXNSOXc0Zw?oc=5",
-      "fuente": "ELHERALDO.CO",
-      "categoria": "Educación",
-      "fecha": "2026-12-21T16:17:11+00:00",
-      "resumen": "",
-      "id": "068fd1c6bbe6bf96"
-    },
-    {
-      "titulo": "Becas para estudiar en 2027: estas son las convocatorias que deben tener en el radar los estudiantes colombianos",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQN2RvZWx4N212STRNcWpUR1p4VEVSWkxLMlNBN0tRSllaanZOSDZiTWRwWWhEVEFlNkFNLXVqT1FUVm5VWXY3aEVjazgtM3ltTlRkRnM1OFh6azNXQVgwMWVmOXhvVmxYNTB3WDlkazRSTEJmb0ppVHBpMzdPbS1YQVJFZWtUdU1HVzhpOWg0dzBydFFQcUlTWkJuc05wMnpSekNQSDYxcmhDcVgwNFlfblhETnhUdVpqS2Y2bmNMUzJGdXV3LVNveGpZc1IwVHNhNDViVVNCd3ZtbTM4cjQzNFF2Mks5TVVVa2p0cDVyOWJlMmg5VENGMExtOVZuaUpmWkpqSVktOEtTcnoycmsycGZpbDI3ekVPXzBJWHdESQ?oc=5",
-      "fuente": "Publimetro Colombia",
-      "categoria": "Educación",
-      "fecha": "2026-12-21T16:15:25+00:00",
-      "resumen": "",
-      "id": "da5e5d10608efa9f"
-    },
-    {
-      "titulo": "Ministerio de Educación avaló recursos para dotar el nuevo edificio de Sistemas de la UIS",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYzhmMjlLMEM4SzRaRl8wQ2dqbWVRY05FUjdsUFZMcDU0OUNlckJGMHhwZGt3cmdKQzBySkxremVWRWc4TnR1N0YwWXFRRC1NMHpoOWdaYXpnTWlTaWpEVFJxa2pyNFlnYU9OUUJ0Ym94NkhIWUdjanY3Nm9jZjZCQXYxSV9Rd3JJSnRJekMwUGVHNzNKbjZvNzQ1Q3JnM2ZFdnk3ak53VGdzY09pMFJTYzFSVWJxX21LQlBHVFc4aXZZd3RtcjZoeThJSWx0WUpib1gtRk5WcDNlZ3pId1paS2JLYThBRGE2eVJUOVpSRUVsbUhBb29QRHFuNA?oc=5",
-      "fuente": "Vanguardia",
-      "categoria": "Educación",
-      "fecha": "2026-12-21T15:53:00+00:00",
-      "resumen": "",
-      "id": "5488ca96965935b1"
-    },
-    {
-      "titulo": "Francia 2027: beca Victor Hugo de 7.000 euros para estudios de maestría",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZU1nNnpwSDdmZUxBT2dITmZzWFNJRDlzN1lRNUZwaTAzZEV0RUE0UWpCaXcyTUtNWVl4VGFvMDFxeHFRSC00R016MV9yemdmZjU2OHNodFBNalpEMjdKaUJBRVNDQ2I2RXhUYVBFalQyUy12QTlFWFkxNVo0Z05rNlhWOXR3RXZ2dG50UWo0MWdIUjVDTmlJdHVJVS05MDFZTkc0dzdMTmFFRWM?oc=5",
+      "titulo": "Conoce seis oportunidades con becas y financiación: revisa el Boletín de Oferta Internacional de Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSG5UX1hSNVlCaENueGxfZ1hnUXMzdnJqeUg2alV5S0NLTmpYQmxmUi1lUURTRE5xb1BEZWJveHQxYWJibnJKTmVqTEc2S2pobG9qQnl4eldhUXdkR3dmYzRubDdrSHRKaVdISG92OE5ReGw2VExmSFUwa3N1MG9nZGt3VEFnM3hqajJrVENYeVg0eTIyb0ZFWXRjMWNKZ2xGZ3JuNjdVdXlndkhKRHIzZ1hra0c?oc=5",
       "fuente": "Bogota.gov.co",
       "categoria": "Educación",
-      "fecha": "2026-12-21T15:22:58+00:00",
+      "fecha": "2026-12-21T23:21:00+00:00",
       "resumen": "",
-      "id": "4e62e3c0925f6cb7"
+      "id": "bf82060dba7a0ba8"
     },
     {
-      "titulo": "Universidad del Rosario: 373 años y nuevos desafíos",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHVDQmRNdFhrMlJhbjdrZXBEMzNESFlzZ3Y4Z2RCMVZ5OWhOZ19qTGIzSG1DN3E0Z1dXVktobE85ZHExY0twV1FtcFpZQUVTQlVWS1lyS3l1cG9oVnY5UjdGWlRaN05XNmhvRk1ZVUd4VUNfSzhzTXlhbTBQaFlCWTZnZzFzVExHdXlKRTNDbDBkZDFvTnQwbFJyYmMtUTNVSmVtWkFnWFlDd2VUWFJQVXJRVmFnMUEwZWNIYm96RnBEUQ?oc=5",
-      "fuente": "La Silla Vacía",
+      "titulo": "Google destaca a Shakira entre las artistas más buscadas en 2026: de Colombia para el mundo",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdGFNVkc4RG5kZkYyamN0RDBiQk50cVBLUkJKd0w2ekFycERjRHJ1X0JmVlV5dGJPY1lBaVIwb3FlODR0WlRsSUdXWFV5NTlUWkxTeERuY0R4NEV3TVNrUmxnd3ZVdVA4bTBwRzJwQ0tCRjVobkNZRXM3M29SenZEOWZvb3Ywa2I4c25ZRDJBUDF1TWVSeGJ3Vms0WTB3Q3hQV0hsTUR0UmF6ekhMeVhvY2hRYXN5aXN2UUd4ZlE1RHVRSlg1b3Z0bkY2OULSAecBQVVfeXFMTkZPSktwN29sQlFlQjN0WUpQVklqSGVVQU1SZFVBcC1GcndIbmlBdlNsQzg3WGtUWVF1OEk4WXFWN0Q2VUw3WFRnVVZ2SEE1Tzd0Wjh2Y1l1UFJYY3VOaGxlY1JjOVFIYUdoN1FPeXpra0hqM3R1WVBmbWNjZjZRTEt2ZVpZMW9BbHNrRjZJblBXTUJBSUV6OFQ2UHZNRWxBb0tfRUxoVlBjQUhxRHlXY2phS1g1RERaVmJNZHAzeHdFemNocTRrektnZkRZdE9tb2VpT0QtbUExUW96RUJITGg5Tno3Vk5N?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-21T23:15:00+00:00",
+      "resumen": "",
+      "id": "65016ba7704a2015"
+    },
+    {
+      "titulo": "¿Quiere fortalecer su formación académica? Conozca estas dos pasantías",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTHpZR09MQTdkQk53RkRLdkZWVWp4NUhnVS1PZXl5bWtfcWdjRkFTc3J6TFlRZTlFREVZMkRGV2w5dHhhRXpGdXl0bWhuanB3a2dhQ1pIeFJvMzV3Z0oySTYxWWctcGlhekdOOGJXY19xZGdLNHNpOThsZmY2SVpPLXpXakItTmw3OHMtYVdHbS1iYzByWVNnWktCMHJpSk5zeklUUktwUXBnd2xKenFuVVgzTDZkWE5qYkhOY1NB?oc=5",
+      "fuente": "Universidad Distrital Francisco José de Caldas",
       "categoria": "Educación",
-      "fecha": "2026-12-21T15:02:48+00:00",
+      "fecha": "2026-12-21T22:47:53+00:00",
       "resumen": "",
-      "id": "d5c7d0ba281e89e6"
+      "id": "76a115e6a7c861b1"
     },
     {
-      "titulo": "Se ha descubierto un fallo de seguridad en el router HGU de Movistar y O2",
-      "url": "https://www.xataka.com/telecomunicaciones/se-ha-descubierto-fallo-seguridad-router-hgu-movistar-o2",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-21T14:14:01+00:00",
-      "resumen": "Hace unas semanas, se descubrió una vulnerabilidad importante en un chip WiFi de Broadcom presente, entre otros equipos, en algunos modelos del router HGU de Movistar y O2. Ahora, un investigador ha detectado otro fallo en otro modelo de ese mismo router (el MitraStar GPT-2741GNA",
-      "id": "556b9c68dc541d75"
+      "titulo": "La historia de Kevin, uno de los 410 médicos graduados gracias a una de las mil becas del Acuerdo de Paz",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZzBsanpEMjJzM2pTaVU5bnhUUnBrUXNMenpmcDJWN0psei0yU0J4bkhPaVdsUmk1ZXdhOEMzZEJJYlc0N3BEaWNJSV9IQW5zVjVBMURLQzlWRFRBRkJoUnRZYzByN1VhTEpYVDlwZUpDc0o5R0c2TkhwWHpsR3RpVldod3pYbnF5WmJhZ0htaU01UXlwTEcwd2FKZkNTTTZCcnNrekU4MDFmb0VHNHF0M2k2a2FmLVpKQk1EX1EzSFVxZzJQOVlfUV9RV3pycW00Z1luSE02aE5jWnc?oc=5",
+      "fuente": "unmissions.org",
+      "categoria": "Educación",
+      "fecha": "2026-12-21T22:30:38+00:00",
+      "resumen": "",
+      "id": "87647fb69eb1174e"
     },
     {
-      "titulo": "A los modelos de IA abiertos de China les han salido al fin dignos competidores en EEUU y Europa. Pero dignos de verdad",
-      "url": "https://www.xataka.com/robotica-e-ia/a-modelos-ia-abiertos-china-les-han-salido-al-fin-dignos-competidores-eeuu-europa-dignos-verdad",
+      "titulo": "FODESEP y SONDA se alían para impulsar la modernización tecnológica de las universidades en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUy1iYjU1QWg5cThNZHBlWmdObjFwRlFYQk9QVzJUUlBQWWJhLS1kdFh1Z0F4NjVfTUdjMm1TcDNrOFYwOTRFSENnNW1sOWgtVHRVdVUxYkVyVWZlcTcwQ0NDUHBRSGs0T1k4d0lBbzVReEREOUJKWnhHVFJmSkFURGVWQVJ6LW9KdWNDSm9TQWRaVmlIb1N5VGNtM2dlSzlrei1lbWZTZkd5SUVxMldnOG9ibmdPVXNjekJOWEdYWDI2MzZMTWY5UXRUcw?oc=5",
+      "fuente": "Prensario TILA",
+      "categoria": "Educación",
+      "fecha": "2026-12-21T22:12:46+00:00",
+      "resumen": "",
+      "id": "998a8e6b844683a3"
+    },
+    {
+      "titulo": "Elegir universidad es elegir el futuro: calidad académica y formación para transformar el país",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMXdyUUxGLUsyTk5QREYzMmJGS29qN2x2My0zbHBxVElCMDdQdVFqcUxZU1BmamM2N1g4b192R3JLQ2x5U3J0YjVUTlpVRUFoMnNJdFkyN1JjSUNpck5GZ2NuWV9BcER2Q3JFTlZLZlpEOUVYS2N5cTRzcHRxcjJfNUV4Y0xXVWI0Snc5N01BNXd4UkRSYi0zaUtqcTZRMDAxVDUxaTlHRmRsRWJocmloREdrVDNYdWhsMmw5UndVZ3FrcTQtOERGZVNQZ1RuSGU5STNwM0JVSXVVWV9GcVM3WG9B0gHvAUFVX3lxTE11TjBIZmRjQjdsT0djaFZodk5UZEtkaWJjR1czQU1oQ0t5REVxLWM0Uk9QaVUyX1h0UGZPckpyUXdpbE44TEIzUmRVa3ZPV2lncWlLZzJrT3FZaDJPMWFUN3NUeWdDWU5oRklfNFlmaF8xSXdNMXYwRTkwX29uTmxKQWd3Ykh5YW9fVTRDaHRZZ2VPSmVwVU9WVG13TERkWEpFdU9tRUdRZ0h3QjF3VVNRY3oxRzduM1JMN05qbVBGZ2lCLS0tb2ZDMGx1WE9YMjBqZHhJQ0FkLUlac0tCaWtfeW9ZR3BUZUZXY28xQWdJ?oc=5",
+      "fuente": "Caracol TV",
+      "categoria": "Educación",
+      "fecha": "2026-12-21T22:09:47+00:00",
+      "resumen": "",
+      "id": "7d10030099e0bb47"
+    },
+    {
+      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
       "fuente": "Xataka",
       "categoria": "Tecnología",
-      "fecha": "2026-12-21T13:45:17+00:00",
-      "resumen": "Quienes usáis modelos de IA locales en vuestro PC o portátil lo sabéis bien: ya hacen muchas cosas realmente bien. En los últimos años las empresas chinas han dominado de forma feroz este mercado con una sorprendente generosidad, pero ahora varias alternativas en EEUU y Europa ha",
-      "id": "da8c9e1df6071e2d"
+      "fecha": "2026-12-21T22:01:11+00:00",
+      "resumen": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que habíamos hablado y que nuestra próxima conversación sería como la pr",
+      "id": "e056f37d7eb4bd53"
+    },
+    {
+      "titulo": "Los primeros 75 graduados del programa que lleva la universidad a los municipios del Atlántico: más de 5.500 estudiantes siguen sus carreras",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWjE1ZVMxeVJSYlhkd2l2TGRlQkNYQTBHcTdqRlZKejhkMDdJNWxEMWtBNGVEWklMTnVhdV9lMGxXcllPbGpxRjFWRjg4Y21IRFZWX2NJZFh6NDBNbWlvRGVCTW9XOHR5X3RaZ1MyRjFKM2FsaDJRb2tFR3hZd3FZcmpra1VUbFZSUnpwTlVuQ3hWdXIzMG0td2tfYk5QMzg0QU1MSUE3dHpvNkZ0ODBZcFJfck1LazZoZm1CR2UwZUpEYWwtQVB0MXJGQ0p0YUxvTVk3elZQODVMbkotNmVlS2I2MEZIa0xpc3FEd0thems0VnNWVk92ano5UzBuZEoyWW1nUU9NbWdZNTRULVBuVTdESFRKMXlvU251Zlg4MNIBpAJBVV95cUxNczlFVlM0VVJmWjUxOUlhZ1VLLVY2RXlBWmc4N2t2dFZzb19Gd3JBZk04ejZqWTdpcDc2V3NUT0FYZHl3TWRMdGozVklxVjJpRTlLcUVVeXkzeklNSVNwUWRTa2RiQkRtSW1hV0xhMXBJN2gxU0FsT0xmMzJ5eHlabnJfalh1MlRULU9qcWhra3ZHZHNrX3ZSWW1DTWRsdW5aQUVsR3BNMDQ1bFhHeExMWFZVbE9NdDdEbG5UcVJrMWpTYTIyd21aQUZ3WjF3aENId2U1Xy16bmFmYWtiTjBnLVpyc29CQTFkNFRlWGRRTkNyVjBmNGt3V05sdlRyeS1YWDU5Qzd4ZG9LYjRad1ZoNTRZa1pUV2k0LVlqejBiMEpoMGFJ?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "fecha": "2026-12-21T22:01:00+00:00",
+      "resumen": "",
+      "id": "fce8f1b46b5a4e3d"
+    },
+    {
+      "titulo": "Desde el Huila para Colombia: La FET estrena especializaciones virtuales en Ciberseguridad e Inteligencia Artificial",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONVdBX1NrajQ3alpCWHlPSWJfRWpncU05RFVLSGIwVXV2bFlMMjhrVHFFc0FzeHdKMGlyN2dRcXFyZTRBbjRjUnNHR1duak1fRVg1dU5wNEd3NG5mRmdkLU1oMktINi1uMjFXRzA4ci14eWxQc1VHejB2THkyR0RMOW1EcjcwSW54MUFyaw?oc=5",
+      "fuente": "La Nación.com.co",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-21T21:56:07+00:00",
+      "resumen": "",
+      "id": "f54f51e65e5ff532"
+    },
+    {
+      "titulo": "UIS recibirá más de $10.597 millones para dotar el nuevo edificio de Ingeniería de Sistemas",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRGtoOHFRajF6TnlBeXpQU3Z2bVhMOHNVNkg2MTI1cFhta3g5dkJCTzVZLVpSUFBhSDhCNy01aHhoa3E1TVNpZkZLbUNLTEgtdHlTc1llTzNGZTZ6MEVWS2VacWJjTjhmeG9FNFE2cllQWVRYcEVKMHV0dlltVGE0Y0l3akxGLUtHOFhqcVFtVXlDNmctVDA3NjBGcmR4T2I2RV9uTkU4U19HVFBTOXZkVnVUYUNNZnZoUGRkWGVGdEZRZ9IB1gFBVV95cUxQREE5NXdtMDZ3Z1VNTElRMlQzZFBSVjB4dDZwUFBPYzRiLW56UWlzLU93RERLc002S0FWUzhQemEwV1hlUWVYemtkNEdYVDNMR3VSSllXNWNfUWVqWm1uc1V0V1duWnpOcjdmdTVYSmRMakRxV0p2bkdpUXF0S3lVS2NFM1BIajdldGRfTFdubmoxOGxMYzNJdGxfdElqVUlxczJ2ZVF6a1VmTzluNFdzWW42TzF0UnlpV0k3eGg0SzdZMnBCb1Rwbm1ROEd2eFNZc0lyTVBB?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-21T21:49:50+00:00",
+      "resumen": "",
+      "id": "c46b2c0440df17ac"
+    },
+    {
+      "titulo": "Posicionamiento web en Colombia: cómo lograr que un negocio aparezca en Google, en Maps y en ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWkyczBCSFl4VThFOUtRMmhqdnZFdUl4dFVVdURBVlY1cE9maTRvNDVIWldPYjdpQ19hVW81bVlLemZnZk9fbGYzMWIxd1lGVXYtUDZwS0x0SFJwX1BTV2xseEZFZWlTVDRERUJvSmRnMDM0VmpGUVVrc19LQlNOVG9VQ1dTRzIwTnVBUUdibmNPU2dPd2hPZWIwbnFKVFBSb0ZmSlA3MnZhR1YzV0lLMHp5cXljOHhRMTNFV1RNY3N0SmZJYXp5cFRVYUFJc28?oc=5",
+      "fuente": "CiudadRegion",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-21T21:18:39+00:00",
+      "resumen": "",
+      "id": "317ca4179cd3bb33"
+    },
+    {
+      "titulo": "Las universidades plantean el desafío ético de regular la IA y su impacto en la empleabilidad",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1JWWHJTNTFNN3VyMVcyZ3YxYnFSSlVyaDNOQTFUNWFXMFUxc0x0aEg1ajFqRms4aHp2U2VJbUI3Mm5QVjhTb0huUTJ4dDdTVG53UU1KVGFoUnRld2hVQThJdE9CVTNYQ0o5TWNwbTZuaGx4UzVpSF9HQ0UteXZZVmRxRUk5QkJnSGtTUGFpb0tiaTlybGpqX1NuSTRQaTlTMWwwS2xXdnZ2OHJkaGJtSUNvdHNWR2J6UDFV?oc=5",
+      "fuente": "Revista SUMMA",
+      "categoria": "Educación",
+      "fecha": "2026-12-21T21:17:23+00:00",
+      "resumen": "",
+      "id": "ce7deee143b1b63a"
+    },
+    {
+      "titulo": "Uso constante de inteligencia artificial estaría deteriorando la salud mental de los jóvenes colombianos, advierte estudio",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMmlheXVTMUYzU1Y5MW9uTkhoNldfb0VWamNmS3FXQlZiSTg4N3lEcFp0eElGRENQRFoxUHo3S21STElEVnR0VmJpWUZzcTRGVnBKOFg3bjJkZXk4Ym1CUTkxN1VkazB1SE9Yb1pyYU1nNThoazN0cEZ0QzZFWXRWWllZdzgzQ2hvS3dzczBtQnhSdUQtNmNwSTI2V3F4SnFmOFJiRk1WV2E5VTVsRmtyWVBZMXRoSWFqWFlMMnRjbmNDS2pWV1pXcWp2MEhia2JQdTZYR1NSb2RQTnFrMXpxeldkbjFaS0V6MHk3WjY1SmVIUdIB9wFBVV95cUxNV09oMXUya0dzQnlIbWZwMFNRaVo2RWEySjVfejcxYkdsUjdBUmFhRHlZQU11MG9Pa2FHYUpJSGsycFNucXNwZ0dFYUxyWl8tVlVkck4yM0Zma0h4OWNZSWU0WUlla01MSHA3WWd2Q0pLSzhQWlVOeThWZFRPWnhZVjVjQWpSUW1LYklEN0tfVlpBSUNmN040WnhGTlAzY0k0X1V6NVlpdENPQ1pJNzlsTndRUU4wVF9jTkhBc3J6ME9lcHhwR1FocEJXOGFnZl83dHdydzk5NUdzRm9BLW5xYnFfSms4cUxNZkIzRmNqeWxyQ1JLT2xZ?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-21T21:12:15+00:00",
+      "resumen": "",
+      "id": "aec1224dc85afdab"
+    },
+    {
+      "titulo": "Alianza contra el crimen: Ucrania y EEUU ofrecen a Colombia poderosa tecnología de escudo antidrones",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmtWYVFUcHBIQ2xlZ01hamxXTmp4ZXZGaU9ZanZYUmxsU3dXbktvcmc3UGFDS1BKYzd1UkZTRnF0SF82YVgxbzBIOEppbG1xZnkxZ3ZXVDNpQW9ET2ZneXNTVUZzekRaNk9BU1NpYW1tVDltUDgtUE5fb3ZPVHM1Zk9vOHluTUphSEwwdFpLVlctRUR3TTBJUElLNWkwUHRFLVVrajdwM3RBTkhuS2NkR3JIbVozRFVIMVVQdlRUMlBLVElRQ2ZMdmRmeEo2RzMwRU9NVDhSVkxjTmhfOU9XQ2FR0gHiAUFVX3lxTE91SFVtR210SktGc2otbUJnMUEzYXdpZlFCbDRSbm1xeUtLM1ptaWlWSmoxRU5KWk5NZmZtai1pLUdIYVlYaGwxcnBJYm45TU1leVdJR2h5YkpqVUxEOUNsaE8xalNfNGxYNGRfZnZueV82RE1OTHBkQjFNVUROUkFBUjVWbHhJR3hYcmpLWFI0NW12WEhadWtySnFTRk5DLVZDOGZjdlRmS0JZTkItNW50X3ZyQVBFN09RWHFadUUyVzZOX0hITWhsNjlvSnVRRzBPTmtTY1JlNmlBc09LOUdoSmc?oc=5",
+      "fuente": "NTN24",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-21T20:48:17+00:00",
+      "resumen": "",
+      "id": "5e7150fb2f2c229e"
+    },
+    {
+      "titulo": "Crecer al 6 %: cuando la tecnología deja de ser accesorio y se vuelve motor",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2E1NEk3VkNnVjdjLTFjWkhPZ3lBZW04bHVLQ29KdWNNWXl6SnRjd25yVjVvZDNua0hUTV9jWjBnRURsOEM2RFFtOVRjdDVsRXZqcFZnQjBmdVB3R0R1bzVtdEtlYUVxTVZ0TlVDZWlUYkVrNzFyWEt2RWZ2MmdlQUhDbTU4bV9WZlJ5Y01ZRnJEUG9iZE5sdDNQazJQc0ZiZnJCdU1ZNlE?oc=5",
+      "fuente": "Proclama del Pacífico",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-21T19:50:00+00:00",
+      "resumen": "",
+      "id": "e976a63c56345f76"
+    },
+    {
+      "titulo": "Cinco tendencias tecnológicas para 2027: los agentes de IA empezarán a comprar por las personas",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSGttTUJQZXZzeFhXRmtXdEpkc2R5RGRuY2xXZWN1MThPQlV0ak1qOVlDSmJUS0lNa2xyVjh0aW56N25LMTdZRXlPSUtUZkFWUkhLdmc3NkM5UXBzcS0zNGNHSE1ZNExKQktvVExXNFNyV0gyLUZvX1JtZWhNT1MxMDBWYXRxUGwtN1h3VG95UHhUSG1QWGVnSFlFaktnWXBEU0h2YTZMSElsZGhpZ1hvTU9NcW1WejNyLXRnVGpPVVhZak1ZNXliaXZhNUdtMlBlNnBqWG04ZkNiS3IwMGJYTUpaR01Qb3pfNkpsQUdULXNlQXVL0gH6AUFVX3lxTE9qQThRc0xKbnNJREN3a2pGRWVXanBvZnJ0UTJsbFdCUllBNjVncDVVZWZoMHJwdmNublRibXN2SmQ1OF93V1FZLTFyNnVxTkJFX0FoWXVKNVE3NEZ0N0NPbzZzZkswYkFwbFF1cmFsdjNKZC1ybzc2V3pmS2pvdVNmTWZzaFkxbW1tODRvZFo5Y1dmWUpRSXg4anpId3hZblhfc1ozVzZYRktPajdqTjJCSndSY2RNQkE1VWs3cUZXeGtvYUg2RGFLYk11OVZzZmFKVGdNQjh1QzlFa0xpdm00S1RWZGFHakRUUUlxeDJjWmw3NnM3eXQ4Tmc?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-21T19:18:33+00:00",
+      "resumen": "",
+      "id": "39a4d274fcb20262"
+    },
+    {
+      "titulo": "Agentes de IA, Open Data y usuarios más exigentes: así cambiará el manejo de datos personales en 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeHRQeEVUZnV5ZlVzWWxQWUNOc3pzM3Btdzk4ZmM4T3h1Q0lpaFBJN3cwR0N6MnVybGQ2TGZRRThaX0d4VmZsSDNCajh3NlNtbnlwam9UUjJBTHdFcjZNOEpMZUdhMWdfQU1fNkhjQzcyQzNsbmVWTTFBeENEV1Y3aFo5MW1hVTFvdTQ3bGdldWtJZVNrUHFpRDBYTGo1bTVxYWZ1TjIyY3ltZmZNbXprbTc1UWVRWVRTbzN5eExjUlBoZTRwMmk5cHZCU1RIaHZ2ODZnVm5TTFhib3hfZ2JQYjBTNUtTdw?oc=5",
+      "fuente": "ITSitio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-21T14:53:01+00:00",
+      "resumen": "",
+      "id": "f2d8345b9fe853ed"
     },
     {
       "titulo": "Rectificación del artículo «Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la telemedicina que investiga Sanidad»",
@@ -182,31 +227,31 @@
       "id": "8349cdf0e799127d"
     },
     {
-      "titulo": "Claude ya no te ayudará a fabricar una IA. A los modelos internos de Anthropic, sí",
-      "url": "https://www.xataka.com/robotica-e-ia/claude-no-te-ayudara-a-fabricar-ia-a-modelos-internos-anthropic",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-21T12:32:32+00:00",
-      "resumen": "Anthropic anunció este viernes pasado que , a partir de su próximo gran modelo, Opus 5.6, Claude no podrá ayudar a nadie a investigar el preentrenamiento de una IA. Y si alguien lo pide, se negará y remitirá a un modelo anterior. El preentrenamiento es la fase en la que un modelo",
-      "id": "b61351bf0cef88c5"
-    },
-    {
-      "titulo": "UIS recibirá $10.597 millones para dotar el nuevo edificio de Ingeniería de Sistemas",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbHhKRk5JTW8tcGZOMVZjZmY2MUVDd1ZtSXlaUjIzZmtuV1NXeTlub0NVbU0zcFVfNlJyYy0xODNBSldPbVRRNTR0Z19sc01XakJMcFNrSjZlYXpDRmpFLU1FOXdZbDZmXzJKMTdjSzZsUUhnUHJCYTR5MTFQdUo4Q1RTcllubG9RblFwaGE3RXlSR212V1F6U21KVmduZVpfS0E4akozaU9yaHA4NWw1dlVDZktNaUZhUDVjVzI4SkdJX00yeEtPX2pFV1FlT0nSAdwBQVVfeXFMT0xoUDR4Z1RmZnR1d05NeDUzNUt6R3FZUU4zX1FMVWdra2lobFpscHlXbFI2cEhsVXFDQWZYNmJmOHJlNnJWbUJhYUtaYVJHTUJIbzdWZ2V5QzhOOXBsVlYzMVdFdTZqV2czd2xJRkMwTnFLOGRpVkpOVkZsX3h2RFJWZG5XRUh6ekJHbDBZVEV2SWxmTExZTnBOMEJmekVCN0FUeF9MUWVaR1NzQzdZRERtb3RWdUp5QjV2VnJqenhZMVNrWVJzUTZwSzVINFdXekNLN2U0cDY0MEFtMw?oc=5",
-      "fuente": "Blu Radio",
+      "titulo": "Ciberseguridad e inteligencia artificial ganan protagonismo en los presupuestos tecnológicos de las empresas en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1od1FxY05Ga2dDem53b096SGxCd3Jpa2NZcFk5SkVzZWZHZmpVZ3l2X0tUemhzWVJPUW5J?oc=5",
+      "fuente": "Howl.link",
       "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-21T12:27:38+00:00",
+      "fecha": "2026-12-21T02:33:11+00:00",
       "resumen": "",
-      "id": "aa185d7b1e9c8ac0"
+      "id": "6a2a1c65478543d2"
     },
     {
-      "titulo": "Borja Adsuara, experto en derecho digital: \"No hay que sacar todo el dinero de los bancos, pero sí tener algo de efectivo por si ante un ataque pulsan el botón rojo\"",
-      "url": "https://www.xataka.com/seguridad/borja-adsuara-experto-derecho-digital-no-hay-que-sacar-todo-dinero-bancos-tener-algo-efectivo-ataque-pulsan-boton-rojo",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-21T12:03:29+00:00",
-      "resumen": "En apenas unos días, los problemas de ciberseguridad de varias grandes empresas españolas han puesto sobre la mesa una pregunta incómoda : ¿qué sucede cuando tenemos dinero en el banco, pero no podemos utilizarlo? Para el abogado y experto en derecho digital Borja Adsuara , no ha",
-      "id": "d0cfae71b67bc3ff"
+      "titulo": "Colombia tendrá una millonaria expansión de data centers hasta 2030",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV1lDXzlJRTdOZ21nWjVnYmZTaEZnc1dYWktnaTRudUxXY1ItbVFFcGkxQ1VZZVNmd2pyMnM1bEMxa1ZPYnVBY0JlaEZuSU5fd1M3V1YtWFpYQ1ZKTzNwZ1hUVDhQMHNRSDM5WHNqYWl6R2g5ei12UVljeGx3VHNjem05QVZuNUhlSmRnU3l6dGhLUEpBbndpYlBHUEJLZWs?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-20T18:16:37+00:00",
+      "resumen": "",
+      "id": "f67ed36663c78a79"
+    },
+    {
+      "titulo": "Datacenters en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WDE2dGY3NXJ3bWpEdGVJM3lKZk15NzJCYkd0WHVObE9VWkk0YU41cWxkLU5Ya00xQmxYYWxQSlJxU0tqYnJGTlR1T1RvbnBJYUVuaFIwUTBiQ0x6dkpKRU55YTZlaEE?oc=5",
+      "fuente": "revistametro.co",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-20T08:02:44+00:00",
+      "resumen": "",
+      "id": "861ff75b0e6ce52a"
     }
   ]
 }
