@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-25T12:28:20-05:00",
+  "actualizado": "2026-12-25T17:40:33-05:00",
   "ventana_horas": 48,
-  "total": 22,
+  "total": 24,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 2
+      "items": 6
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 58
+      "items": 59
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 59
+      "items": 58
     },
     {
       "fuente": "Google Noticias",
@@ -46,6 +46,60 @@
     }
   ],
   "noticias": [
+    {
+      "titulo": "Cuando los algoritmos meten mano en la educación",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDlINFdGOUdqcnA4aDZ6TnlvMWdZZVJyYURXZFVNOFFaOFd6Ri1IeGYyRWlGSWUyOVgxU2xzOVhQWXFKMzF3dlFHMG5oeWtRUDYxNmlacEVHVy05cm9vVHVwUDdwYU12Uk5mRWJIRXlRYk1kYmc2c2FFQTF5cVZucmc4U1hCXy1DSnk40gGfAUFVX3lxTE52ZG54N3ZaRnRHWjE0UzJldmhJS3RReG9CSko3bXJXTy1NT085cmJXUW5vNHJWeFlXQ3pCbDBva1Q3bnh1ZXdrQ1g5NmU0RUJKbzVpdDFwVU1zb0JsQzAxLUxiOTM0VlJVMG1KOFByLVJYeG5zRWtBVkdXeUs2RmJydGRYbW16d3hvSE53NHFTa2p6Vjl0N2RwbWdwZFZpNA?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-25T20:37:11+00:00",
+      "resumen": "",
+      "id": "0f83112e27334788"
+    },
+    {
+      "titulo": "Cómo está Colombia en materia de robots",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uejBfZlF3NjZGT2RBYzRLOVhRR3E1MUdpTFZDWE5jeHI1c1ctdjk2RFhPMFQ4a0c4T2NJWVZOdWNDR1BwOThralNvVUR1YlVyQkZmSjM0Y0JadnB0emRMZVEyZlk3ZFgtcEQ1UlFtSUZmYnk2YjZCU1VZZ2pybkHSAZMBQVVfeXFMTjZfbTBQMVlPWXNSS2FqM09UdXlJbS0wVmhIWVYyZkhTaGN1UlRJN3dQZVZScF9RR2JiRm0xUTQwaFhtLVFuWlEwTUFocEZaLWJmTHhCUnhZNjNzLU5TX0YwQklBX21xbTUyMVJ0TUh4UUdKNlhyUmlJN2pWSkNFZUJ3S2tFeUtNOGFvQm1RbXFoSVg0?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-25T20:37:07+00:00",
+      "resumen": "",
+      "id": "fb4d7591aa7e0d30"
+    },
+    {
+      "titulo": "Banco Caja Social y Colmena Seguros sufrieron un incidente de ciberseguridad: accedieron a algunas bases que contenían datos de clientes",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZmZLNkJ0T0E1RmlENm94Ymo5dWZleG4weUd0LUpzQTJ3RE5FZVUwbEhHU2Fjd0FDWTl5N2h4V1pnSFdpWDNrdktqakFLTTJSN3YwdzV5Z0pyZlM5cFJ6VUtSTTViMVlBOXlDS3hyQ1pwbVVaSHZ3UHAtZ0hpUzRkcklZRzU2NFJLQ1hmNWtfWnZha29sbmhoc0NIUk9SZlU1Z0xkSjdjNUd4MTFkeFktaWFkUXJSbFl1RmFzUmlOS0xZQUpVUVE3WVlOZTFrcjdWR0tseFBUbFBKVHY2NU00ZGstT2tkcmNnQ1gwZU1vNm1SY3A4eklOTFd1dXBqOEpMdFBIaUNTd2twU25l0gGnAkFVX3lxTE9ZQTMybHZUdXFtWVhyMU5LbTA3ZW03c0RyOWlORHg5QWhYcVpENjNYdFVHUVlFY1FZSE80Um56U2JZVk1rV1dtZFFLVlpGX2pQSlRDaTU1azJxeHFjTk9BN2RUcnN3T3gyMVh6a093SElMYWZCZTMwSHpLUjF4UmNkNldHekhYcy1KX3dsVkhnMW1HTlVqdmR0R0VEa0JPdlBSUkw0N0Juc1ZySWtjQWdEcVJpWmczYXVWbG1xSkJrZ1I3WmNqU3REdi1jUzQzMTlnRWJkaTNKblc0c1o2d2gtSGowMzFyckQyRHhCbjVRUXNiTVJ5QTFCWGNFb3ZlVVp5RWVoRjV6aS1yeUJHZ3lyc1Y2Ti12ZVd1aHAzY1ROdXFYbGdnV28?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-25T20:24:00+00:00",
+      "resumen": "",
+      "id": "c6727933bc10b6bb"
+    },
+    {
+      "titulo": "Banco Caja Social y Colmena Seguros reportan incidente de ciberseguridad: hubo acceso no autorizado a bases de datos con información de clientes",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSzlWdFNla3ZUWFY2bEk1VjB4aGw1YUVIa1IwOVBQajFCNll2VW1MTW5MeG5pOUFDZlUxdG1WSUNacmNweGhPbzFRaTRiZlY2YWdCQkdNLW9faEQ2LXVLaWhHaEc4S0hWbEN4UVozbFZmbHdLWnhNQ19qWEtyd2U4VndDYVl4c25KQkYyZ0QwSElDcHlkckFGaGNJdEQ3WVFKcmx5NC1XckZKTDJGMmc1UlhJTnR3YkpRRTZpMUszSjF4OWlDSFdQLWZLNklZN1BBTDNIa0pHNGswaDBJVUV3TnhPVWZONzJfajV1VdIBhwJBVV95cUxOU0ZxRGxkTF8taldOZUpFaHQ1c2taRTNKS1RoNEhQbk9fMEhsWVpjMzRhV3pRYkR5WVItVGZCWDZVTkoxQlZyUmt1Z1ZLVno2ZHpQWHVpbTN0aklzX2F4bTBMR1ZHQU00ZjdsZzlJTEdoRU4wUUtZZ3FQcDF1a2otMndOR2NIWFo3MS1ScXd0UzZhQ05rUzc3T2w4VWJ5X04xTDg0NFptdWZHSlM5TUlIcnBRRzVqOXRWY1paTE9VYm9yUFppRHlZQnZ3T1dmM0xRVS1HNUxxcVB4bkRLVGlaeWNGc05kN2ZWLVFzbnVLcVh3YTMzS1dhVWUzRHBKNlAxREItcmlmRQ?oc=5",
+      "fuente": "ELHERALDO.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-25T18:43:53+00:00",
+      "resumen": "",
+      "id": "a29a1e06b5d67064"
+    },
+    {
+      "titulo": "¡Personalice su celular con IA y sin saber programar!",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhfRV91UTFwVlhkOUFHMkhMOC1qeG9ydFpmYm5RazFaeHFaRDBtWVc4TXJkRXkwblJuU2NDcGZXY2VvZTBYdTdHRzdsaElVczUteExvNWI4QmVhSU83TU1reWVsLU42ZHY3UWNHc2U2VndSTFRRWlVlNEx4UnVmbjhqOHVhRWwtc09qRmx0UkVjTUlRN0pJZ2xlR2RncHdZemZtU0tjWHZwV1k?oc=5",
+      "fuente": "Colombia.com",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-25T18:38:23+00:00",
+      "resumen": "",
+      "id": "0df92f5b07c0da43"
+    },
+    {
+      "titulo": "¡Microsoft pide ponerle freno a la inteligencia artificial!",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1AxUE1fOUptdk1UbDlKUVZsTUZuT3BsVjhGRkJhYVJyeXRMbTE0bmJqU29LbThXdGNvNlM0YkZ3UVRVVWRINW1HQV9VLVJjTmt4TlBwdWFISFpwNmtTZ1NkY1k3ZThWVjM2SUtRY19mV3VwdUEzVzV2REJZNHR4WEdITFlxdFkxMVRYQUtOOXh3WmtxNzRkNGlRNHEwelBSZGdz?oc=5",
+      "fuente": "Colombia.com",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-25T17:54:02+00:00",
+      "resumen": "",
+      "id": "6927a2515a7e9188"
+    },
     {
       "titulo": "Uno de cada diez estudiantes abandona cada año la educación superior: Mineducación lanza una estrategia para que las universidades retengan a sus alumnos",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVdlcW5mYnc4blVYOEo1LS15LThSWmcxZ2J5d19mV3loOWIxc1dWbzcxT1FRQjVLN0hYVEp1WUNKd1dETV93NHlaU3I4ZUNkVFJKU09PZ3pHMmE0UzdtZG9MbENBUnVGNHVOR19yT3pDNWtYYzdHVVRnblVOSjZENkpWX0RMOG5zZlJnaWx2cV9MRVlid1NwOXFpWHQ4OVRkd1VIN2QyMXNYTG05SE1uT1RrR1RGQQ?oc=5",
@@ -119,15 +173,6 @@
       "id": "aea996dd62a4e026"
     },
     {
-      "titulo": "Ucrania inicia a compartir experiencia y tecnología con Colombia para hacer frente a drones terroristas",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDRZWVNuMDFlSW04VG9PdWRNdmVySzh4QVhvSkM1azVxZndmWk9SdkprS1drSzdVaVBVd1p1a2JOUlZabTBfVGphUWlpLVRIVk9ZZUR6dU1DbmlCYWVDNjBfazhRZUJNSXNKd2pONWVnNUxnSWhSWlJLTU53UVhaaDRFbkl5LXloamQ5QzFEZk9qZ9IBkgFBVV95cUxPSGYteE5jd0RTVVQ2QWNDb1hDUzd4OWkxTGZua1lTb2MtRms5ZnE0NFlYYnBOUlhUSllzdWtHanNJa0JDUkpFTmlobmkzQWFoRERDMTBCdzJ2LXYyYmplNHM2UEt4TDJ6SmphM2JIaUg2SnRwVlNRcllLTzhXSFV0cWVxemZoRlBaU1dhOVZDTFo3Zw?oc=5",
-      "fuente": "La FM",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T09:26:56+00:00",
-      "resumen": "",
-      "id": "3c4e331248a45637"
-    },
-    {
       "titulo": "Lista de útiles escolares 2027: qué no pueden exigir los colegios y dónde denunciar",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10WXYtQlFucTd5NFd2VEZkbGg5aU5WbEZBZUJGYW5RVjNISm9JNlAzNURFNzJZZHhkbkFoSkxMbmFPOGN5LWd6N2kxUzEtRTEyXzRnc2dnSTlaOFlVWEtkVUVqcjhwV1Mzdnktc2Rn?oc=5",
       "fuente": "Canal Trece",
@@ -155,15 +200,6 @@
       "id": "66c8dbc2a94702b7"
     },
     {
-      "titulo": "OMPI 2027: premios internacionales para startups y pymes innovadoras",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTBfSl9DeUNsNnZVOWttdkNOYVpWTW0xUGQ2bzUwSkk2b3NIUlVUWWVIbUFibGRJSmVjX0UzWlFibVRHXzFrN2w0endzZTEzeFRtWkVSVDNtVnhHU0JEN1ZES3V6UFJSUGQwX1JCUzUwTFpZajZwUTJrV1RLQjRYREpvVmdWNmMyclJ5elQ1MlEwR29iSVF3MHAyVU1mMDlneXJCeFlHc0Zkc2oxcVB4UTh3?oc=5",
-      "fuente": "Bogota.gov.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-24T19:54:39+00:00",
-      "resumen": "",
-      "id": "332ae6d80bb589a6"
-    },
-    {
       "titulo": "Colombia despide a David Manzur: museos, universidades y artistas destacan el legado del pintor",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkVvNHJfdDREOHJlVHNOdkpYOUMzazlQTUJmMHk2TjYySWV3bURIS2JTLUh6aks0ajlka25wcE9sendzX3pOOGZBNjlRbE9QSFRjRnpwekZlYXVWS0hNSldXYjF4dzhaZHR5cEE5RFh3aXBoVlZLbWRKNWU1NW5jNFlPc3dXM0hBanBPTEpRN04xTHEtYWU3dExNaEFLTkhndTR3QktXems2cUw4c3A4SjY2T19jd3Z0Qjd0UndOZGY1R0prUXNMUFc3WTZWQQ?oc=5",
       "fuente": "Agencia de Medios Hoy Noticias",
@@ -173,13 +209,13 @@
       "id": "bb6ee3b6895c6975"
     },
     {
-      "titulo": "Ucrania explora la posibilidad de cooperar con Colombia para fortalecer tecnología antidrones: qué propuso cada país",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSVBLRGpSZUxaYXN6WWkxa21qZ1lTUzhJb25vT3gyRlY2RWJmOEYyM1I5bE9QamdFOEVIejZvdHJpSFZoVlJZNTlkUjdvc1A2Q2J4cmtubVkwR1Y3NGZqaHBmMW9hY1FnY2dmQlFKLXhQd0lxZ2NoM0xzNHBvUXJVajVyWVFNS2d5Ml8zTVF0MFZtSUlHeXIxNXNZU1ZTV0RfNGYzb09qcGxVeVB6VVBEaDgyUHJhb28wUTNmeE1rNllZd0ZxM1p5d2toODlEb2ZwMEU4ZUtYTHBXOEY0Rm0xM0lYdjR6LVpkUU5pRWU2MnRhQdIBjAJBVV95cUxNREdSc0c4MDBBRVhXQlU3UVBDVW1Za0M1cXFWcGNzWDBHejcwdFMyeVVBcGdJSHdOd0YtRHhlMExyMHRDS29XRE5XV050LS1oZkQtQUNScGFYeENXbDZpMmJneDd2Vzk4TFRYZUZnWVJQQWVIMlF4Zk5hT0NEdzlST1JWdGZ3SHlPbDN6SFIxR2M3NVh3QTFWWWNXbDFBWkpVVVdPa014NF92UnR0dWU5Ri1xamRSWGx5MFFoMy1aLTE3Vnk4YWFsdjQxM3docEJNS3dZN3Z3eXNxZTNjdEZvYWo0QW16dklGdnVMZDlsSnpwZVVqMnFsX0hvaVFYMW90R1VMX3kwLXZaYVhJ?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-24T18:22:00+00:00",
+      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
+      "fuente": "ENTER.CO",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-24T18:59:10+00:00",
       "resumen": "",
-      "id": "ceb975129f343bc7"
+      "id": "5b4fcc020141ec3d"
     },
     {
       "titulo": "Las universidades plantean el desafío ético de regular la IA y su impacto en la empleabilidad",
@@ -225,24 +261,6 @@
       "fecha": "2026-12-24T10:00:00+00:00",
       "resumen": "Los centros de datos de Amazon en Aragón son noticia. Y no por su generación de empleo, capacidad o impacto económico. La clave está en su uso de los recursos hídricos . Para ser más precisos, cuánta agua consumirá y (sobre todo) cuándo la consumirá. Con los embalses arrancando d",
       "id": "65f5671204870b1d"
-    },
-    {
-      "titulo": "La ciencia de datos predice los resultados del Mundial",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkk4QzVlUnRpX0NoMjVlYlRtRERJa0lCdnN6ZWtoUUpLaXh3aWV0WmotY1Z1c1lZTlhVMGpvNVA0eWJ0NDFWcGtnWkpLb2JCSVBqd2pLalp1SW05VG9KNlhacWx1XzIybkRSakV0TXAxdF9XVXNldzBqMFQ3Rl9KTVR5emwzTW1vS1Y4cDBlakFJUTDSAacBQVVfeXFMTzdkaUN4cmxLUWFTRW85VFlOTnFrUUFRelo1Mk9XdnNDNjhyLWZ1d1F1S3hWMk8zUGhseG55dWFLRjVqczg4S0xEdmltMURkNVdpT3lyZTFZRzNSbjN0WFM2OFFjYnBzTExKNlM4ZTBQVDdVYlotQUtuQllza1ZlRWxvMHRnclhBZmNTRnRsOU1iUEZ6dVBPUXV1SG5kZkRidjYxNWRvb00?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-24T00:24:25+00:00",
-      "resumen": "",
-      "id": "e10cd4528198e95e"
-    },
-    {
-      "titulo": "Humanismo digital: ¿Cómo liberarnos de la dictadura del algoritmo?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWZ0NXczQVh2TFdzOGtlckoxS0ZmT1AtSFNZUWlFeURrOTBkNlNkUWItNTNiZGxTR21JUWVRRzgyM3VIeF9nRmQweVliS1N0cE1ld0NWTmpidjh3Zk1JX0VHX0t1MFpHdEtHaUF2WThZUUN4WFR3dndvZ3hxN3kzc3QyOFloTktySTBlQmpUeFp1Y2tqVHo1R3JIVm53clHSAbMBQVVfeXFMUGhQTGxsazg5ZjVhYnVXdWNMcEhRTU9TUjNhSWRaNlN4Q3dtbnpDeEMwSUZTVURBeEJXVGJzLU9xZ0dfcE93eTlWWUlCQ24tZlhIYkNlMkNzZmJ5QnlnSnRzcklESVlBbUZHWW9rWWcxbjV6Vkg0NXJfN1k3OHJsT0lVaXMyTTVtUXhfeTFMYTM1U3dvamlnenpnUXE0UWFmNFMtLTJnY3lBLWgyM3RFMmw0SXM?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-23T22:14:54+00:00",
-      "resumen": "",
-      "id": "a5616bba1a08702b"
     }
   ]
 }
