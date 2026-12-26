@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T11:45:01-05:00",
+  "actualizado": "2026-12-26T16:37:36-05:00",
   "ventana_horas": 48,
   "total": 24,
   "categorias": [
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 0
+      "items": 5
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 6
+      "items": 9
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 62
+      "items": 58
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,106 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 56
+      "items": 50
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ],
   "noticias": [
+    {
+      "titulo": "Siete universidades anuncian becas y descuentos para estudiar en 2027",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd295Wm1FbmhPUGhLVmdScmlnT1ZFQ3hNU3kyb1ByN25PM1hvMWMxb2tqVDEwVUtDT3NtUWl1dUtaRk91ZFkwRVM5R2hnMXNPRkVtMFA3N25zQkxieVB3R2lnVVVrOUtuUnc0WE1mUlhjenhvMHZUYkFqLUtmeDNHa3E4SlZITEpseWstbTFUbF9KTzFaSTNGT1lR?oc=5",
+      "fuente": "El Frente",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T20:08:02+00:00",
+      "resumen": "",
+      "id": "76aad82644d65b63"
+    },
+    {
+      "titulo": "UIS recibirá $10.597 millones para dotar el nuevo edificio de Ingeniería de Sistemas",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdS0zT2M0QmxUNnpqOFpLMFljMFdUMmJZZ0ZVNm40TkFGcTRrc2pEZ1c4eE9BNFBYNXZpREpQRnB0a2JqR3VLR1QzblJCeXllVW1pcTMxRU1raXdDUTJTVVNjNHZpdEVyMGdpR0YwVUtyc0loN1lHTzB3Y2FBSVFSQUc5WFRTdUV6RUNQaU0xNVI2WnVxRDljd2JYSmtxWVF3QVppSXBOTV9FRktE?oc=5",
+      "fuente": "El Frente",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-26T19:43:14+00:00",
+      "resumen": "",
+      "id": "5dee4be502d67bc5"
+    },
+    {
+      "titulo": "Inversión en startups de IA: más rondas en 2026",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yeWV2WE4zSmI2STlWTzZRSzlKdkNwSU1tSkV0Smhud2p5VWRRNVlhSUc0R3VVSGtrdWxFbS12c2JIMWppYTItLTZQcDF6WjhFb3V1Qk1uUktSWWhZR1RXaFRLWjZGN1ljQTlDdzhfcXlRZlk?oc=5",
+      "fuente": "enter.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T18:51:19+00:00",
+      "resumen": "",
+      "id": "652a83013439c16e"
+    },
+    {
+      "titulo": "Inversión en startups de Perú: tres rondas iniciales en 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ2x5MGwtZ1pKYlFzaERfdXFiNU5KZm1nREpUUTJpa0RlckQzQ0hEc2Y4Q0RVT2FTU3lTVDZXQVFfaVJQQ1NGZUtETzM1THhJQW94YnlCbnZocFpGRUdKaXo5MEtORE5UOXBvNHJRb2VIbl9TQXdZVGk4ZXBoY0tYQTFn?oc=5",
+      "fuente": "enter.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T18:50:20+00:00",
+      "resumen": "",
+      "id": "679049061d0f7737"
+    },
+    {
+      "titulo": "Startups chilenas: la inversión inicial cae 43 % en 2026",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hb0Z5eU5fRndmckNBR0ctdUl6ZjVDa0NFcUltUHgtLVdjanR5LUdJVEotT2cyUkR0MF80a2hlWTJZbTU1T2JjU0owLUxOXzVkWk9RX2JTSmliV1FoaE5pc3BGSW5IY2l4RDZkdA?oc=5",
+      "fuente": "enter.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T18:49:38+00:00",
+      "resumen": "",
+      "id": "09ba7ad239783181"
+    },
+    {
+      "titulo": "El Icfes buscará evaluar a todos los estudiantes de 3.°, 5.°, 7.° y 9.°, una medición universal que no se hace desde 2017",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ2NwOUNqSGdaUGY4cF9fVEJvVTBxd28wYW9yOG5oSzloOFo2ek1aYzktVE9BUk9aYXdSUlcxYjhQZGphQ0pTdmlEVnBwdThXOENWV0Rjbk5EYzd6MjJwWEFZSkxQbTdqdWhSNDhGWFRNTDB3SVdCN1BjS3BEeVU1dE5YcGNoRG03N25lNDRuU2RTanRGQ0s2c1VBVWpLeUF2QVZjNEtUS2d3RE4wclhLVC1IbG1hZw?oc=5",
+      "fuente": "IFM Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T18:46:02+00:00",
+      "resumen": "",
+      "id": "02948eca36cffdf3"
+    },
+    {
+      "titulo": "Ingeniería de Software y Ciencia de Datos, el auge tecnológico",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejh4OGN6ZFMxZ2ZpT3hoVkcyamIzYmcyamZNNGRSV3NMTXlGV2hXeHBSS0RDVGxQME14MzMxQmIxSVBoT2ZCSk04ZWVjbTNjVERDOHZfXy1SalJFeUlIdDlrSzI2dWVnVnBBVVFOaXc1MDlfU2JSOXBoT3d3OEJseU0weklVV3F3LWQwN2pmWWVoVmVyNktaNTR3?oc=5",
+      "fuente": "HSB Noticias",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-26T17:39:53+00:00",
+      "resumen": "",
+      "id": "08a72c04ece1a11a"
+    },
+    {
+      "titulo": "Talentos doctorales de Colombia en la frontera de la inteligencia artificial",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTFVSY1BSdXJSU09wcURPNHZnWVc5VTRNOU1USXluX282ZzdESjFEV0FIazZMZWtJVzhJdnJoMXBLQW5Vdk9kRUhRaXR1WG1TdlpOYlBQa3FMc2V5Y1drUU1MVVA4ei1oNE8zeV9yMlo3Qzg1dko0aFJzNmx1by1WNks2WXNuQlFnQVg5MGI2cDlfWGR3YU9yUjk0Q1JpYzFLRzNHTjNJWEJfdw?oc=5",
+      "fuente": "Corrillos",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T17:19:11+00:00",
+      "resumen": "",
+      "id": "d7ac4c3fec1c199a"
+    },
+    {
+      "titulo": "SaberesMX: cursos gratis de IA y ciberseguridad",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wd2ljTVdBcllvdTRCMG1qMWVrUE5NdDNiTHVKb2ROWDBUWVJIcHpDTVZTYnlNQXd5ZXJZXzJiSTZPNVQ1Slp0aFQ1cXFxV01yOGp4WVdFZnBpU2hOS3dlTm9kTFpxX2M5MWtNc0lBaHg2MDQ?oc=5",
+      "fuente": "enter.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T17:05:31+00:00",
+      "resumen": "",
+      "id": "49f983787be297be"
+    },
+    {
+      "titulo": "China ya tiene un \"DNI\" para robots: 20 caracteres para tener identificadas todas las máquinas que salen de sus fábricas",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-dni-para-robots-20-caracteres-para-tener-identificadas-todas-maquinas-que-salen-sus-fabricas",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T17:00:29+00:00",
+      "resumen": "China está dando pasos de gigante en torno a la innovación de sus robots, pero también quiere trabajar bajo unos estándares definidos y unificados. Eso pasa por identificar cada uno de los robots que salen de sus fábricas. El organismo que supervisa el mercado en el país, la SAMR",
+      "id": "dfc2ef193c2dcb77"
+    },
     {
       "titulo": "Matrículas y pensiones de colegios privados subirán en 2027: Este es el incremento máximo autorizado",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVU05N1RwTnFOSkp0cXRFa090cGk5bTVQcDZQVFlxNTdFR2Zxb05IYzBnZGZSalpWX08teEt2c1cwVDNPS0doMVJhOXNLVmVWX0RWR1hOcTdoUWo0X0JDNG91MEVTWmk2MUltM0JOaHJUa3dMckNfMmdZNmMydGt3TVNvdVhITl9ZNU11UldRMEllRnBteTZEYWFtRFczOEpGQ1lXREh2a1RsY3lpVVBJZ1g1Vm9SbzAxNjh2NDJlUHptTUk1cV9SQ1J1WDhpc0Fyb29Fcw?oc=5",
@@ -74,15 +164,6 @@
       "id": "389b540d8e0c478f"
     },
     {
-      "titulo": "Así podría cambiar la atención médica de los pacientes en Colombia con la tecnología",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3FBMk9rVzBJNXktQVJqUHFDaDRJMVhaaXlvX19XRjVDejd6QU1wVXJTVnUzWFlDel92UmZIc29ZcXBGVWkzMEZMcHE4bGdLSDExM0s5S2Jhb0cyMjA2bTNPakhQcXRXenZrQjFxN1Z2VXRwV0txRTU4S2hZeUEydE9YOWVLOTRlOEZhT2lzcUcxMDlkbFoxR0tmME42LXRTeFVsMmFscjE0ZEM5VmctT0t0T1RIS1l5MTlhYmFhOFVoNWRDUGhIWXFaenBrV2VLajRIadIB1AFBVV95cUxPd2k2NHVUd1hyQ2JKdGc3Qkc5WWQtSEQ5dVhIX1ZyMG8zNndBZkIwODV4azh2MV9QTkRJSDZzZUxhdE1BTWhXRWpiZ05pNENqa3BWcE9SaEZPVVk3TWVpVE1fLXVTN2wtd3ZGcWJNNGxjanBxeDhCRDhEd0E5Q3JyNlVuU1ZJUGlrSkF4SVBkUm5zWWRSU1pJUW9hTTV1TFlGZ2pPempJT2VFUm5uVW9EQWgtYmlJQlNlOVpNZHdaTG5XRWZWT3dJejhpZWk2UHRtdW13dQ?oc=5",
-      "fuente": "Noticias RCN",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-26T15:03:41+00:00",
-      "resumen": "",
-      "id": "1232df975d4a558b"
-    },
-    {
       "titulo": "¿Aún no sabe dónde estudiar? Universidades anuncian becas y ayudas económicas para jóvenes en 2027",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTlpjcU1DTjhpbW1BVEdhaUNFdXpvVENvWGxSeVdOc1lpTmhRYWo1V1kxQ1g5ZGlvcGdhTzdMOFkxbWtJVEVLZXBHeVB3OEE1VlNESDVpdTlmV1BnT3hjdzcxck5ESXR0b2RSMkNMYndWanBFLXF3X2E0X29jcFM3TDdQelpSUV8zdEVNSXZ3aU1Mdlo0cVFsb1lkTdIBmwFBVV95cUxPMWRhNFhZdWlYN2loV3ZYRG8xT1RjYmRRQ0RPUTlpNFZxNUJuZndxQU1sYmpSWGpUR2dIeGtGUm9KRGxyRHVIMXdwYWcyeC05OFlyb2xhaEtqdFp6TlliOF9lQnNFRmhKOVRzOTFfOWVGSnhRODBGVGktWnVFWFlsdWxncmxfc2tIdklxckhfU3BocW54MWxzYU1Ydw?oc=5",
       "fuente": "La FM",
@@ -101,15 +182,6 @@
       "id": "82e7c5cfb3afce5d"
     },
     {
-      "titulo": "América Latina busca su propia Inteligencia Artificial",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcjZnWkZfVmxLR1VVd19EQUJOX0VScGNINDZUTjlqZV9qQUlHUjZPSGdYUk5WcFlhTEowRk5IaHk3WXIyekpSV01TSk8tcXk4M3A0UzlxN3o4TFhrWGpsRWtjRi0waUxRT09hVkxGMm40WExwaTlZdUhCbTN3Xy1LdzBySW5yQWJWcGQw?oc=5",
-      "fuente": "Revista Raya",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-26T14:07:01+00:00",
-      "resumen": "",
-      "id": "2109e41f5f59fef0"
-    },
-    {
       "titulo": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
       "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
       "fuente": "Xataka",
@@ -119,24 +191,6 @@
       "id": "e3c84b2055068335"
     },
     {
-      "titulo": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
-      "url": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-26T11:02:28+00:00",
-      "resumen": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android . Tampoco ves banners en sus ajustes o en apps del sistema: aquí lo que encontrarás y pueden molestar son avisos promocionales",
-      "id": "aa0570362be8a36d"
-    },
-    {
-      "titulo": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
-      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-26T10:00:29+00:00",
-      "resumen": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una perso",
-      "id": "42e6058e5dd8d17a"
-    },
-    {
       "titulo": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
       "url": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
       "fuente": "Xataka",
@@ -144,24 +198,6 @@
       "fecha": "2026-12-26T09:00:27+00:00",
       "resumen": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El informe Draghi de 2024 es",
       "id": "144c8daca8e9f2e9"
-    },
-    {
-      "titulo": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
-      "url": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-26T08:43:03+00:00",
-      "resumen": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento de lectura aleatoria",
-      "id": "545548dbc6474c14"
-    },
-    {
-      "titulo": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
-      "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-26T07:33:00+00:00",
-      "resumen": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está confirmada desde el",
-      "id": "6fe94347cb0f931c"
     },
     {
       "titulo": "¿Qué es una «seccional» para la educación superior colombiana?: Walter René Cadena Afanador",
@@ -182,15 +218,6 @@
       "id": "0e5b469f0ddbaea5"
     },
     {
-      "titulo": "La Universidad Pedagógica Nacional ampliará su oferta de posgrados con especialización virtual en 2027",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1U4Z3lfbHpFanhYR0xVVUVKWi1tQUYwUlowb2xwQS1CNlFpbU5xeG5GcWdWT0NOU0d0Y2RVX2VNNndJQTA0cW42OTdOUm1ZR01EbGpVd3k3QWpWTUxZQUFlc2Jrc3VTaGg4YkJSY1BUS1JhVWdYa0JwUG0zdHdzZzZ4eXpoOUVRaEFHRmpONW9zX1RCR2t1djZ3WTRKRjRRdVJlNnZyVjZuNHVMc2JkTjN0S05OZUVtTjBSV1cwdUFtenVyOHlrZWdnMmtteFhUYTM3dEVuSTNRM0QxTXFtStIB-wFBVV95cUxOZmlhNms5UThzbklydlgzaVROMWRGa0s2Vmh1aGl0ZmI0T3Y0Mm9iOEJoU2hwTkZrYWlXQmtNZ0lNdm5QYTZ5MXNwTjZ6bG43c0JPc1IteWcyTG9BZVJBWVpsekpDeVJSNkdxWnVZbHUtRnItZzd0V092Y3ZYeXpQX0VLdzdCb0xBZ2hmTVFIcy1XNmRDQ3VtMXNiR3Uzd1lZam9YU2U0UW9jVmJWak0xcWlpRU9FM3ljbFc3YUJEMzRURXc3d3Z5b0JPWUdnUHVhaEh4MnZuSndvajBKNEs4Mk9WdjMzZTVKd2VYSEV5ZDZQenVjdGNEX0VFcw?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-26T01:19:00+00:00",
-      "resumen": "",
-      "id": "5d328809af33bab0"
-    },
-    {
       "titulo": "Banco Caja Social y Colmena Seguros fueron víctimas de ciberataque: esto se sabe sobre los datos de sus clientes",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2FXUVBwU2FGeC1wcmVIRjU0V1FfZWVfV3BxdXFYdkVIaGo1U2I2MXB6Skk5TmhGMy1NQkwtbE5Kcm1OcXY3ZC11Nl9KTjRaSVkwbkxVdVhRY1VUTWlnTDlfamtndXp2OGhlbEd2R2Z2Q2lid2tqUl9Zd1R5LS1xSDEzNlBSd21XSDdMeDY5RDlTdXV3anNxTElBZmVHX0ZWUlhDZ1M4d3JvOGJ4UnA4SlhVdk5EaldFWm5FZzdTamhoWF82T3JSWjg5Tl9ZeHhhT0pGUkg1d2xzaF9pajNPcmc4TkNkb1pEV0loMdIB8gFBVV95cUxNZzQ3UFJ0enh1c2NhU3ViMGl2c2NRN2F0U0xFMVcyMmttcXBoeHQ1WnU3WTJULWdYcFZ5Q2xoaFlFRkFwdUNTYjEyU1ZacUFHYUxsaEtqX3NNVlZETG5FQ2hSR3hlbk1UYy1HME5qLUV6cFhnYU91TWhjM0VCa3lzQ2txVjdiUENUaXpkTFZYTGwzaVByNmZnWEtJNXhtbGdoTC05Z0t2bkQxWmhJVDRSQzBWNVZaWGl2UzZOcDBmcFhKSDNOeEdkdHIteWg5Z3o1TV92WG83UFRSVUJsSi1yT1ZSSjY0MkV5N2dKWjMyenBGdw?oc=5",
       "fuente": "El País",
@@ -198,15 +225,6 @@
       "fecha": "2026-12-26T01:06:50+00:00",
       "resumen": "",
       "id": "2c9358efad738963"
-    },
-    {
-      "titulo": "Ejército Nacional le pagará a bachilleres que estudien para ser suboficiales: recibirán matrícula cero y bonificación cada mes",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRGZBMDYtWUtadXBYZHB4ZWhQVjVuU09jQmVwYTlIZmgzMThsVzRrcWFUc3prenlQMXJVWHZSWlNhUTU2TjE2R0M5Rk9fa3pDakxCY3dZQndkcjVGTjRhUWpROXlDY1RpWVZXQnNqeGplRi10TlFLemN4Y0NsTnd4V1EyOXpqTjdXRGhDV2k5eHRkVVV5QU9WWkROdjlyVW02UnZWU2NxMFZrbmU1WjQwTFlXNWZNVnJOUXRFQ1BybHphc1B0OW9EMEEwMld6LTB6WktfTno2QUhvTTBYRHRXVmNuX0NBRUdDZnRESXBERllyQ3Q1ZzJSWFdEZm1ucERwOFZLODFB?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-26T00:05:56+00:00",
-      "resumen": "",
-      "id": "c720d007e98551cf"
     },
     {
       "titulo": "Cuando los algoritmos meten mano en la educación",
@@ -243,24 +261,6 @@
       "fecha": "2026-12-25T14:00:27+00:00",
       "resumen": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las medidas de seguridad razonables\" y que, además, había avisado tarde. El castigo fue un",
       "id": "4a37e988a07c88ae"
-    },
-    {
-      "titulo": "La Fiscalía firmó un contrato de $329.080 millones con plata de los contribuyentes para su red y ciberseguridad: 876 sedes",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tUVUwaWxjQWZzTVMzRkJZYXQxMV9fYnVjY3VSbHlOd3BEbC1yazJ2NFJFbnI1Qlo2Zl92cF80Z0xPSWF6dFM5NjRKSVE2My16X3pOeHk1MFRIemE2MFR3TUd5N3BqQks4MTlIX0U0M3E0M0lrX2xn?oc=5",
-      "fuente": "Mas Colombia",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-25T13:01:21+00:00",
-      "resumen": "",
-      "id": "cdb2db2ba7351f9d"
-    },
-    {
-      "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
-      "fuente": "ENTER.CO",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-24T18:59:10+00:00",
-      "resumen": "",
-      "id": "5b4fcc020141ec3d"
     }
   ]
 }
