@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25T17:40:33-05:00",
+  "actualizado": "2026-12-26T11:45:01-05:00",
   "ventana_horas": 48,
   "total": 24,
   "categorias": [
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 59
+      "items": 62
     },
     {
       "fuente": "Xataka",
@@ -36,7 +36,7 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 58
+      "items": 56
     },
     {
       "fuente": "Google Noticias",
@@ -47,6 +47,168 @@
   ],
   "noticias": [
     {
+      "titulo": "Matrículas y pensiones de colegios privados subirán en 2027: Este es el incremento máximo autorizado",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVU05N1RwTnFOSkp0cXRFa090cGk5bTVQcDZQVFlxNTdFR2Zxb05IYzBnZGZSalpWX08teEt2c1cwVDNPS0doMVJhOXNLVmVWX0RWR1hOcTdoUWo0X0JDNG91MEVTWmk2MUltM0JOaHJUa3dMckNfMmdZNmMydGt3TVNvdVhITl9ZNU11UldRMEllRnBteTZEYWFtRFczOEpGQ1lXREh2a1RsY3lpVVBJZ1g1Vm9SbzAxNjh2NDJlUHptTUk1cV9SQ1J1WDhpc0Fyb29Fcw?oc=5",
+      "fuente": "Newsroom RCN Radio",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T16:19:09+00:00",
+      "resumen": "",
+      "id": "410098b500ffa6a3"
+    },
+    {
+      "titulo": "2027: el año en que la IA redefinirá el marketing tras un cambio en las reglas de juego",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV0RyWnZxNTBBSXlJMVpBR1kwdWhYNkN3OWZYNDBmWXpmc2xRRElqLXhDQ3FIY2pzckJQMmp5YXRJY3dOX1BEeUcwakxZMGpncW5odU1TTFJ5LUU3VnlHQzlJUGpuWmNTQWx1b1RNOVVaNkdpemJwbTRKaGs4UVp1aGkwRDFWVFpUMWY3MVFQYUt1dXdwQUhlMi15NmJ0b1h1XzZ2ZXVzR2p4dFBzMTJZNnJsc3YwRllMb2VRYXFsSlREXzQ1TkE?oc=5",
+      "fuente": "Diario del Sur",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T16:12:17+00:00",
+      "resumen": "",
+      "id": "da626adc5572f7cc"
+    },
+    {
+      "titulo": "Ciberataque expuso datos de clientes de Banco Caja Social y Colmena",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcExNVnJzN01KOF84V1dUYzFqTUZDQ0cwUXZONWRYLV9OTU1UU1kxel9kWjJRdURtSXpvMWs4SHhBUlhURERDemhTX0ttYmlKVFFuVmM4ZGJTMFZZMUc5X2NISW9FckF5YmNoUHZxbWZrNHBYdU5PaFhqeDJLTGFXSEZPdmpLUVRLOWJVODR1ckMyb0s0UXE4TkpBTFM?oc=5",
+      "fuente": "CiudadRegion",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T15:39:08+00:00",
+      "resumen": "",
+      "id": "389b540d8e0c478f"
+    },
+    {
+      "titulo": "Así podría cambiar la atención médica de los pacientes en Colombia con la tecnología",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOb3FBMk9rVzBJNXktQVJqUHFDaDRJMVhaaXlvX19XRjVDejd6QU1wVXJTVnUzWFlDel92UmZIc29ZcXBGVWkzMEZMcHE4bGdLSDExM0s5S2Jhb0cyMjA2bTNPakhQcXRXenZrQjFxN1Z2VXRwV0txRTU4S2hZeUEydE9YOWVLOTRlOEZhT2lzcUcxMDlkbFoxR0tmME42LXRTeFVsMmFscjE0ZEM5VmctT0t0T1RIS1l5MTlhYmFhOFVoNWRDUGhIWXFaenBrV2VLajRIadIB1AFBVV95cUxPd2k2NHVUd1hyQ2JKdGc3Qkc5WWQtSEQ5dVhIX1ZyMG8zNndBZkIwODV4azh2MV9QTkRJSDZzZUxhdE1BTWhXRWpiZ05pNENqa3BWcE9SaEZPVVk3TWVpVE1fLXVTN2wtd3ZGcWJNNGxjanBxeDhCRDhEd0E5Q3JyNlVuU1ZJUGlrSkF4SVBkUm5zWWRSU1pJUW9hTTV1TFlGZ2pPempJT2VFUm5uVW9EQWgtYmlJQlNlOVpNZHdaTG5XRWZWT3dJejhpZWk2UHRtdW13dQ?oc=5",
+      "fuente": "Noticias RCN",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T15:03:41+00:00",
+      "resumen": "",
+      "id": "1232df975d4a558b"
+    },
+    {
+      "titulo": "¿Aún no sabe dónde estudiar? Universidades anuncian becas y ayudas económicas para jóvenes en 2027",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTlpjcU1DTjhpbW1BVEdhaUNFdXpvVENvWGxSeVdOc1lpTmhRYWo1V1kxQ1g5ZGlvcGdhTzdMOFkxbWtJVEVLZXBHeVB3OEE1VlNESDVpdTlmV1BnT3hjdzcxck5ESXR0b2RSMkNMYndWanBFLXF3X2E0X29jcFM3TDdQelpSUV8zdEVNSXZ3aU1Mdlo0cVFsb1lkTdIBmwFBVV95cUxPMWRhNFhZdWlYN2loV3ZYRG8xT1RjYmRRQ0RPUTlpNFZxNUJuZndxQU1sYmpSWGpUR2dIeGtGUm9KRGxyRHVIMXdwYWcyeC05OFlyb2xhaEtqdFp6TlliOF9lQnNFRmhKOVRzOTFfOWVGSnhRODBGVGktWnVFWFlsdWxncmxfc2tIdklxckhfU3BocW54MWxzYU1Ydw?oc=5",
+      "fuente": "La FM",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T14:13:08+00:00",
+      "resumen": "",
+      "id": "c8053b288adbcb83"
+    },
+    {
+      "titulo": "‘Mi primera puñalada’: colegio de Cartagena llegó a la categoría A+",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ1VRVFFadWNXYmlBS2FNc2VlVm5IOGc5Zmpybmd1WUR0RXF0ZVFhZTdIb29ieW93N1prVEtiYTU3bk44NTd0cy1mMWNScXFGbVJrN3VwU2JiNkZ5ZDdwaFVjYTNMTG4tTlZKeUFPRWFObnRVblJxTGhwU1pVcmJ6Q29yZUxaMUZWMzg0cWlGdWVPSXFjUDBpc0tZY1o?oc=5",
+      "fuente": "Atlántico en Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T14:08:48+00:00",
+      "resumen": "",
+      "id": "82e7c5cfb3afce5d"
+    },
+    {
+      "titulo": "América Latina busca su propia Inteligencia Artificial",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcjZnWkZfVmxLR1VVd19EQUJOX0VScGNINDZUTjlqZV9qQUlHUjZPSGdYUk5WcFlhTEowRk5IaHk3WXIyekpSV01TSk8tcXk4M3A0UzlxN3o4TFhrWGpsRWtjRi0waUxRT09hVkxGMm40WExwaTlZdUhCbTN3Xy1LdzBySW5yQWJWcGQw?oc=5",
+      "fuente": "Revista Raya",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T14:07:01+00:00",
+      "resumen": "",
+      "id": "2109e41f5f59fef0"
+    },
+    {
+      "titulo": "Mientras Aragón se llena de centros de datos, Barcelona los frena en seco: un año para pensar dónde le caben",
+      "url": "https://www.xataka.com/robotica-e-ia/aragon-se-llena-centros-datos-barcelona-frena-seco-ano-para-pensar-donde-le-caben",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-26T13:30:27+00:00",
+      "resumen": "Son una de las construcciones más polémicas y, a la vez, más prolíficas y en el estado español hay unos cuantos y otros tantos que están por llegar en los próximos meses. Pero ni están distribuidos de forma uniforme ni todas las comunidades autónomas tienen tan claro como Aragón ",
+      "id": "e3c84b2055068335"
+    },
+    {
+      "titulo": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
+      "url": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T11:02:28+00:00",
+      "resumen": "No, no nos hemos equivocado: los Pixel no tienen anuncios integrados en el SO que les pone Google, ni bloatware de terceros como ocurre con otros Android . Tampoco ves banners en sus ajustes o en apps del sistema: aquí lo que encontrarás y pueden molestar son avisos promocionales",
+      "id": "aa0570362be8a36d"
+    },
+    {
+      "titulo": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T10:00:29+00:00",
+      "resumen": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una perso",
+      "id": "42e6058e5dd8d17a"
+    },
+    {
+      "titulo": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
+      "url": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+      "fuente": "Xataka",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T09:00:27+00:00",
+      "resumen": "Europa tiene universidades prestigiosas y grandes hallazgos (pasados y presentes) que demuestran el buen hacer de su investigación. Ahora bien, la I+D+i es una cosa y otra muy distinta que esas innovaciones se acaben convirtiendo en empresas punteras. El informe Draghi de 2024 es",
+      "id": "144c8daca8e9f2e9"
+    },
+    {
+      "titulo": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+      "url": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T08:43:03+00:00",
+      "resumen": "Hace más o menos un año, Windows Server añadió la compatibilidad nativa con las operaciones de entrada y salida NVME. Eso es exactamente 14 años después de esta tecnología se lanzara. ¿El resultado? Se redujo el uso de CPU hasta un 47% y mejoró el rendimiento de lectura aleatoria",
+      "id": "545548dbc6474c14"
+    },
+    {
+      "titulo": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+      "url": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-26T07:33:00+00:00",
+      "resumen": "Lo advirtió el CERT-EU y se está confirmando: los ciberataques no van a cesar en Navidad, más bien al contrario. En las últimas horas hemos conocido que Ikea ha sufrido un incidente de seguridad (aquí la novedad es el aviso a clientes en España, la brecha está confirmada desde el",
+      "id": "6fe94347cb0f931c"
+    },
+    {
+      "titulo": "¿Qué es una «seccional» para la educación superior colombiana?: Walter René Cadena Afanador",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTBBSzEyaXViRnBTQXlmb1FzVFF0QnIwOUd4QVdYWDRIV2JVRG9yYTJwV21YRUdjQkZMOHlKUzUtWktBWFJNNkg5YzhFa0U1TzZFTHVCbjZnUS1pZEVlVGp2VXMxaURFdjZvQ1NudGphMnFfUUtVNDNnRkdVZ25kRHM2QnNKdjNsbndlZU1QRFZGaTg4X01KTDRFOE8wUlRBZzljWWRPdjNqN1U3bVJTVG90bzNRYVRvZ1E?oc=5",
+      "fuente": "El Observatorio de la Universidad Colombiana",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T07:01:09+00:00",
+      "resumen": "",
+      "id": "f322f1fb3bdbd9fd"
+    },
+    {
+      "titulo": "Celulares en los colegios: qué cambia en 2027 en Bogotá, Boyacá e Ibagué",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ELUVla0JUTkhIQnNMVFotUllvNnZvbWpCaGc3aGc0bFo4dFhkVXRrVlRDQjNBSUlHUEN1dWlET2p6T3VVZ1F3aHp3Y2phSjFaaTZXVXlxNVVNXy1tQWw5aGxEWEVzTHBQZkpIdy1Ib1cyUG5VbC1j?oc=5",
+      "fuente": "Canal Trece",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T01:38:06+00:00",
+      "resumen": "",
+      "id": "0e5b469f0ddbaea5"
+    },
+    {
+      "titulo": "La Universidad Pedagógica Nacional ampliará su oferta de posgrados con especialización virtual en 2027",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb1U4Z3lfbHpFanhYR0xVVUVKWi1tQUYwUlowb2xwQS1CNlFpbU5xeG5GcWdWT0NOU0d0Y2RVX2VNNndJQTA0cW42OTdOUm1ZR01EbGpVd3k3QWpWTUxZQUFlc2Jrc3VTaGg4YkJSY1BUS1JhVWdYa0JwUG0zdHdzZzZ4eXpoOUVRaEFHRmpONW9zX1RCR2t1djZ3WTRKRjRRdVJlNnZyVjZuNHVMc2JkTjN0S05OZUVtTjBSV1cwdUFtenVyOHlrZWdnMmtteFhUYTM3dEVuSTNRM0QxTXFtStIB-wFBVV95cUxOZmlhNms5UThzbklydlgzaVROMWRGa0s2Vmh1aGl0ZmI0T3Y0Mm9iOEJoU2hwTkZrYWlXQmtNZ0lNdm5QYTZ5MXNwTjZ6bG43c0JPc1IteWcyTG9BZVJBWVpsekpDeVJSNkdxWnVZbHUtRnItZzd0V092Y3ZYeXpQX0VLdzdCb0xBZ2hmTVFIcy1XNmRDQ3VtMXNiR3Uzd1lZam9YU2U0UW9jVmJWak0xcWlpRU9FM3ljbFc3YUJEMzRURXc3d3Z5b0JPWUdnUHVhaEh4MnZuSndvajBKNEs4Mk9WdjMzZTVKd2VYSEV5ZDZQenVjdGNEX0VFcw?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T01:19:00+00:00",
+      "resumen": "",
+      "id": "5d328809af33bab0"
+    },
+    {
+      "titulo": "Banco Caja Social y Colmena Seguros fueron víctimas de ciberataque: esto se sabe sobre los datos de sus clientes",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2FXUVBwU2FGeC1wcmVIRjU0V1FfZWVfV3BxdXFYdkVIaGo1U2I2MXB6Skk5TmhGMy1NQkwtbE5Kcm1OcXY3ZC11Nl9KTjRaSVkwbkxVdVhRY1VUTWlnTDlfamtndXp2OGhlbEd2R2Z2Q2lid2tqUl9Zd1R5LS1xSDEzNlBSd21XSDdMeDY5RDlTdXV3anNxTElBZmVHX0ZWUlhDZ1M4d3JvOGJ4UnA4SlhVdk5EaldFWm5FZzdTamhoWF82T3JSWjg5Tl9ZeHhhT0pGUkg1d2xzaF9pajNPcmc4TkNkb1pEV0loMdIB8gFBVV95cUxNZzQ3UFJ0enh1c2NhU3ViMGl2c2NRN2F0U0xFMVcyMmttcXBoeHQ1WnU3WTJULWdYcFZ5Q2xoaFlFRkFwdUNTYjEyU1ZacUFHYUxsaEtqX3NNVlZETG5FQ2hSR3hlbk1UYy1HME5qLUV6cFhnYU91TWhjM0VCa3lzQ2txVjdiUENUaXpkTFZYTGwzaVByNmZnWEtJNXhtbGdoTC05Z0t2bkQxWmhJVDRSQzBWNVZaWGl2UzZOcDBmcFhKSDNOeEdkdHIteWg5Z3o1TV92WG83UFRSVUJsSi1yT1ZSSjY0MkV5N2dKWjMyenBGdw?oc=5",
+      "fuente": "El País",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-26T01:06:50+00:00",
+      "resumen": "",
+      "id": "2c9358efad738963"
+    },
+    {
+      "titulo": "Ejército Nacional le pagará a bachilleres que estudien para ser suboficiales: recibirán matrícula cero y bonificación cada mes",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRGZBMDYtWUtadXBYZHB4ZWhQVjVuU09jQmVwYTlIZmgzMThsVzRrcWFUc3prenlQMXJVWHZSWlNhUTU2TjE2R0M5Rk9fa3pDakxCY3dZQndkcjVGTjRhUWpROXlDY1RpWVZXQnNqeGplRi10TlFLemN4Y0NsTnd4V1EyOXpqTjdXRGhDV2k5eHRkVVV5QU9WWkROdjlyVW02UnZWU2NxMFZrbmU1WjQwTFlXNWZNVnJOUXRFQ1BybHphc1B0OW9EMEEwMld6LTB6WktfTno2QUhvTTBYRHRXVmNuX0NBRUdDZnRESXBERllyQ3Q1ZzJSWFdEZm1ucERwOFZLODFB?oc=5",
+      "fuente": "RED+ Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-26T00:05:56+00:00",
+      "resumen": "",
+      "id": "c720d007e98551cf"
+    },
+    {
       "titulo": "Cuando los algoritmos meten mano en la educación",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDlINFdGOUdqcnA4aDZ6TnlvMWdZZVJyYURXZFVNOFFaOFd6Ri1IeGYyRWlGSWUyOVgxU2xzOVhQWXFKMzF3dlFHMG5oeWtRUDYxNmlacEVHVy05cm9vVHVwUDdwYU12Uk5mRWJIRXlRYk1kYmc2c2FFQTF5cVZucmc4U1hCXy1DSnk40gGfAUFVX3lxTE52ZG54N3ZaRnRHWjE0UzJldmhJS3RReG9CSko3bXJXTy1NT085cmJXUW5vNHJWeFlXQ3pCbDBva1Q3bnh1ZXdrQ1g5NmU0RUJKbzVpdDFwVU1zb0JsQzAxLUxiOTM0VlJVMG1KOFByLVJYeG5zRWtBVkdXeUs2RmJydGRYbW16d3hvSE53NHFTa2p6Vjl0N2RwbWdwZFZpNA?oc=5",
       "fuente": "Caracol Radio",
@@ -54,15 +216,6 @@
       "fecha": "2026-12-25T20:37:11+00:00",
       "resumen": "",
       "id": "0f83112e27334788"
-    },
-    {
-      "titulo": "Cómo está Colombia en materia de robots",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uejBfZlF3NjZGT2RBYzRLOVhRR3E1MUdpTFZDWE5jeHI1c1ctdjk2RFhPMFQ4a0c4T2NJWVZOdWNDR1BwOThralNvVUR1YlVyQkZmSjM0Y0JadnB0emRMZVEyZlk3ZFgtcEQ1UlFtSUZmYnk2YjZCU1VZZ2pybkHSAZMBQVVfeXFMTjZfbTBQMVlPWXNSS2FqM09UdXlJbS0wVmhIWVYyZkhTaGN1UlRJN3dQZVZScF9RR2JiRm0xUTQwaFhtLVFuWlEwTUFocEZaLWJmTHhCUnhZNjNzLU5TX0YwQklBX21xbTUyMVJ0TUh4UUdKNlhyUmlJN2pWSkNFZUJ3S2tFeUtNOGFvQm1RbXFoSVg0?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T20:37:07+00:00",
-      "resumen": "",
-      "id": "fb4d7591aa7e0d30"
     },
     {
       "titulo": "Banco Caja Social y Colmena Seguros sufrieron un incidente de ciberseguridad: accedieron a algunas bases que contenían datos de clientes",
@@ -83,42 +236,6 @@
       "id": "a29a1e06b5d67064"
     },
     {
-      "titulo": "¡Personalice su celular con IA y sin saber programar!",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGhfRV91UTFwVlhkOUFHMkhMOC1qeG9ydFpmYm5RazFaeHFaRDBtWVc4TXJkRXkwblJuU2NDcGZXY2VvZTBYdTdHRzdsaElVczUteExvNWI4QmVhSU83TU1reWVsLU42ZHY3UWNHc2U2VndSTFRRWlVlNEx4UnVmbjhqOHVhRWwtc09qRmx0UkVjTUlRN0pJZ2xlR2RncHdZemZtU0tjWHZwV1k?oc=5",
-      "fuente": "Colombia.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T18:38:23+00:00",
-      "resumen": "",
-      "id": "0df92f5b07c0da43"
-    },
-    {
-      "titulo": "¡Microsoft pide ponerle freno a la inteligencia artificial!",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1AxUE1fOUptdk1UbDlKUVZsTUZuT3BsVjhGRkJhYVJyeXRMbTE0bmJqU29LbThXdGNvNlM0YkZ3UVRVVWRINW1HQV9VLVJjTmt4TlBwdWFISFpwNmtTZ1NkY1k3ZThWVjM2SUtRY19mV3VwdUEzVzV2REJZNHR4WEdITFlxdFkxMVRYQUtOOXh3WmtxNzRkNGlRNHEwelBSZGdz?oc=5",
-      "fuente": "Colombia.com",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T17:54:02+00:00",
-      "resumen": "",
-      "id": "6927a2515a7e9188"
-    },
-    {
-      "titulo": "Uno de cada diez estudiantes abandona cada año la educación superior: Mineducación lanza una estrategia para que las universidades retengan a sus alumnos",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVdlcW5mYnc4blVYOEo1LS15LThSWmcxZ2J5d19mV3loOWIxc1dWbzcxT1FRQjVLN0hYVEp1WUNKd1dETV93NHlaU3I4ZUNkVFJKU09PZ3pHMmE0UzdtZG9MbENBUnVGNHVOR19yT3pDNWtYYzdHVVRnblVOSjZENkpWX0RMOG5zZlJnaWx2cV9MRVlid1NwOXFpWHQ4OVRkd1VIN2QyMXNYTG05SE1uT1RrR1RGQQ?oc=5",
-      "fuente": "IFM Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-25T17:25:00+00:00",
-      "resumen": "",
-      "id": "79b191d2ed8e1d06"
-    },
-    {
-      "titulo": "Medellín llega a 745 startups y apunta al top 100 global",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZWQ4ZWoya2xkUjFoY0FXYlNpa1V3RWx2UnltajFhRTgzY2ZldnEwY21YTDYzT01CQTBsV2lNd1hLQTg0NExwb2NNbF9Cbkw3OHZ6RVJSelYyWDVKMnBhWkhsN2FYenRmUS1zRkJWNWlQZ3dZeW1EemE5SGtZYjFzMnlMRUNrOWxOOW9fQ1ZNMFQ?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T17:06:32+00:00",
-      "resumen": "",
-      "id": "412534f967d885ac"
-    },
-    {
       "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
       "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
       "fuente": "Xataka",
@@ -126,15 +243,6 @@
       "fecha": "2026-12-25T14:00:27+00:00",
       "resumen": "Acompañadme en esta triste historia. En marzo de 2021, un ransomware tumbó el SEPE . La Agencia Española de Protección de Datos investigó el caso y concluyó que el organismo \"no disponía de las medidas de seguridad razonables\" y que, además, había avisado tarde. El castigo fue un",
       "id": "4a37e988a07c88ae"
-    },
-    {
-      "titulo": "¿La inteligencia artificial desplaza a Google en Colombia? El 74,6% de las búsquedas de compra ya se realizan mediante IA",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOWdNVFpHc2hFd29xdzFPUnVGNjQxMk5ZSDVRVVJnUnFIY3gxZlVjTDNiRUdUZnkxdVl2MFpGanN3ZFR0bVJvaDIyTmtYbkJXb0xPanFMT0w4Q0Nvek45OVJ3NUxvVHFTTUtLX25ZdGpzdmRWWFpaa3VReDhmTHFub01xcU5GekRBc096YVdIQWg0WXN1OEtQNW1SamRoVmZPUVVUVVpJWkVuUWVxcjE0bGZYbDc1eEVKVENxdDgtU3pxeVJVRVJjdUFqUlc2Z1FkNHVPT2sybWwzSDhvS245LTdGbmxLNG9iTnZNb25wMDI3aVJmRmc?oc=5",
-      "fuente": "IFM Noticias",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T13:31:00+00:00",
-      "resumen": "",
-      "id": "cc5d7f81cf968762"
     },
     {
       "titulo": "La Fiscalía firmó un contrato de $329.080 millones con plata de los contribuyentes para su red y ciberseguridad: 876 sedes",
@@ -146,69 +254,6 @@
       "id": "cdb2db2ba7351f9d"
     },
     {
-      "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
-      "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T13:00:31+00:00",
-      "resumen": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei , CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’, llamó a ralentizar el desarrollo de nuevos modelos ante el ri",
-      "id": "9b5ea4ba3fe5d991"
-    },
-    {
-      "titulo": "Discord y Xbox están rehaciendo sus apps con el mismo lenguaje. En plena crisis de RAM, es una noticia fabulosa",
-      "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T12:30:25+00:00",
-      "resumen": "La app de Xbox para PC tarda, según Xbox, 10,7 segundos en llegar a la pantalla de inicio en una ROG Ally X20 . Con el rediseño de noviembre, la espera baja a 4,6 segundos y, con la versión que acaban de reescribir en Rust, a 1,7. Esta nueva versión llega apenas unos días después",
-      "id": "f3d31d15977384e5"
-    },
-    {
-      "titulo": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
-      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-25T10:00:27+00:00",
-      "resumen": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la programación, lo son las matemáticas, que son disciplinas acotadas por reglas fijas. ¿Pero el derecho? En realidad, el ámbito jur",
-      "id": "aea996dd62a4e026"
-    },
-    {
-      "titulo": "Lista de útiles escolares 2027: qué no pueden exigir los colegios y dónde denunciar",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10WXYtQlFucTd5NFd2VEZkbGg5aU5WbEZBZUJGYW5RVjNISm9JNlAzNURFNzJZZHhkbkFoSkxMbmFPOGN5LWd6N2kxUzEtRTEyXzRnc2dnSTlaOFlVWEtkVUVqcjhwV1Mzdnktc2Rn?oc=5",
-      "fuente": "Canal Trece",
-      "categoria": "Educación",
-      "fecha": "2026-12-25T07:10:41+00:00",
-      "resumen": "",
-      "id": "fc139d09ae0c0a35"
-    },
-    {
-      "titulo": "Alcalde Char rinde cuentas en Barranquilla: 129.533 estudiantes con alimentación escolar, 5.649 viviendas mejoradas y 60 buses nuevos en Transmetro",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNR3N0VU1NSUZ4ekc2QkJyTHhZR0xtWkVaZDlkMEtiMldQYlNQQnBBdnBLOV9UM2NkRFQxbzR2Nkwya01wMzhNaDlHWERvRFZ6dDBkdHNXTzExUVJteFF4UUNyWGhsZm9tWTduaHlFYl9xS3BCRXQyTHJuUUJEc0VVbml2UktScUxtN056VnZmOWVKWEx2Wm85b3V4amp5R1J6b05FS08wUURQd0ZabU82eXFVdGR3bXM0RXE0a21SOTRjanlsbnh3aEU1eVctYzZWXzFiSUJ6ZERiZGE1dVlqaU92VHQyTnVKeDlwTjhNbjVCQ0VGdVhoTk9tcS1taXVZaEg4OUhnb3A2cXVyOTBxRk54UDd1WlctMWh0ZFNEeFUtelN2SGhr0gGsAkFVX3lxTE9LMldDb0FyR1p6c2p1ZFpvcXV5NjRtRm5aTk05NzJSRjgyaE9sdTlpWm9mZHJndm1pVTN0bXNCUDJPRHllUGFySjRIem1MSHVpRC04UjNFcHFKOVdlV1MyVXZQbE1LMGRxYkFfMVJ2UHQ2Z3dIcGptWTZ0c2xha28tN1J0cnQwcERVZ3Bra0MxSXdvU0Jfa09zQlJSd2Vrd1NzeTBnY1M2c3BkYXJnM25VRHFac094Mi1KdEdTLXBiRTViVmYwRjNmeEtGMXdEa3M2NEtYZTVOZnBTelJVU3R1dnBrN0VSS09iR0R2Y3NpUldfNXp0QkhON1I0RUtNZWt2dmFOUWFueGNtcWpqTkVrMzE1bk5VTTk2UVcxTDhfQWZXT2FFNnVEbEhUdQ?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-24T22:51:39+00:00",
-      "resumen": "",
-      "id": "5bf50c5d1f5361fa"
-    },
-    {
-      "titulo": "Doctorado virtual en Colombia: CORPOCILE abre nuevas oportunidades para los docentes",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDNhQ1Zlc3pYbWRSbFdjdnVfZzJBS2I1a1BIb1hBYWFKemoyendVOVE5V1ZWS1I2dUsxUEJQdGFVcjR2a25lWDlvSWV4dXZqNU5aN2RMektSM25mZTFydlB1S3VXYlRPNDNaZGlNb3A0YXF2NnRJNGUyeU9FNFdnbnNfd01FUTlFVFBuRmV6NUlfQ0k5R3BxbWE5YjNack9HSl9RbnE5cGZZdDFDWXc?oc=5",
-      "fuente": "Revista C-Level",
-      "categoria": "Educación",
-      "fecha": "2026-12-24T20:22:19+00:00",
-      "resumen": "",
-      "id": "66c8dbc2a94702b7"
-    },
-    {
-      "titulo": "Colombia despide a David Manzur: museos, universidades y artistas destacan el legado del pintor",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkVvNHJfdDREOHJlVHNOdkpYOUMzazlQTUJmMHk2TjYySWV3bURIS2JTLUh6aks0ajlka25wcE9sendzX3pOOGZBNjlRbE9QSFRjRnpwekZlYXVWS0hNSldXYjF4dzhaZHR5cEE5RFh3aXBoVlZLbWRKNWU1NW5jNFlPc3dXM0hBanBPTEpRN04xTHEtYWU3dExNaEFLTkhndTR3QktXems2cUw4c3A4SjY2T19jd3Z0Qjd0UndOZGY1R0prUXNMUFc3WTZWQQ?oc=5",
-      "fuente": "Agencia de Medios Hoy Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-24T19:31:45+00:00",
-      "resumen": "",
-      "id": "bb6ee3b6895c6975"
-    },
-    {
       "titulo": "Abren curso gratis de ciencia de datos para 10.000 colombianos: cómo inscribirse",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTRIR3pWbC1lbU1ST0tSbmVCWlI5clFwa0NiaHFOQWh1ekVmOHZDSllXZnQ2VGpEbU00LTFETnRDSWlza1BSbjFacEswdno5bG10Q0RPQnJoTkt0UkV3VUcxYjFwLW9qTDc1VFBZVndfQ0tWUC1YMEJ2dG5GTGVHb1pncHVQMlloVmtCd2g0eVhRWmdYM2l1Wm9CWE9IQWFNNFQ1bXkxWE5SUXJQbkxoRG1sU3FIS2M?oc=5",
       "fuente": "ENTER.CO",
@@ -216,51 +261,6 @@
       "fecha": "2026-12-24T18:59:10+00:00",
       "resumen": "",
       "id": "5b4fcc020141ec3d"
-    },
-    {
-      "titulo": "Las universidades plantean el desafío ético de regular la IA y su impacto en la empleabilidad",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ1JWWHJTNTFNN3VyMVcyZ3YxYnFSSlVyaDNOQTFUNWFXMFUxc0x0aEg1ajFqRms4aHp2U2VJbUI3Mm5QVjhTb0huUTJ4dDdTVG53UU1KVGFoUnRld2hVQThJdE9CVTNYQ0o5TWNwbTZuaGx4UzVpSF9HQ0UteXZZVmRxRUk5QkJnSGtTUGFpb0tiaTlybGpqX1NuSTRQaTlTMWwwS2xXdnZ2OHJkaGJtSUNvdHNWR2J6UDFV?oc=5",
-      "fuente": "Revista SUMMA",
-      "categoria": "Educación",
-      "fecha": "2026-12-24T18:01:32+00:00",
-      "resumen": "",
-      "id": "ce7deee143b1b63a"
-    },
-    {
-      "titulo": "El ICETEX ofrece 150 becas del 50 % para maestrías virtuales en la Universidad Nebrija de España",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzU2NW1ieFI2cE0tSE16N3d1RmoxYkE3dEM4VGRIQnRZRmhLbkRsbXNwN09UOHd4c2dyakJlRVRyZUFiaWszbVdWQkRlTm1tMmJySmpuakozVUVITk5RdGRydUNXOGhFQmp3QUJFSHpxT09iRDNTV1AwMGNyR0pWYkJaWjlmZU9BSlVVdWltakxOUE1qNkxVNGljb2VFdkd5OXhSanhYTy1SMGM?oc=5",
-      "fuente": "ICETEX",
-      "categoria": "Educación",
-      "fecha": "2026-12-24T16:21:55+00:00",
-      "resumen": "",
-      "id": "220751e5c9250299"
-    },
-    {
-      "titulo": "Mineducación lanzó estrategia para frenar la deserción universitaria: una de cada tres personas abandona los programas técnicos y tecnológicos",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDBPRXZZamEwd2U1ZFRSUDQ1ZktVYzZ0ZXdhdS0yZGE4amNnMFFlM25GWDlRQjRLV3RxUkhYdnhQRjFqVzNhMkJTODIwWWpEbnNWdWJuMF9hMUNJeGp1TExhS2lQcHlsNTk3VWNmV01oX0NDS3hVcnhEU01KdjREdGtLMmNZOW8xSTNCNVdRRDVLUU9nejh6dHR1djJPcXFnWU5kck15dzk5N2VldjVncUgwblB0UQ?oc=5",
-      "fuente": "IFM Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-24T15:04:08+00:00",
-      "resumen": "",
-      "id": "0cfdc47b3df5fb68"
-    },
-    {
-      "titulo": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
-      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-24T12:00:26+00:00",
-      "resumen": "Jensen Huang lleva más de tres décadas al frente de Nvidia. Durante todo ese tiempo, el directivo ha evitado hablar de quién ocuparía su puesto si algún día debía soltar el timón de la compañía que fundó. Su argumento: asignar a un sucesor le parecía contraproducente. Ahora ha ca",
-      "id": "fdff343d64a3b6cc"
-    },
-    {
-      "titulo": "La opción de Amazon para enfriar dos centros de datos de Zaragoza en verano: echar mano de agua del Canal Imperial",
-      "url": "https://www.xataka.com/magnet/plan-amazon-para-enfriar-dos-centros-datos-zaragoza-verano-echar-mano-agua-canal-imperial",
-      "fuente": "Xataka",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-24T10:00:00+00:00",
-      "resumen": "Los centros de datos de Amazon en Aragón son noticia. Y no por su generación de empleo, capacidad o impacto económico. La clave está en su uso de los recursos hídricos . Para ser más precisos, cuánta agua consumirá y (sobre todo) cuándo la consumirá. Con los embalses arrancando d",
-      "id": "65f5671204870b1d"
     }
   ]
 }
