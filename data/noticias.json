@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T16:19:24-05:00",
+  "actualizado": "2026-12-28T20:41:25-05:00",
   "ventana_horas": 48,
   "total": 24,
   "categorias": [
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 46
+      "items": 48
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,88 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 52
+      "items": 54
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 4
+      "items": 5
     }
   ],
   "noticias": [
+    {
+      "titulo": "¿Quién responde si la IA falla? El gran desafío de ciberseguridad para las empresas en Colombia en 2027",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zUG85OGh1aWZkMjd4aGpqUlJnYUZqbWpfM3p2U1J0Yk1uaWx5ZG0tRU1MUmlCZW9BTW8zakY2NklOaXprendMZEVac2dXTU1vTjVISmZkS3paaWE3dENaQ21IWFUzS2JHdE5feENsOA?oc=5",
+      "fuente": "portalgeek.co",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-29T01:33:59+00:00",
+      "resumen": "",
+      "id": "4eef825211e3627f"
+    },
+    {
+      "titulo": "Celulares en los colegios de Colombia: Gobierno estudia una regulación y escucha a expertos antes de tomar una decisión",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWXZMejJ4RFphR0dJMnhRS1did2NtVENabkd3S3p1bkhVQnlMNnYtNmdub193bDJCRG1kT205U3Jud1RYd2pBWEhFdXl6b1AyZGdwMmxVWGVnUXdPYUFtaWttT1FMVGxZR2FXdi1vU0ZkV2FNVEdwRU1kZjF0YnBwWEtOQWxCR1BfcVJxOEUzdFZNRktocjY4cGNBd09mYllXbnBPOWQzZXBIc0ZhQ3FiYl9XRk93UF9TQnJWc200OVI1UFN0MWNHQ0tMNmIyQm9GdUFvbmY4ZjBQS1lpQzZEYnZkWmtVcWpNTHZvU3B6d3lyTTZBWkHSAZACQVVfeXFMTnd6dnJBYUkzQ1pFdXFzcTdMd1p0ZFhTZFlWSXBTZlJDZE50LW5meG1tM0xWOG1iZkE5WlExemwzejVBN3RabVdOaXlzVDhUeXRYNWpsT1N3cGVJYkZPNy0waXJNNFRQdFRKbFVYRjM0WUt5QXhSYlJ0ZmF5T0djZVBYR1pBTzdOcjM2LUFWa1p2dUVxOHpwaVVYVnlIZjl4YWxSQV9NMEV5anZVdDRxU09aLTRJZmtvTFFvYzYwUlNYLWhHaWJRN1pReGYwQkNUNy1uOVE1RkJzSng1amtHSW93MDNFRHRIOGoySlNad2Z1QTVSYmdHa2xzZjF3dl9CbGdwcjFIQnJSNG9GTnQzUm0?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-12-28T23:57:00+00:00",
+      "resumen": "",
+      "id": "9eaf69f4e9a3808a"
+    },
+    {
+      "titulo": "Estos fueron los 10 líderes de la inteligencia artificial en Colombia en 2026",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0JPZXlQb21odlhJbXUzYjJvNllid0pHYWx6cEhMc1hkX0NLV3NYUjA0MmJEN2Uxa2dXYUVMMGRoU2R3cWtOWDN2d29fc0lMZVBOQlIxRk8yUnVfcHFaMnhiR1VoaWtRTi1tUkJwZlZVQjVvLW90SGYwT05mYzBLM2xnVXdPdDJrTU9SREU2NXV0ZXY1bkNJa2pPQlpJNVhNX01QVnlIUVpneHdvRDNzdmFySdIBwAFBVV95cUxOQmZyWXdFSkw4dWFkSUlvQ1pacm9sVS1EUFJhQVlrY1VVa1YybmI1VWRjYi1XQUJSUWxCa0E4WVpqUVN3TUlCeklIWDFxYzlLQmMzMXR1dUlQRHRENWdKQVdiaTVjbEZQbVJzajRuYVFfSFZhUnRZWXc0WTZNNlZSVXN3bVRxVFZyWmpUSUVPZlBnRnJZZkRJNjV2YXZLV3pmSU1VWVEzWkh6LVBQbVdxckFfN1dVMDdOem90dUJvbnU?oc=5",
+      "fuente": "Blu Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-28T23:56:56+00:00",
+      "resumen": "",
+      "id": "9cf316238a38e81f"
+    },
+    {
+      "titulo": "El perro robot que mostró el poder de 5G en Bogotá",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQm44eE9ocnlaei1IZktNTk51OUJ4YkJOb1VfWVZJTDV0SUU0cVpwMThHOXZiTFQtc0tjUlJfYWhTdmNoQ3F0OFNqYldDQ2NsWVJreWdfd3NORDlMYnJXMFNIUnE1dkhoUjhXZnRRQWQtaGtsSE8ySW5DeDRfV1BtVDVlSDFLd3V5akdYeDNR0gGiAUFVX3lxTE1wRkhGb0lqYXpVbTVmSE9kVWJDaUlVSllOeTZGMlBOdENkelhXVXNRM0JYNnExRGpBZ3IydjdKSUxyMmFVemZpZEJqVy0zWTZJZ1hWMDUxZUU0OFdiYmJuVmplcFR6MjBIT2lSd0d5UnRQZ3dGcGxDQ21XX21QSTl4TDIyUzlhN05BZEZzNEhLRUh0elZhdUMtUzdlTXJiYlVfQQ?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-28T23:14:17+00:00",
+      "resumen": "",
+      "id": "cf6748558d822b6e"
+    },
+    {
+      "titulo": "Cursos para estudiar en India: ICETEX anuncia becas del 100% para profesionales colombianos",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3Y3a3VURURVSDhPMUVjcXl3QVZVR0FlRHo5LWV5WE9pWElhMDk4d0hrNjBzVFgyQnhzMFQ0N1hiQ082RXg3UGVLRWxOaW9FOXZ5RThpX3hWMFVfTDM4cVkxbmxma0JuR0gteVZhQVh0QW1VWmZubkMxdENkalVFX1FhanZISjhjaWNpUkpWZ09xTFpYQUtQcW03VFpVNFJ6cC1LYVV1UG9DTjRyTzduX0F5T2VMeHlaTE5SOEJPX0ZWd9IB1gFBVV95cUxORllkV0RrQ2xydGE5Smd2UmR4WVJIX2ZYcExLbl9FZENuaTR6T1luYnotUGxYMGZpSFEtTEtQQlVMbEVXQkY3MTdqY2ZGX0lrcXFJRHpaTFZPNzJUUFJLMlNVSGlESUh3WC00a0taVWxvZXlmdUthWW5naGxodmNLYWZ6RUtMRlZrUlJ6emlPRWUzbzhRbGczZkVHQzFIQ19HOXlJM0UtcVBUMHlLTExQaG1hZF9OeFQtWjV3am1MVFZGU0VxRWJxWUpNak53bkJaMkpyQ2JB?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Educación",
+      "fecha": "2026-12-28T23:03:41+00:00",
+      "resumen": "",
+      "id": "b3f17a83d5ae6106"
+    },
+    {
+      "titulo": "Cerca de 20.000 personas hicieron acuerdos de pago con el ICETEX",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEpfenVNTXBwWWlfeWhoTk90cEpVcHlmVUlmUDlONWR2dWkwQWtaalg2blc3dVo1bWdLa2I2TVoyWk90UGlMV19ySlM1MVVqaFNpQURiOXltNm54Vi1lVkpobm15a1VKZGd2cmJMeFdlNkVjRzBBam5xNERNbkh5RlV2R3ZkTDdwNWZjSEVDdzk5TFo4WWdydVVTLUdjZWlpbWgteVFkaWdYTjdaSW1B?oc=5",
+      "fuente": "areacucuta.com",
+      "categoria": "Educación",
+      "fecha": "2026-12-28T21:39:14+00:00",
+      "resumen": "",
+      "id": "2040b1a8adacf1f7"
+    },
+    {
+      "titulo": "5 tareas para gobernar los agentes de IA en Colombia en 2027",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZkVLQVo3NUtpWVlDOE9MTy1BXzZ5WVY1TWVJVVprYTA1Uzg0ZE1lelVLV3diZVliTDg3UXktbFVKNGJ2R00wbWxBaUtqenJhQ2lVZEFxeGZVaDRIZlJsUWdEakpQODlXWjAxME5PeEtuUk1OeXNPUkxOSQ?oc=5",
+      "fuente": "Impacto TIC",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-28T21:38:54+00:00",
+      "resumen": "",
+      "id": "26d09b500f0e135c"
+    },
+    {
+      "titulo": "¿Cuáles son los congresistas que más se destacan en el ranking de inteligencia artificial 2026?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3ZLTmdhMVcxRjNQbEFTZGJ4YV9DejR3eE4yQjlJU1lhRS1QSzhDY1dNZDA1aEVWMXNQU2pLelJiNkJWOER1Ykw4cmRIM2FNQzBERDFLVEkzUEwyTHNGQUpmalpGSXdYaHpNZ3htQVhsaG9rSVpCMVNLb3N3OVZjM3BJeHZTZEsyMTRXdlFjVkY4TmdPd1Vz0gGXAUFVX3lxTE8yOGJ2T2lLRm1IU0FxcUx2WG1GdzZLYjl2OGpBa09majFTMENMWTNCbkVNMmJETEE4WGRKTFRKYkRwaGdpMTdqSlo3amhBN0NySHB5eVVZNUtjUFJMMWFqYU1pMkw1VDM3Zi0tYjVkYnV2SnYxUm1CbXROVEVnMHl6N29Zd2w5NnBidGpLQlpxRUVaWlNERE0?oc=5",
+      "fuente": "La FM",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-28T21:34:49+00:00",
+      "resumen": "",
+      "id": "b679a26444ff25a4"
+    },
     {
       "titulo": "La ciberseguridad y la inteligencia artificial lideran las prioridades de las empresas.",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkZYb3dvM2VKRWlQUUhpSHJ4R0Q0azVyRmZlQm5EbV9CakVkUVhBallJWHk1dGs5V3lZR2VmU283THBJUm9nQjlDNGpUS09UaGJTekpFY0Q3eGRJWEstRXlJQnhULW90YmhSVlRDakE0Mk9TSXdwSDhCZ0dONWJYWHhEZnM5ZFRaeEhFaF8xR1dNMU5nN1JjX2RhTEFWWFFuZ0xVc3NFWHIyOGtoRlFiSFRQZlBIMW1Semt3?oc=5",
@@ -78,7 +150,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0VyOG9zSGlDaksxWVQ0QWJERHZOd0tPZUEtZVRTODFjLTBMaXZ4ekoxV2hYNTZmUG9qU2I1Rm9xaTU3SzdWR19sNmVkaW9RMlJtcFc3LVYtX0w0d3NwSDJTWEJwM3lSX3VTVkdRUWlEcGthNlhKQnRhb195T3hYcmpCS1lDVDN4VDVyZXZFcWZ1THdJbXFFZFZyVTF4OXg0dGEwU1pOMVRMRDBENUxfV28ydGRNNF9GUDlvQXRmN0M?oc=5",
       "fuente": "enter.co",
       "categoria": "Tecnología",
-      "fecha": "2026-12-28T19:12:59+00:00",
+      "fecha": "2026-12-28T19:14:16+00:00",
       "resumen": "",
       "id": "58352deaf8d1234b"
     },
@@ -137,42 +209,6 @@
       "id": "88c334daa02e454a"
     },
     {
-      "titulo": "GuardianKids, una inteligencia artificial para proteger a los niños",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOHlzQTlWRFU0SlVrYmc2OWVmcHZ4RDhydjVoZHNjNEVjVG9YWlYzaFdrLVV5dmlNNXdyRDZLQ0N6X3J2clpEMHdOVGgzVzdxWFZMR2ZhQUxDTnZqV0ZZNzF2MUpoQmEyeHdlUzVwMzQtb2FIcE9XTUhWS2JCVUJjU1FxRFhla2JVTFBMY0JGSXhVVzVjMnRNa1dwWmE3LUNCeTU40gG3AUFVX3lxTE5oak1ZWE5BWl94a3FpekdMVmJWSnVITzdFUEtGUzVkWndORkxLbENFeDhSNW15emtGeE15MVhuZEZOY25lMXhZNzduTWRsMktiU3cza3NNN0xhTWNDLW1Bc2NVeHNjOEJxbDV3dDlvVDYtMUY1Y201Q2V5b2ZVRTB1ZmJ0Qm1QRVRtdFUyRGhPUElKdnlUaXJqcHhqaVhHYldWbnRRbmVRS0M5LXRVZl9oM2NlU2VpTQ?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:38:35+00:00",
-      "resumen": "",
-      "id": "9d21bd78ee5e35c6"
-    },
-    {
-      "titulo": "Cuando la Inteligencia Artificial se mete a la política",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONG4zQ0VzLUFXMzJzZ0szM3hTMUd4LVhFN0ozdnl1aVAwMUJIakZHelpqVUZ6elZzOC1PYl9BYW4wSjk4RDU1andiOTFzWVNwM25nRjd5M0lMeUwtZllrbFliRXl2M01zWTJQdmltWlhmZW1Ta0swV2Y0WU5fQ0dpc0FiR0YyZlBpVjRjTk9iNjdONFlj0gGoAUFVX3lxTE5TV1Jnb3QtZk9lWWJDT2dzbnpWWjNEekNYdkxnQ2lsejJRcWVvZm5LV3ZfSTVQMkZvSTJkaWFicG44Z3JPbGtEand6S3hpdWhBZnZ3WFpFYXBsWjYzR3dzNmlHVXUzT0pQbzhKZ0hQcEN6eHhqbW1hdmgtamtUOTBDd2k5WDJyb19RcUVsR2VNMEY1UXRvUHpLQVA2ckQwTlloM1ZnZnhnYQ?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:38:31+00:00",
-      "resumen": "",
-      "id": "fb3defe64887acfe"
-    },
-    {
-      "titulo": "INgenio, el concurso de robótica de la CUN",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT2VmWncyUGF3N0VtQk4zaG5xZ3RSVUhhMXN5Q2lnd3FucWNST0lCNng2UVF6clRNVF9XNXVqLXRDWTRtNXFaNll5U2dRb21QZk5Sa3VOMVdzbHRqRFlfOUhpcDdnVHhRNVpIcUNrWXJWX3JXazR0eWhIYUtuZjNFUHVCUkl2S0hHYTF2dEtjYUd6RFcxa3fSAZYBQVVfeXFMTU9lZlp3MlBhdzdFbUJOM2hucWd0UlVIYTFzeUNpZ3dxbnFjUk9JQjZ4NlFRenJUTVRfVzV1ai10Q1k0bTVxWjZZeVNnUW9tUGZOUmt1TjFXc2x0akRZXzlIaXA3Z1R4UTVaSHFDa1lyVl9yV2s0dHloSGFLbmYzRVB1QlJJdktIR2ExdnRLY2FHekRXMWt3?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:37:47+00:00",
-      "resumen": "",
-      "id": "0123a85f84420460"
-    },
-    {
-      "titulo": "Huellas de desaparición: Inteligencia Artificial para la memoria del conflicto",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOemQ5akVHMGR3TWNBeWtMOFkzVVFtYlRsd3hKeEowWmhJVXVfRmxtOXVwSTlUSXA1SkZIVHotZlpNNlJjOS1jNEJDNl95b2RtMU5kNzRkaDYxVElFVWpXaWN4WWVLWnZCcy1Mem9iRkEzM1N6anhVeXJ6QXhRdWp0d2wwV3pzZk9lZUhIckUtR3U0Vld4bGFjQ2xya3lIQzVSZXRJeHIzVS00a0JPQVgtZDRMSjg3VFZmbDA2TGtoM3diVGZ3NGfSAcYBQVVfeXFMTnpkOWpFRzBkd01jQXlrTDhZM1VRbWJUbHd4SnhKMFpoSVV1X0ZsbTl1cEk5VElwNUpGSFR6LWZaTTZSYzktYzRCQzZfeW9kbTFOZDc0ZGg2MVRJRVVqV2ljeFllS1p2QnMtTHpvYkZBMzNTemp4VXlyekF4UXVqdHdsMFd6c2ZPZWVISHJFLUd1NFZXeGxhY0Nscmt5SEM1UmV0SXhyM1UtNGtCT0FYLWQ0TEo4N1RWZmwwNkxraDN3YlRmdzRn?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:37:46+00:00",
-      "resumen": "",
-      "id": "296dea964c943533"
-    },
-    {
       "titulo": "El perfil del programador colombiano",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pc1ZxU3BJU2RmeXJpV3JSWDU1OE91a3RqanRyN3FIVkUxY2FhdXZtZ1Bma3JwanZqdXRTV05FWnVFUXVfWGdQWkJSeVVtOVdhd21XT0VNNXpnaE95WFBqU19SbEVfVFItZGloaEp2d0ZEX1pENXMwUFd2SdIBjwFBVV95cUxObmZoMk5sTnJLRWUtT19aM2xDbFpJQkEwcll6NGxObVgtMXpLRV84WnpXdjFjbHBuN3hLS2NIZzVleGd2XzU1ZDJhS0Z0TTNzb0JmTFJhMXFSMy1RNEMyQ2F0b3otQzlWSl9ybmlrZzZyd0tmcmRIU0RQTXRRM2dONlhOWUYtS1paODZ6NUJNZw?oc=5",
       "fuente": "Caracol Radio",
@@ -218,33 +254,6 @@
       "id": "bf4cbcf390bab48b"
     },
     {
-      "titulo": "Estudiantes en Bogotá podrían quedarse sin clases en 2027: Advierten a padres por trámite que deberán cumplir en estas fechas",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOYmVLZjZHNUFiTXpYSlJ0TzdEM3hDVkxHRFFRMUg2U3U3WFJXR18wZS1mNDVYcmYwRjFFclZYUURnRXNDOFNfZ1hIbjgtaUpYRlhOcTZTNlVUTFc0MWszQXJlTFJXWVZzRjBNY05zV2pZVThGTEhUWHVVdk1WRU9tNVd5YUVnVGpZem1aMXA1aF8xbU9QR1BMQllSNGpCTE5BSVJETlJlUEpnYldrcGNOUVhzSzZ0WHBaRkR0elRWSjhqbThZcUpHeWZISFZXV3FaUEk5YWRoOVAzcVlzbEhwdjdhNmVxanlrVHpmcWNNa1h2aVhhc3Q0QU9TcWVWX0kyOXM5Ug?oc=5",
-      "fuente": "RED+ Noticias",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T17:35:12+00:00",
-      "resumen": "",
-      "id": "c6a96bfd76fdfc04"
-    },
-    {
-      "titulo": "De residuo a innovación culinaria: así le apuestan nuestros estudiantes a la gastronomía sostenible en el Día Mundial de la Alimentación",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMXlMbVU2WV9LVzk1WnhocFQzOF9USWEzelctRWhrWWs1N1RHZ0NBRzVmSmFScDlfc1UxbE9reHZkNnhUZ1R5eVZybHlmSGdJdnZGYTZibWVIdHJ6c0dRaW9CN3NIVVh6dlMzTmlvU0ZPRmQ3NVBJODhkUFZUTGkxcHNOa3psTzMzWW9zU0RZaXQxNFFkazdHbl90djVuWndKbmFqcXAxYzBJT3dzU0lZQ081QzBHYndSYXpZWTB1NkVTdTQ5cTg1ZHplWkd6ajc4Z1h3MHg2aFFBeTEyQ3B3VmFFR2dpODBQY2U3d1MxaXk3aWIxNlBHMHJocGp4QQ?oc=5",
-      "fuente": "Fundación Universitaria Los Libertadores",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T15:34:00+00:00",
-      "resumen": "",
-      "id": "10ca5992593ef34c"
-    },
-    {
-      "titulo": "Uso de celulares en colegios de Colombia sigue sin regla nacional, dice Miller Soto",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmxDZnNSRjFJV3Z0RG5UVktodVF2UEdyaU9sdzJQZFp5NUR1NUFkQnZ4SFJncHdKaEIyQjdDQUk4RkZ6Wl9reWJhMnJrQTFMRWVwcUVmeU9YMlhsTmVUd1BTZVdaQjhpczJXQ2k2MG5EUnhsclMwQ0J3MzJMMVE4aThRYm45bUplMnVrY1VST2NiRmludF82QWNXMjRzZm1QLUMxM3BBcHFINzI0QW1IXzZxR3Y?oc=5",
-      "fuente": "Pluralidad Z",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T15:18:27+00:00",
-      "resumen": "",
-      "id": "731661a2744f6d39"
-    },
-    {
       "titulo": "Dian activó protocolos de ciberseguridad tras sufrir nuevo ataque digital en el portal de Certificados de Origen | El Colombiano",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcllNcnRPY1czVEJSZDBMUm0waFR0X0VUR1kyUzNyRzczdDNsMG1vNmNWLUJnVmZEeVQ5a3ZieEFTRjFzNnZxZ01yN00wWlZfX2lGdDJDR0gtTWYxckowWHNka18tbzNDZk0zMlpFRHBITHBoSU9TVHJWM3lJVjdwQ3dEYTFZYjF3b2hmUzhXbmtzam5VR2U5ZWtPWUw3bDhRX3dEX2xqdnV1R2cyd2hUUE5faTM5VkxVZEJMbXZuQ3FUdEloZ3FKVFZxeXpBQzhsMTZCMHRn0gHbAUFVX3lxTFA1LWNYUUl3TGxjRFVIQmREcV9NdXM1QUR2NGZnY1RjQVJyZ0pnSkkwRVR0MmlXblptYjJqZGJOSjNocWdTZE50dVBCbFBCRk5oTjZIN2xpRUVvcDNiSXdmX3YtYWJhYjJNQ3JxMXRscnhpQzBuSkoxSmVDa0dzVVA5Q1V0aWUzWjh0VzljeXVHSnJZWDRKYkF5TEVOLTgxTkFsUXYzTWdESjQwXzN5SGdkTnEzdHBmOWJWNEQ0bHFKQ2ZQR3JBTll3cHJTTFJpSnhPMjlObHpwSENMSQ?oc=5",
       "fuente": "El Colombiano",
@@ -252,15 +261,6 @@
       "fecha": "2026-12-28T02:29:39+00:00",
       "resumen": "",
       "id": "9ca5cf30b5d23a40"
-    },
-    {
-      "titulo": "Ciberseguridad y Cloud Computing, los perfiles más cotizados",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVdBRmZCUTRvbWpfcWRWbHBaQ0R4S3kyQV9PSTFGR25aN1hleWpQNGhBdDlvd1hDWS1yN3luVmo5QXktOGlib3h1Tnc3YWFfaUFfT3drVE16NHJibVAtczBsTzV5cjktNmxoWXpud2g1RE9IVGpVdUhmek43d2NQU01hbDRBQmp4SlNrUmJyN1psYjE4dUgw?oc=5",
-      "fuente": "HSB Noticias",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-28T01:55:42+00:00",
-      "resumen": "",
-      "id": "a20364e771f20517"
     }
   ]
 }
