@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T20:41:25-05:00",
+  "actualizado": "2026-12-29T13:28:39-05:00",
   "ventana_horas": 48,
   "total": 24,
   "categorias": [
@@ -12,19 +12,19 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 5
+      "items": 7
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 7
+      "items": 3
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 48
+      "items": 57
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,187 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 54
+      "items": 58
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 5
+      "items": 9
     }
   ],
   "noticias": [
+    {
+      "titulo": "Reglas para celulares en colegios cambiarían pronto: Ministerio de Educación avisa a padres y estudiantes por uso de pantallas",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMFNPOGYyMGZIOEw3VjFJczRzdnZISF8zM3QzRUxGWWxEdUd1Q0d6dDdWeWdtbnZCZU0zcFRHVUxMSnBQZlNuYVZ6azhrRWxJVXk1UE1CMnZwakJCaTBNbVU1bllOdE1NYVJQUVk5NU5oSE9uQXRvOXY0a0tBeFBKUkdPV0cxd2NQT2x1YkNjNWZsSmVpNTZMaE96ZGRHUGx4QWhZNUNVWWNLVHVpRU9QemdoTDZFQUJCNkU4RWRZYlFvNjQzZkFxcTYxN3BlSERnbXNYZDlfSlA0Z3NOLWlzWWZzbnFEalhXMDB3U2tEODdQSEZQeWMyYi1KenJWNEJHMkp3TDJn?oc=5",
+      "fuente": "redmas.com.co",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T18:20:27+00:00",
+      "resumen": "",
+      "id": "d513b09d15e7cc35"
+    },
+    {
+      "titulo": "Mejores universidades de Colombia en 2027: las 10 primeras del ranking QS y cuál quedó número uno",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR2l2N0UxbzJ4ZE45aTdpQmxNSk15cUMwY0pnOWx3UmVxVkE3X2lBUC1EczVTWkQwZXBqV2p3YnRsRUljNkNlWkZwSi12bVRFLTB4c3RmYWFpc21qOEptZllIRlNPdXIyOUJ2RWNyRTd1VGZteG1NeTZfX1F1UndRYmRDLWZnQ0FDWHZ5QUdhNWg?oc=5",
+      "fuente": "Revista Mercado",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T18:18:50+00:00",
+      "resumen": "",
+      "id": "c54481bf809ce2e1"
+    },
+    {
+      "titulo": "Tecnología y automatización en Colombia: los nuevos riesgos laborales que preocupan a las empresas",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR2N1VjhnSTZRbXZjdUJmalFZU0dieDJnVW5rQzkzRFdUcWFGQkdyVTYtX21UcU1hUEVQUXpyMlBTeU5rbUxfeWIxTjliVkp4c2JjSWdYOUVJaGJUTmI3UGdHQUpONXdzeTZHLWQyZ2N0SVZPd2xQcDFMNGNtMHBZcXprWTIyMEQwdURCVlFqUmFDVV9DLVlFZWRqRVlJd1ljMmswc2h3c0podXVXTFRlcWplaklNVjl4ZmZucUZrWFdxX1IyaE9IUHQxSC1ZNGU2Znl3dzJ30gHbAUFVX3lxTE9lZ1FiRHh5UTRfNF91ckEzRXFwRThWc013ODNVU2sxWElBQmQzZUYtb0FFdjhNSUdLbVdXTVFGamZWQnZPdzJTNDh1ekt0cWp1RW1ZM3N1b2J1VlhuODFLcUdqay1fQ051VXh1SkZVQ21kMkFWUEJoYjRNTC1laDhBWkZYTnFycnNZM1BZNGE4bnZDbHFuN1luZm52d3FNV29ycFJ0LVZzMnVrOHdwSXdibGNfdi1CTzVMa1FiU3hxNmpLcFNER0FLYTZTeVl6V2VISy0tblRJZnM4RQ?oc=5",
+      "fuente": "Portafolio.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T18:14:08+00:00",
+      "resumen": "",
+      "id": "7c5cd3f83b332432"
+    },
+    {
+      "titulo": "GoJom lanza Ai-tana, IA para comprar y arrendar en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR3dlRVlnRzVTcG5LQXgySWx3bmtHc1R2YVAxRjhaQ0Nxd1V0bjFRMXhSX2Rub1owY3NaOWJxdk1kc2hjVXl3QS1QMG1CbHNjOUFmeVFFbi1HalZtSTJIODQwckN4VTBaaXVwVm9tcXVNbUNsVVplVzZYSi1BbGxHNE4zLTI2LThxNE1PSU1XU2JtcFU?oc=5",
+      "fuente": "El Ecosistema Startup",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T18:06:27+00:00",
+      "resumen": "",
+      "id": "739698d8316445b7"
+    },
+    {
+      "titulo": "¿Para qué sirve una universidad en Colombia cuando todo el conocimiento ya está en el celular?",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNUJYOThTUFZXYVFTV1A4dkNKT3BzRmpqUWhaWkp2NVpkTUxlcHpqb1YwNU1SOUNFakYycDRCN2gyaGU1bXMwcnQ0MmNuR3REU3Nnek1PUVRleFFEd3NOd25iRlBqZTl1cE0tbHM0VndtMXVLSlE?oc=5",
+      "fuente": "360 Radio",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T17:00:18+00:00",
+      "resumen": "",
+      "id": "3d5b02b18ff81e8a"
+    },
+    {
+      "titulo": "Vicepresidente Restrepo lleva a EE. UU. agenda de energía, tecnología, minerales críticos e inversión",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0VLYlJjMm56UHI0enk4eHVwYnhtTm43YllyZEQ0ODBBUlQxbG5tN3B5MDVERkRhYUZQTmp6al8xNWlQT1FXYWdyVDExZU00YUVTZkd5cEpZU2tURDcyV2JuQ3ItNTlveDFCYk4yeXBMNS1CQzFsYjk2bElHMFI3YUtHaXZjc3dHV2lmTDNPSUFGRVVlNGozSnJZX1ZVLXdWbERScXMtdU5EVVlXRkItS3d5ZkNNb0FKaDNhQlFQRdIBxAFBVV95cUxNZDRsN1hwWnJlNWg5bkJXME9CT3FLUW5ZR0RHMXc4MXlZZEwwX01XdlJfNlRkb3RjVmxKMEl4X3dDYXZoTERqcWZlYVhyRGVnc29kX293WU1yaGFhbm50aVZNZkFYTmtEMGwyOFYybWpzY0tsY2RXZFBzRlVKUjZnSFozcmNwZ0VIQ2FneW5Dcm9wUkg1NHg2b3l2a25UdndtVkhMWEdGTlJiRzZpeHhjd2UtbWdwamJPcE56U2dlUVJZblNL?oc=5",
+      "fuente": "Valora Analitik",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T17:00:00+00:00",
+      "resumen": "",
+      "id": "5b76fdbc7f296eaf"
+    },
+    {
+      "titulo": "Ley de Rescate Económico: qué cambia para las universidades públicas y privadas de Colombia desde 2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcmQ5ZVYxTElJQkQ3aExWS0FPU1VJT2ZHbWRtcmVfRDlZYTlGdHVQRGxfS0U0RHZodGJDQTdhUkZCeDFLNGZtSVIzM1VCSzNvN1ZFX3NmTUNsN3ZXbEc1Q09uZmxVb0NxQ1Voc1dXamV2NHN3Z0FyamVUai1NdWJnZExWd2F1NUVWanMzc1dUelZ2M2JPN3YzQkFMN2o2QmdVOU96UUNjajB6RDUzMTh3TlR5cUV4Zw?oc=5",
+      "fuente": "IFM Noticias",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T16:38:46+00:00",
+      "resumen": "",
+      "id": "d7bd9b7d69462192"
+    },
+    {
+      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "fuente": "Xataka",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T16:13:21+00:00",
+      "resumen": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión se produjo el 24 y el 25 de diciembre, según la notificación que Alphabet, su mat",
+      "id": "46e425891e608765"
+    },
+    {
+      "titulo": "Educación emocional llegaría a las aulas: Gobierno prepara reglamentación para los colegios de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLTd5VktmSWhQbG9xYlRVdEJlc3FtSDVOZXV0R0FUeHpJNmNZczRuOGhLYTM4bm1rNktOVTZ5LUpJQjFzRU5QeHIxZzJPakExSl9TY1BZYmc1Ym9zZU1YZUIwWlVwUkhfTi15SmR0UHhLTHFkZ1IwMFBLR3FXdXUwM3p5Nkh6YUF5X1NGSlIxTE1XWlFfV2hQLURDWlk2Z3VxeTFZbU1XXzBjU3Y2Ry1RaFRlZmRWWkdxUXEzSVhFbmZydDhZQnc?oc=5",
+      "fuente": "El Frente",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T15:38:54+00:00",
+      "resumen": "",
+      "id": "c93aa9073ff0ddc4"
+    },
+    {
+      "titulo": "14 por ciento de colombianos han sido estafados en apps de citas",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0FMbFl6bzNWaFg2czFwdVlYeERNVmNPT29MVjdPTDd1NWRGdHNHZGt5UG5oY3NEdHVQaFJveFJhdTNQRXdiN0RNdGQ3bjhCVDNnaThPS1NCd25kaDFadlFqWk9MMmlfVUxKblVwejY1c1RYamdvT0VhamhsSWtXamdpS1AyTk8xWnJDeV84VkZKU2xhSjgxWlJwZHZEN3Rt0gG0AUFVX3lxTFA2RmFhdlN5OFZrM3g1bWlmNmJTdy1OQ25LYnptYkRaZU05UWNLM2p3Q0U2ekJqaTI1Mm1XYjJhTjVqYl9JQ1ZyaXM5SHdBMWFGYUJ5M1RVU3Atd2ZiNWhHLXJ1Sko3Vmo3YTFGdDlhY1Z5UENySk9pSzNYclBZTm1YSnpHbXVMRUtFelRCcFhNQTNkTjFKZFQ4NEo4bGpDMHlCaVdMZTNFS3VJM2FSS3dUbmFKYg?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T15:26:40+00:00",
+      "resumen": "",
+      "id": "9e6b38d66776553a"
+    },
+    {
+      "titulo": "En Colombia se puede comprar y arrendar inmuebles con ayuda de IA",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9odzlid1R5clU5TUJhOUpMOTZhTDVaRk9lN19uQ3A5eVRmcFJNdUZBS2Q1N1RfcEEyUmlfdzkzeDZ4SDJRMHp3aDVDWlZQV0lzOWVRbWM2MlNsdnhTeDJRM1k3dGZUSGRpOVJDXzI4OHR4X2RSamNmVlpWalVQWUx4eXl6azVCVXhhYk50WXVfbzhadVphRnhYdFY1Ny1ET1HSAbYBQVVfeXFMUEx6QXRYX1I3bWMtMXJCLUFmbmhRZUt3RnA0aFA3X1JqUHdQcGFyOG53bVYyd0E3cUM5YXYxaTBuZlNDTy02VjJDdGxJOWVYVWJUUEthMXNFV0dYbF9jQlJXUGdKQmNvZjBNdjlPbjV4b2RqaTExMVNmbGpXRzJkTnNtOXJRdjVVQ3Mxb1dSTm9QRmxoWHpCdEU4WTRNWmdRTktyQWNGUjZqNFlzM2IzTW5fTE03a2c?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T15:26:39+00:00",
+      "resumen": "",
+      "id": "d514e864521be1ca"
+    },
+    {
+      "titulo": "La IA puede transformar la conservación de la biodiversidad en Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1podU8zWEpjRnBtdUZGNFFVMkJzSWx1N1NGOG9NdUJQN0ZKVzNzdF8tb3JEVC1PVVI0dWxXQXV1ckdSOVFJU1Q3eXNieGxWSWItb0xadGptbF9BWFFvNXl1cllFUTlJMkE2bHZGZTdwSTdjT19TRE9paDFNcnBXYUJiTlR0M2h2UjctTzVPWXM0TlV3U2R1cnU1VEZpZWQ3SHpTc1V3OGMtQdIBvgFBVV95cUxQVnBjOFJHTGtlVUM0Z3VxS2MzYWg1X0Y4VDdQYzRPa1VvSzBMeDVUa1E4VEc0bzNSalItQnh5RnROR2U5aEFDM0ZLZ0U0eUU3SHkyZ2FFUXUtT3poSGRjVlVxamlDYks4cFB2VnV0dVZkbFFCYjR2NmY1aXRsbm9VTzcyRGptOFVrb0QwQnlZSERBeHFlODZEbDVHVk9iaWh5U2lDUjZrbTJnRzdmbnh0MG9yOGZnVldVV2NISmh3?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T15:26:39+00:00",
+      "resumen": "",
+      "id": "58b424b7202d038c"
+    },
+    {
+      "titulo": "Agrodomo Inteligente, el uso de la tecnología para la seguridad alimentaria",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORFBVbk10LTRtS3BjQlNqTnJKTk5OREZXcVl4SHlvcFhVWE5Bb3ppU1pGR0s2SGs0eFdzTEFFLXVfcmR6SlEzMGttQ293VHFqTVJJWGdnMWRxSEZPZXdDTk5DSmVHT0FabUllT28tQTNicWpvdmtfYkxGaDRua3g3VjdCUUhIbTJCVmFzM1d4Y2lxUmEwX1I1UWE0eDBYSW9rRlNRNVl0TDBKRzZ1S1HSAcIBQVVfeXFMT2JHeExWaU5PXzMwMXI0Szdyem1YX0N6Z0hsd1diOGF3MkQ0Y3ZINGs3UUQtUjQ5WFREeldMRi0wR21PX2JVdjI4bUZTRlVRNkUwVXVvRlBuSEl3RkdEQkM1MlVUR0ZiX0s0UURGWWdvaWhNRjB4cVFvLUZKVWhlcW9kWXhCVzc2M1B1bjl0bWk5eWpUU2tUTFI4VFEtZWtoRVotTXM2YWtPM1VxbjVtUmc1WWd4bTBFaEFSdFQ3Zl83OXc?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-29T15:26:39+00:00",
+      "resumen": "",
+      "id": "c9757c4f085fa245"
+    },
+    {
+      "titulo": "Bioacústica y algoritmos que protegen las especies amenazadas",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXZUaXdUOVBvRS1fOGQ5blQ3NDB5LTNLcWNUQUFYaHpsV204U0JLLVhmUHRGVVhiZUhicTNpWURTZWRvaVpqdld5N2NLa2tKaUo4bmtKOWtEbGoxY2ZqMHNXRmlSNU50Nm5STFdIb041RlF3Q282WFk2cGNLUEI0VGlRRTFEanE0MFp4OXlJVXZYbzA1Vm52MDYtYXTSAbABQVVfeXFMTkp4SWJXTVkzVTBISmpJVHR4UjlqcmFuV1pqbU5NSFNyZ1hpelZnSm0zSFVpOTZFcG1JWHl1d2V2NEE5YVpBYnFKSGFqN3BGa1VNUzVtLXg5SzBTdWpaMHN4NVltZDNNUzhyRkh5TUt5RktkZmZaOXAxQzcxV1l6ZFd5R2RqQlRmQ3lBNEQ2MVN4R0szV0NaUEtHTWhtanNaRGtpZWpOZjBTLXFNR2pWSTQ?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-29T15:26:38+00:00",
+      "resumen": "",
+      "id": "3c21093c92324f13"
+    },
+    {
+      "titulo": "Colombia no tiene suficientes datos para explicar la brecha laboral de género",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMGpEbUZPRWxhTTdFRDlGemtzYXVoNVE0ZFA2eHk2aVlNdFRSMzRhS0d4aEFLR0RvRDNnNUpRTGstTDRhc196S0VsdjlLTEFkd0E1Q2dJbVBnY1ctQ1ZrWnVhdXFNTlkzNnlLMHlGUThQWXRVNFF3clFNemZCZjdGUkoyVUdyWW1VNTNrVzhnM2xHLVlWa285UGF0cEtmSDBuTU5PZUJBOHdCX2lTcXktQjV4bG5lNndBNjhiWVEtaFVDcjZ3T0gycnFmRVJ2S2kxcU9oS0JyMFJ0QQ?oc=5",
+      "fuente": "La Silla Vacía",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-29T15:00:00+00:00",
+      "resumen": "",
+      "id": "5e052100ffdffd4b"
+    },
+    {
+      "titulo": "“La gobernadora del Tolima ha sido la gran impulsora de la Universidad de la Música y las Artes desde el inicio de su mandato: rector del Conservatorio",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNQmlEWmNnNUJuZE1wakRFUm9LM2pDV3htNWxGNWEyYTRNQUtDbkxleWtSQS10ajRVeXlEUGxhQ3hJLVpzS0FCR3RDVmtGWENyYVE1NXdnM3FWdU9RTHBxRkFDai1FN25ad1lpajdVSEpvelRCV19NLWhQX1pnZzV6c0RDQzVSc1BlM0tpU2lPSTVPSFNVU1dPRy1jN2FITTN1dnIzUFE2WnRDNERXTTI1a1BYaDlrTWJZYjh0bTlCLVdTR3R4MWdvZDZVSW5MYm5nRG04RkhUbTRKQ0F6N2FfTjZWUEZpSzlsdER2ZGVVVzRvdDFTVkxxeVRFRzNORHJWNzYtVEU3MTZ0ZGhvdUpDYUxPOGg?oc=5",
+      "fuente": "Gobernación del Tolima",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T14:42:47+00:00",
+      "resumen": "",
+      "id": "5d6e121b17a8b10b"
+    },
+    {
+      "titulo": "Atención: últimas horas para inscribirse en la convocatoria para becas en formación musical 'Lucho Bermúdez' en Bolívar",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPZWZmMXQ2aVREaVpJeExTQ2xVUm44S0NTNTE4RHV0bnhMM1NYMFFGRER5VnhCTWNudnZtaHQySkFFby1IMWNQVFB6Z19hNjIyNnNNNnpYLU9KRUxzQ3FCOVFMTGdVcmd4RElkMnMydjVaaUEyeXZreWNTb1dLVWluM1BmOFFYcHlVdmdtN1RSUGJxbml3ME84ZWxONUp2eGJMSURCaGRzc1NaQnAtci1uZ0JKOC1KS3M0ZVFsazBrTU4td1dYeXBiN1NvbFBDejNQdjVhWE95T09Iai1zUld1Z0JKNHF5OWdqWjNBLXNwVGxrb29Qc1VCandkYWhWcVp4dmZz0gGIAkFVX3lxTE9JLUI2N2REMFBzcWVaMXYyTW5BOFpqZTJfaVpyTWVvdmRFRmZwYVJuejVzMUVyY2dzVk5oYUhhS0ZrRjQzbVRmTEs5eEpnMk45MmdZNTJZVXlhM1ZGQ3RwS1ROd3Qxb3lUTUxRV2o1cjFzZmJ0LVNfdGhRN04tUUxhYndQNnVGSjFFaXlPTUhCcmFUdmhTVERyTzlYbjhLbklhWkZPTVlQUjFjM3ZQUkxlbE1hM1g1bzFtc0RNdlV5aHhLZzFxcXh1dElqclRwMHJtS2Ezb1RxNG5HYWF3X01RSTlmbTl0OHFNWGY5QnhlaEdfOXBCeVlYRHB1UnhhN0lScU1hMi04ag?oc=5",
+      "fuente": "El Tiempo",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T14:18:20+00:00",
+      "resumen": "",
+      "id": "65e8061030f8293b"
+    },
+    {
+      "titulo": "Docentes de sitios patrimonio de Centroamérica y Colombia presentan 17 proyectos de aula",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzhjeXdlT1RnUG81RnozVXVJMXFFdWctNlNLSElyaU9LaHhsQ3BSUDdpaW9mVVFEb29SZjZ4RFZvOThZX3F3TDJNcDdBUWx1TjR5cDV6b2VRMzhuVFhrTndhSjVvS1ctTmc3NmhqUHlFZmtuSURJUHBoOVpkazg1N2xCTGxhR1ZjZVkzRjRMWThmRlFyOS0yLTlfTVZtUnUxMzZYNDdEOUI5RkN1X2o3UzFXUk1pY3I1SFNrdjEyUWU?oc=5",
+      "fuente": "UNESCO",
+      "categoria": "Educación",
+      "fecha": "2026-12-29T13:51:56+00:00",
+      "resumen": "",
+      "id": "d23add31989aad7b"
+    },
+    {
+      "titulo": "Llevas tres semanas tosiendo y el test de gripe y covid da negativo. Los datos explican qué nos está pasando esta Navidad",
+      "url": "https://www.xataka.com/medicina-y-salud/llevas-tres-semanas-tosiendo-test-gripe-covid-da-negativo-datos-explican-que-nos-esta-pasando-esta-navidad",
+      "fuente": "Xataka",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-29T07:53:00+00:00",
+      "resumen": "Basta con abrir cualquier red social o escuchar las conversaciones de sobremesa estas Navidades para detectar un patrón de personas que llevan dos o tres semanas arrastrando una tos interminable, con congestión, malestar y un test de farmacia que insiste en que no hay rastro de g",
+      "id": "c05a3d945b2bdd5c"
+    },
     {
       "titulo": "¿Quién responde si la IA falla? El gran desafío de ciberseguridad para las empresas en Colombia en 2027",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zUG85OGh1aWZkMjd4aGpqUlJnYUZqbWpfM3p2U1J0Yk1uaWx5ZG0tRU1MUmlCZW9BTW8zakY2NklOaXprendMZEVac2dXTU1vTjVISmZkS3paaWE3dENaQ21IWFUzS2JHdE5feENsOA?oc=5",
@@ -56,69 +227,6 @@
       "id": "4eef825211e3627f"
     },
     {
-      "titulo": "Celulares en los colegios de Colombia: Gobierno estudia una regulación y escucha a expertos antes de tomar una decisión",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWXZMejJ4RFphR0dJMnhRS1did2NtVENabkd3S3p1bkhVQnlMNnYtNmdub193bDJCRG1kT205U3Jud1RYd2pBWEhFdXl6b1AyZGdwMmxVWGVnUXdPYUFtaWttT1FMVGxZR2FXdi1vU0ZkV2FNVEdwRU1kZjF0YnBwWEtOQWxCR1BfcVJxOEUzdFZNRktocjY4cGNBd09mYllXbnBPOWQzZXBIc0ZhQ3FiYl9XRk93UF9TQnJWc200OVI1UFN0MWNHQ0tMNmIyQm9GdUFvbmY4ZjBQS1lpQzZEYnZkWmtVcWpNTHZvU3B6d3lyTTZBWkHSAZACQVVfeXFMTnd6dnJBYUkzQ1pFdXFzcTdMd1p0ZFhTZFlWSXBTZlJDZE50LW5meG1tM0xWOG1iZkE5WlExemwzejVBN3RabVdOaXlzVDhUeXRYNWpsT1N3cGVJYkZPNy0waXJNNFRQdFRKbFVYRjM0WUt5QXhSYlJ0ZmF5T0djZVBYR1pBTzdOcjM2LUFWa1p2dUVxOHpwaVVYVnlIZjl4YWxSQV9NMEV5anZVdDRxU09aLTRJZmtvTFFvYzYwUlNYLWhHaWJRN1pReGYwQkNUNy1uOVE1RkJzSng1amtHSW93MDNFRHRIOGoySlNad2Z1QTVSYmdHa2xzZjF3dl9CbGdwcjFIQnJSNG9GTnQzUm0?oc=5",
-      "fuente": "Infobae",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T23:57:00+00:00",
-      "resumen": "",
-      "id": "9eaf69f4e9a3808a"
-    },
-    {
-      "titulo": "Estos fueron los 10 líderes de la inteligencia artificial en Colombia en 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY0JPZXlQb21odlhJbXUzYjJvNllid0pHYWx6cEhMc1hkX0NLV3NYUjA0MmJEN2Uxa2dXYUVMMGRoU2R3cWtOWDN2d29fc0lMZVBOQlIxRk8yUnVfcHFaMnhiR1VoaWtRTi1tUkJwZlZVQjVvLW90SGYwT05mYzBLM2xnVXdPdDJrTU9SREU2NXV0ZXY1bkNJa2pPQlpJNVhNX01QVnlIUVpneHdvRDNzdmFySdIBwAFBVV95cUxOQmZyWXdFSkw4dWFkSUlvQ1pacm9sVS1EUFJhQVlrY1VVa1YybmI1VWRjYi1XQUJSUWxCa0E4WVpqUVN3TUlCeklIWDFxYzlLQmMzMXR1dUlQRHRENWdKQVdiaTVjbEZQbVJzajRuYVFfSFZhUnRZWXc0WTZNNlZSVXN3bVRxVFZyWmpUSUVPZlBnRnJZZkRJNjV2YXZLV3pmSU1VWVEzWkh6LVBQbVdxckFfN1dVMDdOem90dUJvbnU?oc=5",
-      "fuente": "Blu Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T23:56:56+00:00",
-      "resumen": "",
-      "id": "9cf316238a38e81f"
-    },
-    {
-      "titulo": "El perro robot que mostró el poder de 5G en Bogotá",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQm44eE9ocnlaei1IZktNTk51OUJ4YkJOb1VfWVZJTDV0SUU0cVpwMThHOXZiTFQtc0tjUlJfYWhTdmNoQ3F0OFNqYldDQ2NsWVJreWdfd3NORDlMYnJXMFNIUnE1dkhoUjhXZnRRQWQtaGtsSE8ySW5DeDRfV1BtVDVlSDFLd3V5akdYeDNR0gGiAUFVX3lxTE1wRkhGb0lqYXpVbTVmSE9kVWJDaUlVSllOeTZGMlBOdENkelhXVXNRM0JYNnExRGpBZ3IydjdKSUxyMmFVemZpZEJqVy0zWTZJZ1hWMDUxZUU0OFdiYmJuVmplcFR6MjBIT2lSd0d5UnRQZ3dGcGxDQ21XX21QSTl4TDIyUzlhN05BZEZzNEhLRUh0elZhdUMtUzdlTXJiYlVfQQ?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T23:14:17+00:00",
-      "resumen": "",
-      "id": "cf6748558d822b6e"
-    },
-    {
-      "titulo": "Cursos para estudiar en India: ICETEX anuncia becas del 100% para profesionales colombianos",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3Y3a3VURURVSDhPMUVjcXl3QVZVR0FlRHo5LWV5WE9pWElhMDk4d0hrNjBzVFgyQnhzMFQ0N1hiQ082RXg3UGVLRWxOaW9FOXZ5RThpX3hWMFVfTDM4cVkxbmxma0JuR0gteVZhQVh0QW1VWmZubkMxdENkalVFX1FhanZISjhjaWNpUkpWZ09xTFpYQUtQcW03VFpVNFJ6cC1LYVV1UG9DTjRyTzduX0F5T2VMeHlaTE5SOEJPX0ZWd9IB1gFBVV95cUxORllkV0RrQ2xydGE5Smd2UmR4WVJIX2ZYcExLbl9FZENuaTR6T1luYnotUGxYMGZpSFEtTEtQQlVMbEVXQkY3MTdqY2ZGX0lrcXFJRHpaTFZPNzJUUFJLMlNVSGlESUh3WC00a0taVWxvZXlmdUthWW5naGxodmNLYWZ6RUtMRlZrUlJ6emlPRWUzbzhRbGczZkVHQzFIQ19HOXlJM0UtcVBUMHlLTExQaG1hZF9OeFQtWjV3am1MVFZGU0VxRWJxWUpNak53bkJaMkpyQ2JB?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T23:03:41+00:00",
-      "resumen": "",
-      "id": "b3f17a83d5ae6106"
-    },
-    {
-      "titulo": "Cerca de 20.000 personas hicieron acuerdos de pago con el ICETEX",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEpfenVNTXBwWWlfeWhoTk90cEpVcHlmVUlmUDlONWR2dWkwQWtaalg2blc3dVo1bWdLa2I2TVoyWk90UGlMV19ySlM1MVVqaFNpQURiOXltNm54Vi1lVkpobm15a1VKZGd2cmJMeFdlNkVjRzBBam5xNERNbkh5RlV2R3ZkTDdwNWZjSEVDdzk5TFo4WWdydVVTLUdjZWlpbWgteVFkaWdYTjdaSW1B?oc=5",
-      "fuente": "areacucuta.com",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T21:39:14+00:00",
-      "resumen": "",
-      "id": "2040b1a8adacf1f7"
-    },
-    {
-      "titulo": "5 tareas para gobernar los agentes de IA en Colombia en 2027",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZkVLQVo3NUtpWVlDOE9MTy1BXzZ5WVY1TWVJVVprYTA1Uzg0ZE1lelVLV3diZVliTDg3UXktbFVKNGJ2R00wbWxBaUtqenJhQ2lVZEFxeGZVaDRIZlJsUWdEakpQODlXWjAxME5PeEtuUk1OeXNPUkxOSQ?oc=5",
-      "fuente": "Impacto TIC",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T21:38:54+00:00",
-      "resumen": "",
-      "id": "26d09b500f0e135c"
-    },
-    {
-      "titulo": "¿Cuáles son los congresistas que más se destacan en el ranking de inteligencia artificial 2026?",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3ZLTmdhMVcxRjNQbEFTZGJ4YV9DejR3eE4yQjlJU1lhRS1QSzhDY1dNZDA1aEVWMXNQU2pLelJiNkJWOER1Ykw4cmRIM2FNQzBERDFLVEkzUEwyTHNGQUpmalpGSXdYaHpNZ3htQVhsaG9rSVpCMVNLb3N3OVZjM3BJeHZTZEsyMTRXdlFjVkY4TmdPd1Vz0gGXAUFVX3lxTE8yOGJ2T2lLRm1IU0FxcUx2WG1GdzZLYjl2OGpBa09majFTMENMWTNCbkVNMmJETEE4WGRKTFRKYkRwaGdpMTdqSlo3amhBN0NySHB5eVVZNUtjUFJMMWFqYU1pMkw1VDM3Zi0tYjVkYnV2SnYxUm1CbXROVEVnMHl6N29Zd2w5NnBidGpLQlpxRUVaWlNERE0?oc=5",
-      "fuente": "La FM",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T21:34:49+00:00",
-      "resumen": "",
-      "id": "b679a26444ff25a4"
-    },
-    {
       "titulo": "La ciberseguridad y la inteligencia artificial lideran las prioridades de las empresas.",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUkZYb3dvM2VKRWlQUUhpSHJ4R0Q0azVyRmZlQm5EbV9CakVkUVhBallJWHk1dGs5V3lZR2VmU283THBJUm9nQjlDNGpUS09UaGJTekpFY0Q3eGRJWEstRXlJQnhULW90YmhSVlRDakE0Mk9TSXdwSDhCZ0dONWJYWHhEZnM5ZFRaeEhFaF8xR1dNMU5nN1JjX2RhTEFWWFFuZ0xVc3NFWHIyOGtoRlFiSFRQZlBIMW1Semt3?oc=5",
       "fuente": "HSB Noticias",
@@ -126,33 +234,6 @@
       "fecha": "2026-12-28T21:16:50+00:00",
       "resumen": "",
       "id": "6977bd24d4cc32ca"
-    },
-    {
-      "titulo": "La Unad ya es la universidad más grande del país: ganó 64.614 estudiantes en tres años",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFBBcnBKX2hVTFVlWkpMeW5DWUlIRnNFN1ViOFJlOE43dGxSOEVUNVVQRllPMmNqbHV0WnNHa2xwLXUwV2hMNWlWald3ZXdxMWs5dkVldUNlVTlOcmNVZWQ4T0xxYkhnMU5BOHRkOXBOampNeDgzTWNSTC1LQ1R4TGctNkdUMVdjSldDeHpuWkxNdWZTRFBESHQyenJyUkRLX0taNHAxWlFBNWhqR0h6TWZhd19odmN1TEg4?oc=5",
-      "fuente": "Minuto30",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T20:38:18+00:00",
-      "resumen": "",
-      "id": "2c99022f28899fdf"
-    },
-    {
-      "titulo": "Estudiar en Colombia costará más en 2027: los costos de las universidades subieron 8,53 %",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYWNZWjN0b1ZXSUxyV2JfamJZSkIwUlM1ZHYtZW5RODVVd0tubEtfU1hteDBSVnhPWFZ6WjliRkJ5QTlIaWUtYXpWVVdTVEFVUFJLek9sS1JSamptUUF5Y0ZtMEdKck1QUUpBd3ZuQXRHQUVQVnVDQ1VmVWhNZmxLa0xsQXVLY0VqVDl5OWNQVnhXa25CaXdRSkZMNEFBQmJNUXRLc3BhcXlBZGtEUU52VDU4dHBfcWtraDZ1TQ?oc=5",
-      "fuente": "Minuto30",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T20:38:05+00:00",
-      "resumen": "",
-      "id": "49b1bb6e7465131e"
-    },
-    {
-      "titulo": "¿Por qué cobrar una deuda cuesta tanto en Colombia? La inteligencia artificial podría cambiarlo",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0VyOG9zSGlDaksxWVQ0QWJERHZOd0tPZUEtZVRTODFjLTBMaXZ4ekoxV2hYNTZmUG9qU2I1Rm9xaTU3SzdWR19sNmVkaW9RMlJtcFc3LVYtX0w0d3NwSDJTWEJwM3lSX3VTVkdRUWlEcGthNlhKQnRhb195T3hYcmpCS1lDVDN4VDVyZXZFcWZ1THdJbXFFZFZyVTF4OXg0dGEwU1pOMVRMRDBENUxfV28ydGRNNF9GUDlvQXRmN0M?oc=5",
-      "fuente": "enter.co",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T19:14:16+00:00",
-      "resumen": "",
-      "id": "58352deaf8d1234b"
     },
     {
       "titulo": "Tito Neira, el hombre de los datos en el Grupo Aval",
@@ -173,15 +254,6 @@
       "id": "858fd7608dddd70a"
     },
     {
-      "titulo": "Treble, o cómo sacar provecho de WhatsApp",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHlnbHIzUW4yTFkzQWpaN0xzaDktTHJSVDJmM3hKYXVnZjNNcHE5cnZubElqQ241c182dkUxZ2VubWhSMUd0eDkycHNJQ2ljaUpQYkZVTElXbm9IYWEzRjNDYkJ0ajdLa3NCeW9tVVFiZXk4bjNqbkR6ZTNWRGpBRGl6X1RZODFTMGRrbi1zY193WFN00gGUAUFVX3lxTE5keWdscjNRbjJMWTNBalo3THNoOS1MclJUMmYzeEphdWdmM01wcTlydm5sSWpDbjVzXzZ2RTFnZW5taFIxR3R4OTJwc0lDaWNpSlBiRlVMSVdub0hhYTNGM0NiQnRqN0trc0J5b21VUWJleThuM2puRHplM1ZEakFEaXpfVFk4MVMwZGtuLXNjX3dYU3Q?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:38:56+00:00",
-      "resumen": "",
-      "id": "7a8ca1732d97ab7d"
-    },
-    {
       "titulo": "La plataforma colombiana que evangeliza sobre la cultura de los datos en Latinoamérica",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2l1OGNLcGNDWVpYMDN3dUtQa2ZOc3RxLUJmYmktMmR6QWd0VngtdnF6WmtISDJFTWJRalY1WlA2djZibElpUHlaNm5YbEM0akdlci1abHZiQ3RYd2NGWXlmQ2U0eHlJNGlXQlRCVkNkeF8yaFN0TDFwX0oyUlFHOTlSTEEzcDVjN0p6cFBtYWo2WFJaOHVVS3BYQTVUR3FPNUF6aWZkZUNVUkZ5WXNaZmpsd1pUWkJfNWFPYjNB0gHSAUFVX3lxTE1tSTBFcFNOUDVTRGdPeWN1YlBYcmZuYWNnNVlQVkItdlFpeGZhb0pUek9rczdLVjBxNE5HajV2RnhDRTRhUWJ3NjBfc1o5ZUZaQ3pmdXpuRGh4M05HaFBkOUltT1VLSXVYV01LT19rMk5nTnRRUnFEVVRQNjNiTHd1NGphdTRNVVRfYW9nQTF2Y29DR0JualJxMmp6a2F0dTh1ZjZDN254NEVtUjVuT1VMcDVka2lVcE53RUlvRl9vUVA5SGw4dk1CX1V1dlhRLTBBQQ?oc=5",
       "fuente": "Caracol Radio",
@@ -189,78 +261,6 @@
       "fecha": "2026-12-28T18:38:43+00:00",
       "resumen": "",
       "id": "c51db8ac8743a53a"
-    },
-    {
-      "titulo": "Inteligencia Artificial caza piscinas evasoras de impuestos, en Francia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbTFoaDhVN2c0WDBiMmNhU25fTmVYZzhTcGpYaFF4U0VyakFPSlJxSmUwc3FST3MzVDc4TWFaSXhXZzJMcDlxZV9VXzh0cVVRSmhha2VUS2VCWFdwUENobzhlX24zYUhBYTJJZlBjdFNMeS1hS0czY1dmTTVmRGNwTDBiRWczalRwYlg2RlRFVUJ3NjRyQ2xCUGpzNUo0Nm40X2diNDRaQjPSAbwBQVVfeXFMTnE1U2pqSzZ2SFUtWTVjMlR1a1IzVlZzcG9wb2FZRGhZMWdMcWw4S1M0d0JkQ1FBMTBhTmZGS2sySWlRTDkxY3E0a3c5Zmpvd21CSGNadTJtVUZNZkY0NFNrcUpuMDUzbnVwMEo2Yjc2QTA0UERRY0NkcHRqeVJZeDFzNENlRXpoclRuTEFKdzB6SHBVbjBHekFUcUNFcGk2ejBCQlJFTFp0aDlqXzBISUZWa2VQYVVlMkdBeEo?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:38:42+00:00",
-      "resumen": "",
-      "id": "69f0111ad7c1b84e"
-    },
-    {
-      "titulo": "Tres temores que causa la Inteligencia Artificial en la opinión pública",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVG0zTTZkVjl5ejY2dnhwNVUwNm9ZSVZpNkRZODUwN1F0T1EwZGV6ZUpnUzAyX3J5QTFWcEV4OGplM29OT0trN01GcTZqNEk5VkJOXzRLajIxcE5PWXFtT0J6WTZGbXNNU0tITU5xY2kycUxaQm5uTHl1dlU1eGlQZjljRXM3TFAyTDNYNkd5SHlFUE5Tb3BEOWtwMmJrQU1BYTVNZDd3NDdRYUFZMk80T2lQT2dnSE1kdFh4T2wxeW0?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-28T18:38:41+00:00",
-      "resumen": "",
-      "id": "88c334daa02e454a"
-    },
-    {
-      "titulo": "El perfil del programador colombiano",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pc1ZxU3BJU2RmeXJpV3JSWDU1OE91a3RqanRyN3FIVkUxY2FhdXZtZ1Bma3JwanZqdXRTV05FWnVFUXVfWGdQWkJSeVVtOVdhd21XT0VNNXpnaE95WFBqU19SbEVfVFItZGloaEp2d0ZEX1pENXMwUFd2SdIBjwFBVV95cUxObmZoMk5sTnJLRWUtT19aM2xDbFpJQkEwcll6NGxObVgtMXpLRV84WnpXdjFjbHBuN3hLS2NIZzVleGd2XzU1ZDJhS0Z0TTNzb0JmTFJhMXFSMy1RNEMyQ2F0b3otQzlWSl9ybmlrZzZyd0tmcmRIU0RQTXRRM2dONlhOWUYtS1paODZ6NUJNZw?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-28T18:37:45+00:00",
-      "resumen": "",
-      "id": "fb7cf30a049ec3b8"
-    },
-    {
-      "titulo": "Miguel Ángel Posada, desarrollador de video juegos",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc2ZnWUJhSjVIT1pHdmRrU3htdkZ2VzdXWGR2bTFUaUFiMGpYa0VFMmV2ZU92QWdUZ0ZhS0cxaXh2dW93X3pkSjBrQ00yWUVEVWN4LXVBd1J0eE5vMUR5ZEM0UHBLVzNFSmtmTXJYcnhidHBpcU9MTXJSRkdYOXhfWmM1WlVNSG9pMUxtTdIBoAFBVV95cUxQNkZPeUdkbU9lekZjTlc3QW1fcGItYUFReDJDMFhKTjB5VExfSElvYkJWNlMybUxfNzFDendHNE5jYXBzNzFISGVkQmZ1UEJLcWFoS1UxdV96M1Z1OE5rM3RFRlhEZE8wc1FrY2xkTnJ1d05zOTkyMzcxdWQxcFhRRWhWaUEtNmhTQV9XaXFSdGRfakRZME10Tndma1ZGLXA5?oc=5",
-      "fuente": "Caracol Radio",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-28T18:37:41+00:00",
-      "resumen": "",
-      "id": "7c7133098182e9f6"
-    },
-    {
-      "titulo": "El futuro de la educación en Colombia: más oportunidades para aprender y menos barreras para volver",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGZEdG8tNV9lUWp4LWN0RURuU2tSUmN2bnV6S0hpSUFkU2h5d0FLSkdqdFU4Rjc0NW44Ymc4ZlFWOHJiMXlaTHUwMi02cGxWMF9iaHd1U19udUc1SVhvRlJ6LVdhZFdRb1pIR1BENGl1WW0wcExuSmduVVA4eXZGcy1ZUlgxaUNfSVdvXzJDVQ?oc=5",
-      "fuente": "CESA",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T18:37:06+00:00",
-      "resumen": "",
-      "id": "5fe965062e27fba6"
-    },
-    {
-      "titulo": "Si no nos transformamos, tarde o temprano las universidades se van a acabar': José Ismael Peña, rector de la Universidad Nacional",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNnVLcGJHV0N3MVo4aW5DaTlDdzgzZUwzRUZJeVVmQzlOdVZUWHdLc1pXbzN6UVQ1SGZ0TGJsTTFuNWJhUjVZd3hGRFJSU3ZaRmpDYXpPMHRrZXB5ZGgyUlJaampOZ3YwNWtxVEVibjYxSzVSZlZCSzJIelpMQjVDSHNIVHkwTE1lVHhlRXp3aGhfWERpOVUzVW1TX0otYkVBdmNUR2YyMkduTVJ3OHZ5QU1PUjhEanRPMjgzSWQ0UlQyN2ZtSW12Y0swSW1reFhYakFyY1N2YzVreVh1RUJBTmk0a1poLWlBemw3U05LTlFzczBiQy1mY2pZbDk4bFRNdjA40gGIAkFVX3lxTE9VNEY3Vzhxb2dxUlZJV2tOVjZRc1VNendkLVN6eFVPdlotSFVaTU54R2VZRTNJN1pIb0xzSGNEWWQ2aGFvd0dBYjlRLXZzQ1lFOUJ3cVoxdHNTYmw0VGxwbGgwakdiTVBWS3dVbTZDbnA1cjlZZkNKTU5NOU5ZTUp1REN0M3cxMWNDaF8zY0VNM216TWNjc1BrOEl4eTE0elV3aVJESEFoUUozcS1Zek9YM0lsTkhwNXQ5VHpuYjJQRWw3OWgzSlRtSnk5N0JWNmR2R3RtbUhvRU9uNldrOUl3VXhwdy16dGQ3bWZiRjJDTzg2RDA2clk2eHFZVkkyaHp4RndJQzZIQw?oc=5",
-      "fuente": "El Tiempo",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T18:16:13+00:00",
-      "resumen": "",
-      "id": "397e2408550e3a2d"
-    },
-    {
-      "titulo": "Educación, salud mental y empleo juvenil marcan la agenda social del Atlántico para 2027 — NoticiasBQ",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPZ29Qei1kMVM5V1lOUUR3SkIxcF90T1JQb0l5dmdaOVI3YnNZZjQ1MlRNeFg2UFhyVERn?oc=5",
-      "fuente": "Howl.Link",
-      "categoria": "Educación",
-      "fecha": "2026-12-28T17:40:21+00:00",
-      "resumen": "",
-      "id": "bf4cbcf390bab48b"
-    },
-    {
-      "titulo": "Dian activó protocolos de ciberseguridad tras sufrir nuevo ataque digital en el portal de Certificados de Origen | El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcllNcnRPY1czVEJSZDBMUm0waFR0X0VUR1kyUzNyRzczdDNsMG1vNmNWLUJnVmZEeVQ5a3ZieEFTRjFzNnZxZ01yN00wWlZfX2lGdDJDR0gtTWYxckowWHNka18tbzNDZk0zMlpFRHBITHBoSU9TVHJWM3lJVjdwQ3dEYTFZYjF3b2hmUzhXbmtzam5VR2U5ZWtPWUw3bDhRX3dEX2xqdnV1R2cyd2hUUE5faTM5VkxVZEJMbXZuQ3FUdEloZ3FKVFZxeXpBQzhsMTZCMHRn0gHbAUFVX3lxTFA1LWNYUUl3TGxjRFVIQmREcV9NdXM1QUR2NGZnY1RjQVJyZ0pnSkkwRVR0MmlXblptYjJqZGJOSjNocWdTZE50dVBCbFBCRk5oTjZIN2xpRUVvcDNiSXdmX3YtYWJhYjJNQ3JxMXRscnhpQzBuSkoxSmVDa0dzVVA5Q1V0aWUzWjh0VzljeXVHSnJZWDRKYkF5TEVOLTgxTkFsUXYzTWdESjQwXzN5SGdkTnEzdHBmOWJWNEQ0bHFKQ2ZQR3JBTll3cHJTTFJpSnhPMjlObHpwSENMSQ?oc=5",
-      "fuente": "El Colombiano",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-28T02:29:39+00:00",
-      "resumen": "",
-      "id": "9ca5cf30b5d23a40"
     }
   ]
 }
