@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30T17:56:55-05:00",
+  "actualizado": "2026-12-30T18:28:00-05:00",
   "ventana_horas": 48,
   "total": 24,
   "categorias": [
@@ -24,7 +24,7 @@
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 89
+      "items": 92
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,70 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 60
+      "items": 61
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 7
+      "items": 6
     }
   ],
   "noticias": [
+    {
+      "titulo": "CinfonIA: Inteligencia Artificial en el contexto colombiano",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdPZ21uZmpWWmhuUmZyTUR1WjNobTBVblNhUmlNX1BqQ1RpM1MtM1JpaDRtU1JFNUFkMmd6ZFg2dWpRNUhiaFhqTk1VTnhmTjY2SW5TTWVJbTNjUXgtLTVfeFFBZ3p4eUc0aFRpU1dYUHZHNHgzRUZ2c1czVU9zdnpRX0ZuTVRVa0tLSG45dDV0UVFsS2FGYtIBrAFBVV95cUxPUzcxdEdPaXVIelV1dW45b1J5UmZadzRiU253anFFSXV4SDM3c25VYkY1OTY3aGR0U3Y5el80VmpzNE80aTlmbURwNGhvMmVGYTJPRU10bDJRNERNOU5nT2prS0FkR3NqdkFCSVhYbmdvTjNfNWlQdTZ2RHh0c3pSM2dCcVhDOFp3T1RlUVo0cFFSVjRLcFlyeHF5VTd4WXIzTElFd29BQ3dNZnNP?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-30T23:10:05+00:00",
+      "resumen": "",
+      "id": "996be35ccf3962ee"
+    },
+    {
+      "titulo": "Tercera Cumbre de IA Colombia: Qué hace el gobierno con algoritmos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxON2o3MHA4cW84czJmc1lPN0pFOVk0V081NmJmYnl2UGNnenJDeGxyUzBUdkNyMGhlUlpWdGVybW43RUFXRmExTjBLUVZ6OU00cGdDMUpnVXFQTVJnX1pBc2NXVUNsVDlXdEZHbHJsNlljNkFtVXI2dWc5YjYxYjVjbjhPMm9uQ2h3UVRNWHJKQ0Y4Z05veHdidXFsb0hXV0E4WEHSAbYBQVVfeXFMTU5OWHVSa2dYRnJYTHFyQUthbEFGSVBZN0FOa3VxSE9TSWI3OTFiZ1RvWnM1ZXZPdWE1aW1jYkpFVkZKRVdLY1NrTkRia1RkakpmN1VZaUJWUmMyc3Rpang3azRrbWRqRGppbU42SXRhUG5hXzVaMlFJdWgwTENJT0syMWRHNlkzMFFTRU1mYVo3M0xQWkpNTGZfMlJHTzgtLWRoWkhFcTlYbUp1dVhqU1F6a3dTNFE?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-30T23:09:57+00:00",
+      "resumen": "",
+      "id": "65b4e9433f3b09b1"
+    },
+    {
+      "titulo": "Hombres que trabajan en ciencia, tecnología e ingeniería ganan 40 % más que sus colegas mujeres",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjNjbHJoeFRxTjNiVjRGU3dZNzdlTVhPSldLSV83V1drbTgzd3dSWHBKSkx2cy1qRzR5UDNsNld4M3IwNFRDTEFoSC00VXBITDZkZzV6cE9Uc29JZGllWGtVTGwtd2ZlbDNsdEpXSWppd0FVZzAzWUtKUDA0bF9WNmR0R1o1U0N1LVNhMi1FYVJyNDdGMUE0S0FWWFpyMDZJZ1FNNUlObi1neUlfWXM3WXZZOEU5M3p0RUhDQlFrVXNwQkJfcmfSAdoBQVVfeXFMTVhrZE5iTlhDaTRiYnhQTTFHLVEwR1hQdFhOeWJIcWkzUEZmSlRFUHZrSXBlTWIzdHBuQnEzTjR5aXowVkY1TjREV1haaW9COEducC1oeVNNcTg0SndZZU4wX2xjUWRLYWllZnJJbURpNDZ5UjNkd2J1S0VTVzU2UkpQRFM3Yk50SEgyOFl4RlZnaXdfaGQ4T3JnbVJLbjdHb3MtcWZ0X3lFYm1uQ09xMkJoN05zR3gxV0xjUGJxZVUtR0p4Z0hzYV9YZVZFOWt3ZDF2S3lsUlEwV0E?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-30T23:09:56+00:00",
+      "resumen": "",
+      "id": "505e2b7bff8cd5cd"
+    },
+    {
+      "titulo": "La IA se puede utilizar para cobrar a deudores morosos",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUEt6bjlQSTFWa05Eb2JJSGtjcmJsVzBhakROcUJDRzN4Ukp2WTBKc29fQ21USkgzM0pUM1dxdFBiSExRcnV1MmpBTkJZNWhJTDExajgwQ0hPaTV4MVpBRmVlTm1QUFAxMy03dzB2empMRmxncTgxRDFleHkyS1lhcW1heHBBeXBQWFdfVW8zc3hsTlXSAacBQVVfeXFMTk1ISi14Z3RyT2hwOWMwT0Zpdm9jQW5oYUs4RzNIX3RrdXJab1hXQThWMGNnbzVpSGo5aUJDOTh0dmZBVlhHZm9GUHdsQ21QUllPZUdDdmlqVnFGenlSODBoTHlBUm9vOS1nM0lFNG1tcVVxWVRzWVBPX3Q3UjV4Zm9fSXpaRzI3cmRZd21vUWVTWHRmNExnMlRwd0hjYnVrZ0lqQ1lxNVE?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-30T23:09:56+00:00",
+      "resumen": "",
+      "id": "a08af0e6ba0e56b6"
+    },
+    {
+      "titulo": "UniEspinal: así fue la transformación de la universidad pública en El Espinal con nuevas obras, empleo y récord de estudiantes en 2026",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkttYUlweWE3Y04tQVNERzVLQjYwdFk4WVVyYXRIZmtxQ3BvLXJOalYtMlZpUGJaZ18yeXdWWjRWWktsSl9yY0kwanpybHhFamg2eHo1SDBTdHlOVE5qUHVYeldxMk1Xa2JscUNxUEJUbG1FMTdpOHhnd213cGlob0czdWplcFdQRDA5aS1jcnNYS1JiV0tiRjdDVkVRX0p5bUFDSG1uRW1BOUJsWW5oZkE5Yl9CNFZwcWZCNTV0RTNpN3dEVE9hT9IBzgFBVV95cUxQeUhORnVRU0lFY29QbFdoaE41Y0p6cXc2N2tyTHF0WEFtQXltZlhCalFOM0RWdmxSY3dXN1Rsb3ctM2xhd2xmSUZyM25kaHNUY0E4WkJYUE41eXAxanNkRVZiems0RVRUblltX0k0OVppQkV1eVMyVHFlT2FKUnFNWlA4eHEySHotQVlkSWl4aDZjMzhVb25VQ3FFZ0t3RHZqYllHOGs3eVc5Y3MySlBCUElaNGN6NVhvNW04UlpKQmVxaWRjUnI5bG82VHUzZw?oc=5",
+      "fuente": "Pulzo",
+      "categoria": "Educación",
+      "fecha": "2026-12-30T23:01:04+00:00",
+      "resumen": "",
+      "id": "fad840f620d454e1"
+    },
+    {
+      "titulo": "Top 12 de líderes que están transformando la salud en Colombia con tecnología",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDhmeTdnOEdDODlJMGM1eU9BX0lXeWZxeXlZQ3JKRlZ0SzZ4bWVmMXpzSFNERWhsWEc1N1FkSXBTUGs3djFMdzNUbFFaMkVXbDR0QkZ6bzY4Z2RzN2FGdXdFX0Zac3JiRVFNQkxVb19UTG9GZVBmR290Q2xERFBIeXh1UEJocERTR3RRblptbHdPYU1nMTY1ZFNOT2JsSUdrWEdlYkVCT2d2SkNpT1B6LTBrb25MdkVXSmw40gHWAUFVX3lxTE9lMVBtMGlrSWZFZ1paemtxYWRkYnB5YktDemZjMnplZ1lWV05QRHZYVkoySXdZRWoySjc5YkgxUll5VVVCMTEwaXJ2NS1nQml2SlB4aHEycEY2TVZ6NUEzTTZjTmJNUDBxbEtWUGFYaEVSakNYdGtHSFdtRlVTRVpIVEZVZTJZSUJ0bnhNUEVtZTZ0dzg4ZEV4TGNSdXh1VEtpUWtaNklISnhvV1RQZFpXZkllRmFLN0tUSi05ZHdwZEtsMnhHZXVrZFhKcUJ2OWZaQ0dBa3c?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-30T23:01:00+00:00",
+      "resumen": "",
+      "id": "ca20fcf9d7cec791"
+    },
     {
       "titulo": "¿Cuándo es la semana de receso escolar en Colombia 2027?: Fechas oficiales Ministerio de Educación",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmZ1Z0JobDlzYmFNYWlzZDZuTGZ5WEYxYU82c01XY2RJdUlQTUNUeEF0MnhJYnNkMGNvaFFDSFF4ZTh3T05BTVR4MHYwVTBSdUJ2NVFiY3hVMExRNlY4YXhCZGllTEQ3czRod0JYei1ZdHRkUjBraHZhZnFFdEtnU2dLN2tHaFItOS1YOXJEVnFqWV9yUEVzR0I4a1YtUDZjQ2h4VnFoSFp1YWVxYVRjbEZCdTdBSlpyUFBvWnJjM0NLQ1poY01RazNR0gHeAUFVX3lxTE94RTlyZFEwcnJ6RkNsVVYzRTc2TTZVbVl0ZlpGQnRERDVLbTF3TDBiRXM0YlJKZDA0Z2pVN2JFVjZyNkxSY0pzdkxlazJRdVBoNzlhT0RKSVRIclBnZTV5Mk1GbzVaTFoySUQ2ZkdNRUdtSTNzeVpwcXh1dU1YRjZlS0dmY0s3Zi1VNGduLWk0NjNlellfb2hDdnE1YkgteVJmWWp4VkwwT2doN3pHNVh2Yk1YRTY1aEVqRU1tQU50Z0x0Zm56cmNuSHd2d1Z6WFd6T1Y3TXNCOEhlVnJWdw?oc=5",
@@ -101,15 +155,6 @@
       "id": "9bd0e3a63a600caa"
     },
     {
-      "titulo": "Ohio State exige a todos sus alumnos de pregrado aprender a usar la inteligencia artificial en su carrera",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOVNDOFB2T001akdIbEV3UlczNzZ1U1hnT1BDQnQwTGM2REFVWDcxNXFMTmxkSnpQanZPOWpDRjdqVVM4alFDQ2NjS3JyYkRHcVpqQzhjdDlwckxmMXpaRGtETXdaN3dFeFhDVjVfUDA0QlBZRmpRbnRiWTJRdFNnaldfc1BqeVk0Q3U0RUdTTFdPellfWTBLcnExQTVrTFNBYlJRSkZ4c05XTkluMGxjQUhKWGZCcmFKTnlfVzBud210c3JuaUo2cjBtanNaLVN4UFJtMU1zNTNvMi1NaEdnStIB5gFBVV95cUxPWEFzWDJZU0o0RzUtazQ1T0lsMXJSdTd2dkwwdUs5UWE0VmQ0Y09sM0lPT1BUdFZKUnMtc3lzV2loMGhkMFpkNF9tZWw1OHlkekp3anNBUjJ1VDItYlVsRm5UYVIzamh0QnhXQ1ZQbGxndFBvbkVPZVJISWJWWVNCcm5ObGcyZ0JnNEtpNUY2QmhaSFlNbzFwcWFKdmhfTE1VdTRxajBYMHpGNlNwbVdzbzVCbVk4amRqVUtVLXQ0aWU5LU9IRUFnNVNrMmxCSm10YktrQnBETFNqTlRvWHM2Q1YyNmdXUQ?oc=5",
-      "fuente": "Portafolio.co",
-      "categoria": "Educación",
-      "fecha": "2026-12-30T20:35:09+00:00",
-      "resumen": "",
-      "id": "0b695661b53ef16a"
-    },
-    {
       "titulo": "UNIE Universidad amplía su red de cooperación académica en Colombia y abre nuevas rutas para estudiar en España",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUdpeVFBTzdEaGhETDZNNWZyWnN3c0c1VTlvM3lwa2tBZzhfbkNubGc1ekl3c05ickZPd0V3bXppVFpOWWx0cmc4ZGtZNmhfUC1TU0dWUEpWdDA2WldTcC1TN3c4UmRGbmlhbjdDbjhDMjlzeFVPT05xb2NoLUNpbDByUFdCeVZwTk5OU1F6RzA0bmNkVE84cGpVRTdteE0zUmFsaTBSbThRZVFRTzJ2VFduelVqRVlNMVZuMkJiTlpmSW1UM2VMcG9hcGp3dw?oc=5",
       "fuente": "Vanguardia",
@@ -137,42 +182,6 @@
       "id": "e141e5c0c783273f"
     },
     {
-      "titulo": "Papa colombiana busca recuperar terreno: importaciones, costos y tecnología marcan la agenda de 2027",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGlHME8wVl81bGNQeHJQX21xR1lnZjEwYmlneUZfejNPVDBtOG96SGpTMzdzRTNEUWVhWUZGcWtfeFJMQkRRYU9jaUJDY0Z5Wmx5QVNtV2U2c3dSTER1VXhDeG1uT1pFTW1NSlc5V0VCa0VNT3pxbFlzVUdib2hwMWtOME9LUUVaRHh0MkdyenUwdEI2TFJpUEotS0dkY21PVlNjOTM4bXMwQ0VTb0JmYk9mTUFHZ0tBMjNmdmdfTFJkdDl2am05SGVB?oc=5",
-      "fuente": "360 Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-30T17:56:03+00:00",
-      "resumen": "",
-      "id": "3f12890d52a2c846"
-    },
-    {
-      "titulo": "Startups de Medellín levantan US$340M en 2026",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHhCOWM4MTRPNW1tZkdTUlVZOXBRUEdMdHo1SExVZXE4VWNjTEhFSDdlbF9oTEY0VkVfOFZKd2hpemlMWko0MFcwZ3E0aC1tVVFmVlp4ZG5DQ1pQMWxoUWJTd2o4X0hqRjdHTHg0S0Q2Y1ozNE1zWkFIVFJXVy1WdWQzMA?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-30T17:06:33+00:00",
-      "resumen": "",
-      "id": "5109e3fcdb1b807f"
-    },
-    {
-      "titulo": "“El pensamiento crítico no puede ser reemplazado por la inteligencia artificial”: rector de la Universidad de Antioquia",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jcnF5aVpzeTNBSDRPQkxTdXN6eG5TeVFGci1HbjdMNktiUUVLdi1QQTFHYXJCdkpiVjJsWGxaeVdraERWNUw0U0dzdk0zNk1oQjBTYlFYNjBhMFFkdm9ZbUc5M3NLOGRfSVBqWjM2TVo?oc=5",
-      "fuente": "360 Radio",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-30T17:00:56+00:00",
-      "resumen": "",
-      "id": "1f81f9495fac5cf0"
-    },
-    {
-      "titulo": "Redes privadas 5G: cómo impulsan la automatización en fábricas y empresas",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLW02MUpmNUd1a01fUkVLRWpLMk5QMVJodmJFbHluS2hWbkJid1B0ZVdfTlpZVXRGODIzNnU4TjVLYU1xcW9iWXFoa1FjY0lub3AySTMtc3pKSjVJa1Y2S2pRSTZRWEN0T2ZqLTRHdkNQQlo5M3E3QVh4M0ZUeXRWWGNtZktwbElsMTZfYmNOMTRhbm9GOVR5bzd0T2VYLTY5Z0NHZVozZXVFazFHdGFsNHNZbw?oc=5",
-      "fuente": "Diario del Sur",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-30T16:19:31+00:00",
-      "resumen": "",
-      "id": "1e06cc60a86906f2"
-    },
-    {
       "titulo": "Las Becas Gregorio Álvarez alcanzaron a más de 22.000 estudiantes en Neuquén y demandaron una inversión de $22.498 millones",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNG80RW5zeU1ObEt1SUxldy1pRjJEZndhRm50a0hScFVraDZrMDZnU0VZYkJ6TjNkMFYzd0ZLX0lmX1pSRzY1MXhaVnhiOTBycXpYQmZHLXdmdG1PaGVIcGhIVVIxZlpBU0hHTF9YYkx4WDdsRVBSclVreFhPRkttVi1tZDc5V1FNOVRRUkhIeld2RVJJTFc5UDhmZjQzd2RyNWZZYXljRXJIMnFHcFAzdjhSN1R6bkJHS1BVUk9DcTFVUVR1MjNOZzktM1gzZVJ1cnNzZlIwdlZJMDZkWjF0Vw?oc=5",
       "fuente": "Neuquen Post",
@@ -189,15 +198,6 @@
       "fecha": "2026-12-30T16:01:51+00:00",
       "resumen": "",
       "id": "d71ea86775e774cc"
-    },
-    {
-      "titulo": "Inteligencia artificial y automatización: la alternativa para reducir el gasto público en Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWlZuc1NrbElCcHhwamo3dlZsaUhXME5VSm1xLVBkTWg3QTRyZk9ROGoyOUtyMWNrX2R5ZG9LR1IxU1pBV05RVDMyU280OUFhNHAxZzNCTHVUYWtMalZ0d1pzeEZzc1Yzend4b0xYUmFnYk1ndkFGTTM2MlFtcGhXZEpjZVFTaW5RRmFBaU9KUGZWU2xsYzR1UWVCUjQta1FQejZwak83QW1yQkxBTjNwdVRvNENUQTFrZVpSOUtxeGlXbVd1V2MtN2FqcjF1Q0xocEVNMzFWTG5nd3ZHSVI4?oc=5",
-      "fuente": "Fm Cordillerana Junin",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-30T15:59:57+00:00",
-      "resumen": "",
-      "id": "c51fa55a32bb83c4"
     },
     {
       "titulo": "Desarrollo de software con IA y límites de productividad",
