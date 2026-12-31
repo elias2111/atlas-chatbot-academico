@@ -1,7 +1,7 @@
 {
-  "actualizado": "2026-12-31T13:21:41-05:00",
+  "actualizado": "2026-12-31T18:22:00-05:00",
   "ventana_horas": 48,
-  "total": 20,
+  "total": 21,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 60
+      "items": 67
     },
     {
       "fuente": "Xataka",
@@ -36,16 +36,79 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 63
+      "items": 61
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 6
+      "items": 5
     }
   ],
   "noticias": [
+    {
+      "titulo": "Vocero del Gobierno explicó los alcances del acuerdo entre el Ministerio de Educación y el Banco Mundial: “Que la plata cuadre”",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZGR1aVpGM243Zk1rQ0tkODIxUWwzTU9SS2FMWEdYcmxZZG9SSEN2ZklWUVFRNkk3dkJMcDNNQjVPT001OC1SS0J3emJzZzVLTndqblc2YjU5RXJYcTFITTNXV3hEbWVFelBHS2VBVVZzSGkwWUpwczZjVUIwMllhdk5wSm1tY3hoY1I5SUpNV2pWSFllZU1uTkJxT1BUeG1FMzVuR0Fna09pLVdzd082X1daUGRMMlRxcFV4VzhnclgtWUZlYWFRRGZxeVRzZlFtUzF4dVVGOWNuanh1QU94Uko4QlpxYnR5ckM4WnNCakZuSWEzcTh0LWphUUp6d9IBmAJBVV95cUxQalZVSElIaE0zSnZ0WUVmOUxkNlpQWi15Slh6UlRreng4WVdCZHJzRWo5OWdraFROU2FFOFEzMWxGWlY4MnJHN1lnYkE3WXhzR2prWGFGY1JzLTBuZlNJc0V6QXBUUmt1NnQzWmJ4cTZiSWhPdXRXTVN0cWw2NFpMbDlYbmVpR2U1VGJGdUlST1RHUDdLN2xfanNPYVEtQkxza1A2WERzVDJkMV9JdFFRTEZxa2JHVl9GZkNUeVVmYXlvSjNkV0Y1UUFWOWJKU19VWkxqOTBVVDFsQ1Q5bHM3Wkh2V2xXMXFKQVI5ZnFEcmtiZmthMHcyRV9mRkE5Y1pfWlBFeVlldDQ2UVlnbkE4MS1VWlVaUjl5?oc=5",
+      "fuente": "Infobae",
+      "categoria": "Educación",
+      "fecha": "2026-12-31T21:39:00+00:00",
+      "resumen": "",
+      "id": "f2a4ade4f2385b13"
+    },
+    {
+      "titulo": "Música y algoritmos",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FbFJ0MWo3Rm02ZWwyQ1NKNE9RQTdMTGRJc29EVDI4a3k1eVhkeTFTWGNjcEl3ajJUQjh0TnNkRVFaTURNWHpIcGdEbU1sLTZ3Y2dKT252X1RZbFFaTGJIdEFhaHXSAXhBVV95cUxOUHU1aVNGRFNpRXVIazA4ZUJ1d29MSDMxbGZET1pjTHZsQU9DS1puR2N2RFJFQzlzcWg0cDhsVDFleTNUV3htLTI3OTRab0NOYmhRaFZiM1otVl9NNTU2aWZzeXVKOHh2c1dNelM2N2tNcEpZVkFjeXA?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-31T21:20:32+00:00",
+      "resumen": "",
+      "id": "dfe39c5c8847a9eb"
+    },
+    {
+      "titulo": "Cuatro casos impactantes de Inteligencia Artificial en el sector gobierno",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGp2VzZiZHZjdXotelJqNzFrRy01SHNZWXUzdjNWUmdjdjNGUVg3ZGlVX0N0UGdBd1BjaWF2NlBLeHdZZUt6cHhnbHM3UVplN2FHZmI2QU90WnVUOURWUTEyWVhSYnZ3WWZuNXgxQWNxSWxockVJd0c5aGI1c0dsdWI2Y3llZWdRYWd6dUlMRmNTWkxBRlZnQzMtaWVUTHhEV3ZZNXl1WXhiSlJK0gHAAUFVX3lxTE95MGM3THV6RThUUVhZcHh4ZFota19PUUd2NnNIdUMwUzlMbVpmUWNhYVJtSl9EV2NoZ3VuMlBWZmNncVd2MkpDc0thYU9EanpyM1ZZM0hIcXFhbUFabHdnWVEwcjg3VUplX284Z2JSaGZ6TFNyQkE0WWlHdk8xUldqRjdEd0xoeWdfZFZNMW9UdF9ZdUNic1h5WHdTR0pNZnpNZk9MTGRnUU1POUJPNkpuRGhVV3B1TkZuSXZFTE51cQ?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-31T21:20:30+00:00",
+      "resumen": "",
+      "id": "121c0f2bbae96fec"
+    },
+    {
+      "titulo": "Tercera Cumbre de Inteligencia Artificial: Colombia cara a cara con la Cuarta Revolución Industrial",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTDk0LWNJT2JLdTBaWHhiaVowYjNzV25uZU81Qk5vYWt6Vm1IdmFDWUItN0ZmaFdrZTBNMHpueGEzWTgzUGIydUZ5V1lHMVFsOGRXUG1lYl93VFF3VS1oN1lkOURZVnRWMHByOXd3VDZ2MzVkSWs5TlpCTFdFd3lCS2h5WnpfLUFheW9ibjY2bXV1V3hiYXRNS25oR0Q3Mi1BNUpRU3JXMXZ4S2NLQnRUTkFFei1xUHdubGxqSGRBNkRIM2RtTXlyVDlnOFdWZ9IB4gFBVV95cUxPNGpoMW1xUV8wUGQzYWRmeHVBY0NBYl9leUlrLTVQU2hCbGZVSDU0SHl2RDZEUWM1N1dKQTBkamF6Ymljb2hLY05iWmF1TGdwX1o4Y1ZMcUZIazJpbFhaTkY3SFlOQmpmcHpqYkZrQjBkQ25fMmVJbGhISkVMQVo1UUFReHJxc25hTUh6ZV9MTkZmYTJpYVdPVmowYWc1MktsNVdWYkRkcFE5dlJlc0t0bUM3RUJ0TWRaeldRT0piNngwZ00wQTMtbjVPYXJjNXJzeVF4QmNMZEhfWTYwa2EyYjlB?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-31T21:15:55+00:00",
+      "resumen": "",
+      "id": "8f8f2d71ac090031"
+    },
+    {
+      "titulo": "Empresas colombianas ante la incertidumbre: tecnología, talento y agilidad marcan el rumbo hacia 2027",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ01ycUxtOENsNE1FUVRkME5tNTc0WEkzQWFPVG5KVG0yNHdsMlBlLVJmNXZFc2VtUEc0dl9qcjkzcmRBZ3dXcVRpUkJ2RXFWdWliTzhTbDNyWTd6dTBSOXFBUUphazI1bW9NSnVNU3pwVV9FNEZIdmd0bTN1QmxzOXpfNG83aHRCN2lGenBkU2dMdFVvT1JCcGo2RWpteDh2YjFHRFRjSEYxQWJkSC1NZWgycTBIMnZhYnM4bWNKVGhVa2ZFZE1mZ04xWQ?oc=5",
+      "fuente": "360 Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-31T20:45:24+00:00",
+      "resumen": "",
+      "id": "e4dcc91a121d34e6"
+    },
+    {
+      "titulo": "¿La inteligencia artificial será mejor que los humanos para crear empresas?",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVMweER4eU5TZkdOeHRUQ1RSa3ZsYXdkUm5FQ3RVY2RYRnRmTldtUW45c2dCTUhlRS1wTHhhTG1aaHRwUE00Q0RYSWs0b3hBWHZ4WTRUcGdCa3NhZkxYOUdOT1BxenFxaFNycmRqS3FIZ1NNSzJvaWYwMmkwVjN2XzcyV3BpSTZBQTF5elZGMGN4WXBhMTdJR0RKM3FKQUJMTU1xQnctMWstb3dtQVd1dFc5alNCbDNkWWVzMVVxNjMwSTJLamdJ?oc=5",
+      "fuente": "Colombia.com",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-31T19:21:28+00:00",
+      "resumen": "",
+      "id": "fbe6125997881d42"
+    },
+    {
+      "titulo": "Entre Ormuz, la inteligencia artificial y las reservas: cómo asegurar la energía que Colombia necesitará",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeGRhZElNTUxpTS1TYU00eG9VMWNFLWliMklpMnh2OVhuMmxMQ1pDbmZEcnhzTlFkSWpaLVdwT0NhTGwxT3kzMGNLZFNWcWtpSkN1U3I2QWg0dEE3QTJMajJqZlZSSnBzd3pZLWxwLWVmWVM2SVZMX25fMGFJUDFMOWI2MFYyQnBHa2J3eC1SZ1BOeUxtblFXSkY0TE9UTDFMeWRpdGY5bHlJbk10eXoyS2JXeE1zWnI5aTZCTm96NnJTMnRBdjgxYTVuOE5XeWc?oc=5",
+      "fuente": "360 Radio",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-31T19:01:19+00:00",
+      "resumen": "",
+      "id": "798ed41ec68671e6"
+    },
     {
       "titulo": "Industria del software en Colombia: crecimiento, inteligencia artificial y retos para ganar productividad",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVndoampDRFpzLW9ZeFJzaTZzVDB3VUUwZ1RtSzB1cVpmMW5wUno3SWYxMUdsRDc0YkFwR3pUUTZoMDNyRm5xRTJmMUZkbjdObFRFN1JqSjZ2bTF5cFFyOUpaM0FTakkyT0Q2VThKemM4aG9oTUdmSUVBakZkZ2FMXzJxSk1SUktLRzBiNUF2RmozQmJrQmZTNXJfSzVMbVNXN0p0bTNZeW91V01GV3QtTXZhVm1pamtJRWJ1VnBXbHpsWHc0ZFZBSlRvTDR1eW50?oc=5",
@@ -54,6 +117,33 @@
       "fecha": "2026-12-31T18:10:59+00:00",
       "resumen": "",
       "id": "80f8f9779f530181"
+    },
+    {
+      "titulo": "MinEducación cierra 2026 con 145 obras de infraestructura educativa terminadas y otras 1.635 en ejecución para preescolar, básica y media",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQkt1VDFCU2lZN3cyN2U5clNUM3k3NmFYcnZPT205Sk9NVHhONmtWMzVOcXlKbDY0NnFVdkEyZ0RsS0w3a2c1LTZCUHNJQ0ZkRFY5TUlZTDhLUmFUNFM1YmJzY01mTzFHVzZybDlyZHpSZ0EwSE5fTkNMWXRtVGRUUHRBbjdYc2lKdnJwZ3QtSmZYM05NWjM0Rm02emtpa2VBcHhHclNNN1RuVWlzbWtJdmpvTk1uM1BfbXk1Q21zWG1icnM2bTR2OURCSVdvcWxhUkVtOW9wbDg2djFJVlotbGZxYXNJeHRtVndPTjQxRTE3UjQ5QXJvdmRJRHZVT2xsbEJvRzY3eHNWRDBZa09GRUJOWThTc1lyZEJ1Znc5SGRReGNTRzlVa0stOWQ?oc=5",
+      "fuente": "Ministerio de Educación Nacional",
+      "categoria": "Educación",
+      "fecha": "2026-12-31T18:09:28+00:00",
+      "resumen": "",
+      "id": "c815767fbea8ec41"
+    },
+    {
+      "titulo": "Sadi Alfonso Contreras Fuset es el nuevo rector de la Universidad de Pamplona",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHlYdkFveGVQekFQTmJnSDlkQXN0aGQzcHc3MjRSaU9SVXRVbVg3VVNSdDVDZU5IMnZFYVgtY0dSY3VxU0tBbER2YmJVN0QzaVZvZ3lxT1lrTkZjRFdkNWNKZzhCbjBIV2R1dHNwNktIVkhJNm1IbTNJNEF4am5VcTZFTktPS0lkSVRoUktRaFBwUElidEJzQUd6R0dwNDYxVDQ2Y2p2S2o?oc=5",
+      "fuente": "La Opinión Cúcuta",
+      "categoria": "Educación",
+      "fecha": "2026-12-31T17:39:26+00:00",
+      "resumen": "",
+      "id": "91e09a2adec45f51"
+    },
+    {
+      "titulo": "IA y empleo en Colombia: qué ha pasado ya y qué oficios están más expuestos",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdndtdVlITEhxMFExeEt3Q1hWTjZNOFh1S3ItYUNxcGc1TDRFbjlPODJXS2VzTmZXRkEyd0dFV3dGMVVQY2pwUDFmM0NfWHZQQTktWGx0d1VXWUZ5WVB1cHQtX1B6V1AzUEE0UmlDLURRb283MWUwSXNncDl1QzNNZ2ZMeHlzYjhHS3pvYWFHNUlYOGIwX3hxaVFDY2pkVDVtQy1qU1ZZVU43Q0ZnVDB5MQ?oc=5",
+      "fuente": "enter.co",
+      "categoria": "Tecnología",
+      "fecha": "2026-12-31T17:31:51+00:00",
+      "resumen": "",
+      "id": "64b3f64ae3fac07d"
     },
     {
       "titulo": "“Colombia tiene todo para pasar de ser un mercado que adopta tecnologías a uno que genera valor”: Amazon Web Services",
@@ -83,15 +173,6 @@
       "id": "f78482810d97d85a"
     },
     {
-      "titulo": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
-      "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-31T16:00:49+00:00",
-      "resumen": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés inversor, son las comunidades del norte como Galicia o Asturias las que mejor reúne",
-      "id": "d6da006a72224cce"
-    },
-    {
       "titulo": "Inhabilitados se encuentran 3 miembros del consejo superior universitario de la universidad de Pamplona para votar",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeVNUU1lLbnktRXFNWEZfd2VKYXZXNEQ2Y3VJbWxMcmVmcnJmdXNLcU44c0V1S2FvQmQ5VUs0MzZ4Q0t2MHZUaWxPODZfNzhoMHJ2OXVRYnBKNkozcWtPckFFeTE0SVNfb3NETmZ1ZjlGMmhlU3dEeWtZanRHcEU5N2JPeFJiWmE2T1ZoNDVwRThzdU9WNEozN3Vrb1E0eUFWZVV5VHBtMUhVXzEtM1M3S25OYVR5QTNSa0hzVWhQQUhZMTg2b1QwQ2VEbGg0Uk5kTlJvZ1drMG1zZw?oc=5",
       "fuente": "Las2orillas",
@@ -99,15 +180,6 @@
       "fecha": "2026-12-31T15:59:16+00:00",
       "resumen": "",
       "id": "8d166331b03aea3d"
-    },
-    {
-      "titulo": "Acer rumbo al CES 2027: inteligencia artificial, nuevas experiencias digitales y un universo tecnológico que se expande",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tWU9IT3JDREItdDZEYVltNGpDVGc0eWhGSFFtSjY5R0Y5bVp6SE15ZUxaUFRaVUwtSXdV?oc=5",
-      "fuente": "Howl.Link",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-31T15:56:49+00:00",
-      "resumen": "",
-      "id": "abf62166cd676dfd"
     },
     {
       "titulo": "Presencia de la UNDMO en la Universidad Nacional de Colombia: intervención, respaldo institucional y debate en Bogotá",
@@ -119,76 +191,22 @@
       "id": "0ffd15ee53d9ffd6"
     },
     {
-      "titulo": "De La Espriella respalda intervención policial en la Universidad Nacional: operativo desata polémica por autonomía universitaria",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSFg3Y2l1NTVBWkJaZnpkZWV3TEVUZEppQVRLSkJIR2hyY0NXdjNQRFZfTklReXdjaWxhckRHLWRpbE9ZVkVxckRGRzJHWWQ1T21HMkYxTmV6Rmt4c0dPRWJDdzY5a050clIxdjFlWkpKbm5VODl4ZHptZDhQd2FmLUFPYWNwcFZIUEY5dS0xTndZempRNXcweFBKbk1kNXA3S0Z2ZUxhcjkwQlhOZlhoWC1NbVlScW93U3FOS1M3NkFpYm5JUER3dGpGbGl6dmNVMjdsRUpWdTJxdXRXS2dMdVZ5MUdjS3FZQXVOVzhlTGN0YWE2SzhHdTM3M3lQOXhUY1HSAYcCQVVfeXFMTXEzbGtqOTRReXE2RF9lRncya2hoa2dlX2JnQl9wOUJMeTNaVEVMaGVJN0pLYW9YYWlfNEdhR2hFOUtGOWRmVk9LNXQwMDZJalJkRGpmcWM4eUZwSmpRXzhzZjZvV3lCZW9JUlZhMWZRYmpyb1pjWUVoSlFkd21mTHE3Qnlxelp6WDVmNnNzelFKeDhXdmFYRGV4NlRoRWgzVGppS2MyNWE1R1ExcjlFbDJMekY3VVJKT3prZWJ0WjBWTVNRM0l5S0dpbWRQSGFPZWVGSkhoMFNhSjNrWW5aS1RzNmJRM2xhNjY5YjRTZ05UdXY4ZWpydWxkVUs1T2Iyb1M5ZlYwQUU?oc=5",
-      "fuente": "El País",
+      "titulo": "Presidente Abelardo se pronunció tras operativo en la Universidad Nacional",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdkVYYTFPb1pSbWVpYlB0WExEQS1KRjIxT1lhenMzNzdZRW5rSjJJQ3h5aVh4SmRYdjEtOHVJNHVGZWhGM1o4SzJ1enJIa0NUUFdPMmlPOGVwcUl0LUZMbldwUDRYSUdLQ3NQMG9wYU5URDVPb3NLSmtMaHkyazk0U2hNSHBSdXRta1A4a25GVGQtUEwzTjJINTRmWmNjRjFweVpRcG1Obll0d3hSOTBrZTZ6elZwZ1hLLWdwd3FQWXdjYVpZ?oc=5",
+      "fuente": "El Nuevo Dia (Colombia)",
       "categoria": "Educación",
-      "fecha": "2026-12-31T15:07:11+00:00",
+      "fecha": "2026-12-31T15:14:07+00:00",
       "resumen": "",
-      "id": "d0f89f221f845b42"
+      "id": "cfab00a0daf855fe"
     },
     {
-      "titulo": "Ingreso de la UNDMO a la Universidad Nacional de Colombia en Bogotá genera debate sobre autonomía universitaria y uso de la fuerza",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWp1NzRZQ3VTdFlTTGtzNjRSRGVHODVrcFpCNUpkRVJYbUZJTFhCUTdqeW93c2d0a09tanpqVEU5ajM5Y3NieXpLbGR5a3pJeTREMWxUSHYtVzBmY3J2eDZjaWc1WElZSXJLa3NiLUZZTWRPSDgzMzFJOTBJb0Z5V3AyZzZlZjJiQVVQcFRqbmZjMDVpQ1VINUlNTGRZNTVicWkyRkw5S3NFdkwyVHMtaVdJeXJWZ3Z6XzNQLThFQ1lXN01BdDVYeW5sNDlHTFJXNmcwMdIB2gFBVV95cUxObE9ZN05XT2Nvd01meHc0N0hJVUhQRmc4N0dTTVpRUDlMZGo4X2ZITmxaVDBhR0RxcHJvYTRESWlELWViT0dBWnN3UHFRM09FMmlmSVlyLWNhUi1kMWNXOHR0ckV5dW5neVlMVXNnWWlHV0xzUGhuMjgyekRqQTB0YlhRWUxGeXYtMjlZSkFWdjFsZ2V3VzdmaVFoTldCREpYQjd4akR6VEU3RFR4eGprU29kTzlLOXAwTXU5anZxazZHUENtTzJZWk55Wk5TcFdYNWVXbHZJRklzdw?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Educación",
-      "fecha": "2026-12-31T15:06:06+00:00",
+      "titulo": "El Mundial de los datos",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95UHM5OUVfbUI5NXF6aFJuOEd3dnFydjkxX2tpTVdOc0xNc0FCZDdRYllsSjl1cmxpZWRmR0pocmFQZVJsbEh2ekFGZ0RlUThJMTA5bksyY2Yzd0ZNSTVOd2VjMUwwcjI4T2fSAX5BVV95cUxOUzF5MTlZajdocTJfQ1BNblc5V0FtUThlb2RWOExWMURLQ2Q3N2JNRGtZM08zUFQtTWdmUnF2Zmd4cjR4cG1yVzIwTlNmZG50SkY4WS1Ub1NIVlNVUjlERXVZcHR6M1pYaXNfUlBmZllLZDZ4QnB0UUg2TENjbmc?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-31T00:01:36+00:00",
       "resumen": "",
-      "id": "b3778cf10fcd86e3"
-    },
-    {
-      "titulo": "Presidente respaldó el ingreso policial a la Universidad Nacional",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjJ4R2dZYXdXS2VUdjJHSmNtYWVwYTU4UEJYNzJwZ2JCbnZYcWpkdHFzb2RSMWJLaEVoVV81am05eXpLZnJidWhOTTdpdXNHQVRWb1VTZXY1V2xUQmhjUWFCdUM1VThKSzhNYmdLa1EtWHk0UnJZd290d3lTZG05WkNKU2tRdF9oak5nQjdVOWtqbFc1?oc=5",
-      "fuente": "Kienyke",
-      "categoria": "Educación",
-      "fecha": "2026-12-31T14:47:19+00:00",
-      "resumen": "",
-      "id": "fbfb8cc3ada1ab65"
-    },
-    {
-      "titulo": "Bogotá refuerza regulación de celulares en colegios y amplía acceso a educación superior y entornos seguros",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZmZMUURQcU84Nk42OW1zMVNGN1I3WUJCQXdCRlEzeXZJdTlSeE1Ob3VaT2JjRXd2ZTVac2JRbS0wbTVfVEVjMmZBQ1pXb0p0aUN2Mk1fMXdQQ1h4YmgxWXNGT0hFZEN3c3prSUhOa25oQXk3d3dzQlNUbmFZM2ZkbUhFMk5JQ2RkQjNCcE5DUUU0d09haFlKV0cybjFiOTdlN3pKYU5EcnpJSnRIMndtVi1rdC1HT2l3TjVSd3BFQWZyLTgtQmZWOXUwQjBDWUhxRDdnQ2tOMERlMUxPdzJZ0gHkAUFVX3lxTE5OUzVXMnJUTklQWEVXTkhuT3VZTWNzeExxSlpmOEtLbEZOLWhpLWh5YXNiQzZPSVdOaWNWaDgxanEwN1VYVE5XSGY2bk9KWEdKcjVQbW5DMUpUWXhpQmU5YlMwLXFlTUtpSV9ZWEJhV2FZa1BUdkVoQzNwYnNCbmxyWE4zSkZBWnkxamVCZXZqWm9GbWh5NFdVTnVaSDlZNkstcG4tbEJ2ZzBWcWFPcmE0ZXlQREhXcnBPMVZ5SEx5VERXQ0NrMDNSWmdEY0RHTzBRcnRvWFduZXFuSGtqb2dtVVdmNA?oc=5",
-      "fuente": "Pulzo",
-      "categoria": "Educación",
-      "fecha": "2026-12-31T14:36:18+00:00",
-      "resumen": "",
-      "id": "4b8470414d658202"
-    },
-    {
-      "titulo": "Inteligencia artificial en Colombia y doble brecha digital: una política que no puede esperar",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcVNXSHJYLUQ2OEZxVllwY0NlTWJtYnpEdzRWQnd1ZTFFdXpwVFZGSUg4bi00OHp3dEJmQnhsYlo5NU92NTFBLUU4ZTNSTXlpTFV3MVdvWGNmUWZsYTJYYlFUSlI4XzZLcV81dWZQZGphRVQzUXZ6bXlyNG9iSENpUHE4NGI2WWFQelBPNUZ5bk1NUkdwMVhGcU5rYTF6OUQ3TzRhbXJWWTE5MWJxZmMtS1lBdkxNWEZpZEZ4WDcxeERNRklvM2Rn?oc=5",
-      "fuente": "Ámbito Jurídico",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-31T14:00:00+00:00",
-      "resumen": "",
-      "id": "7cbf7c36772f6f96"
-    },
-    {
-      "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
-      "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-31T13:30:49+00:00",
-      "resumen": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus predicciones sobre la IA para 2027 , como al estilo de lo que suele hacer el cofu",
-      "id": "9a474912c2cc2afa"
-    },
-    {
-      "titulo": "¡La sacaron del estadio! Startups paisas levantaron más de US$340 millones en 2026",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeHZaaktmaVZBamVlOEFVMjByWE1YdkhSa0pzMk1PbjhNT0tvcU00YjNBbklFcmloR1FySnlvRUZUQWpmTXIyd1ZYOHluRV9ieDMxdFlOeko4YW1yenpXZHJQM3V0ZWJMMkloMjlqekE4YW1LQTAzSXZPbjBHdDFJZE8yWTZEeW13TTVCbmdpeFFMUmpDTl90cEpSTE9GNjMybWVxQTZ2SExxZXItaGg3SVVxcmp4SkxLMEdLYmg1NVRCcWJzd1E?oc=5",
-      "fuente": "El Colombiano",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-31T11:31:50+00:00",
-      "resumen": "",
-      "id": "40c1ef354c3e21b2"
-    },
-    {
-      "titulo": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
-      "url": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
-      "fuente": "Xataka",
-      "categoria": "Tecnología",
-      "fecha": "2026-12-31T10:00:52+00:00",
-      "resumen": "En abril de 1992, Microsoft lanzaba Windows 3.1 , un sistema operativo que evidentemente hoy, con Windows 11 como última versión, está obsoleto (aunque haya gente que haya sido capaz de meterle ChatGPT ) pero que en su momento fue clave por novedades como las fuentes TrueType o l",
-      "id": "8b3ed3fbc75b9348"
+      "id": "a9d28da6bc37c7d8"
     },
     {
       "titulo": "Finagro suspende su operación de crédito el 30 de diciembre por un incidente de ciberseguridad: cobra vencimientos el 4 de enero",
@@ -216,15 +234,6 @@
       "fecha": "2026-12-30T14:05:30+00:00",
       "resumen": "",
       "id": "c858837a44c19e8a"
-    },
-    {
-      "titulo": "Inteligencia artificial y ciberseguridad en 2027",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS2I0SGNSak82SV8wRzVBNjlfWTdzWGpQa1JIcFdlZzZocGx4eThFbElUcV9ybHF3eVlKTjFGYTdWN3lVNDRmREJIMzlJYjJrLUNJaHgtaVRPU1ZXcllsaE1JR2hsVUQ3X2xlUTg0NjdYVDg2cWNKWTRZZkFFaktmTHFJQWR3Zmc5?oc=5",
-      "fuente": "HSB Noticias",
-      "categoria": "Ingeniería de sistemas",
-      "fecha": "2026-12-29T19:09:57+00:00",
-      "resumen": "",
-      "id": "3407251a3e92c1d3"
     }
   ]
 }
