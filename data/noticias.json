@@ -1,7 +1,7 @@
 {
-  "actualizado": "2027-01-01T13:41:13-05:00",
+  "actualizado": "2027-01-01T18:26:24-05:00",
   "ventana_horas": 48,
-  "total": 19,
+  "total": 20,
   "categorias": [
     "Educación",
     "Ingeniería de sistemas",
@@ -18,13 +18,13 @@
       "fuente": "Google Noticias",
       "categoria": "Ingeniería de sistemas",
       "ok": true,
-      "items": 6
+      "items": 4
     },
     {
       "fuente": "Google Noticias",
       "categoria": "Tecnología",
       "ok": true,
-      "items": 63
+      "items": 62
     },
     {
       "fuente": "Xataka",
@@ -42,10 +42,37 @@
       "fuente": "Google Noticias",
       "categoria": "Educación",
       "ok": true,
-      "items": 4
+      "items": 3
     }
   ],
   "noticias": [
+    {
+      "titulo": "¿Notó algo diferente en Google? Este es el motivo de su nuevo logo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM0FBbDhLcVAxR2FaNjBqd3FJN05TS19xX0o0THZTZGYzUkd6eDZnMHZDV1lCaVVIUUFCWVFwQXFVVDlPQUhQWi1RRnNuR3Y5VXpqdlZsWjBxR0VJNUlITlhKNGhocjYtQVNvRjZZQzRtRExvX1lUZmN1ME1xWUJHQU9wLW9NdTBfelN4S0JYQm5oeHN0MWdCRGVn?oc=5",
+      "fuente": "Colombia.com",
+      "categoria": "Tecnología",
+      "fecha": "2027-01-01T20:15:22+00:00",
+      "resumen": "",
+      "id": "071ba3fea3c27954"
+    },
+    {
+      "titulo": "¿Cómo traer tecnología del exterior a Colombia sin pagar de más? Claves de impuestos y casilleros",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWDM1UTVmQ3ZvdnhGN0w4aWpVQTAwWXdROU9TYkt4d2JyR3o5ZzlSY1NobnRESHFVNnpoa2pYZmRfdm5hdjB0NjRPdG01VmpYZ1MzZU8tVnJYMzZ5WkRJTVhrRk9ZVlNSSFl2ajN5alJ3Xzl4eUZsTng0YnBMdldjV1RUUzFscmliQk5xdnRQQUdXZ3ZYUzFSRW9KeWpkY2xoempiMDcyak0xNGdoVFJyQ2FvQUVmblFQb3pWVGxSdFpjcFMxNDdZZFdR0gHeAUFVX3lxTFBqZlRQZ2Z6bWJTcy1nRGJtR3dPb0c1QUM5bmJYQnZ6MEM0VU1hcURWYzdOYUtUWjNmNkgxam04X2pnTkJGNm9Sd2VFdmtWeVNkdEx4UXFGb2xmT0x6eWFhMUIwZDcwZVdoVy1GZ2YzNUVoRjd0Q1lQX3FkZWlDYUJyUC1BYmd4ZkxrbnJKNkx2d1Q2U2Y4VzFPZVdQY3JXUlY1elhwT0tnbkpBQW1uSmtqVHk5YW9lTVVSc3Q3a19kbWtGWFM4M3VFZ0l5RFh1dlF3bjNEM1U5SURHbHVDUQ?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Tecnología",
+      "fecha": "2027-01-01T20:10:00+00:00",
+      "resumen": "",
+      "id": "d56bcc6f58e51b16"
+    },
+    {
+      "titulo": "¿Un mayordomo con inteligencia artificial? Google ya lo está probando",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkJpbHdRcllPZ0FuRFNZVnlWYmZMZ1dvaVpIQWRJQkRjb0l4dUk1Tzd1eXBhQUEtY3FYdFYwbzVFdll1WnZrampzUjdsSDUxOVBDOHJmcVN1elo3OU9Xbjg4Ym5aeGFGcVNTbnQwLXlvTXJNR3FteVNnWVZXUTBscTlZX3NYUDhUTWZqUkNfbmhBbGdTTzZ0TG9zdXN5aVRJbk9HSGhCQ2M1NWlnUWc?oc=5",
+      "fuente": "Colombia.com",
+      "categoria": "Tecnología",
+      "fecha": "2027-01-01T19:07:23+00:00",
+      "resumen": "",
+      "id": "611c9ee4b1fd366f"
+    },
     {
       "titulo": "Las regiones toman protagonismo para definir el futuro de la educación en Colombia",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEpRMmtESWk5NF8xeHNTQTd4UVJmVTl0TUZIOUJiRk5XamdWWW1WVWt1SG9kRlk3SE9BbXQtd3BSaHFsQkRCZ3l3YktyQmxfb0lGV0hZTGxpX1VOaE1PaFdKTVdlQVpyQ0hZUTM2dmdKZFFFYzJvV3FreTN2aFNBbnNSb0dlQl9uZUk2UkFnSkV0MlJwOHdVRTNiNG1kczRaY3hxSldEMmY3UVlvXzBMTF9YaWJfTkduU0E?oc=5",
@@ -87,7 +114,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WSVVDSU0zcXRFN2dnOUNTTFdudFVxQmRBLUhiaHVNWk1pYWtFcy1GcWM1Wl83cHp2b2xiQzRyZkVINWV5TXZRZXNPSGVUSGs4WHBEYW9QdTZlRFcy?oc=5",
       "fuente": "Boyaca Radio",
       "categoria": "Educación",
-      "fecha": "2027-01-01T14:24:49+00:00",
+      "fecha": "2027-01-01T14:29:07+00:00",
       "resumen": "",
       "id": "7c285c7f33bb88a8"
     },
@@ -119,6 +146,15 @@
       "id": "a28ca4f932f1aa29"
     },
     {
+      "titulo": "El Salvador invertirá en 2027 el 8.1 % del PIB en educación",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEhMY2RPSUZfcmVwaWVkVDJrMS1DcDExSHVXRU8tQ0VfMjVON01jYlc3RW1wQ0lwaGd1dnlrbTZLeG55YV9hQzU1S3VmNHo1V2xHQzdnWXJPX2gtTm9hZ2VTTW14TThJRzlmQkxab3ZsV2w4TDU0UFJQZEpOY0ZrNFY3alltbVpic2twSy1QVnB6UW9RTXdEUzBaQ2IyLWQ1UmZuNg?oc=5",
+      "fuente": "Diario El Salvador",
+      "categoria": "Educación",
+      "fecha": "2027-01-01T09:03:00+00:00",
+      "resumen": "",
+      "id": "239e735660d543e8"
+    },
+    {
       "titulo": "Google decide qué apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
       "url": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
       "fuente": "Xataka",
@@ -128,24 +164,6 @@
       "id": "b313d000432f8e06"
     },
     {
-      "titulo": "Inteligencia artificial y conectividad, los grandes retos tecnológicos de Colombia en 2027 - El Diario",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeU9NY2M5Ul9lNXllU3laenB3RHVSdkJxYmVobVNHUTJSNkxoSWxLLVBIYXo1ZkU1Qk9WNUxsSnZidl9kbmk0SFBYdzhBa1VVWVF0bTd5eGFNVVZHZEU3T29ueXRSX295RHcwMDVYVkQ5b09DNFptMmJLc3QtUmJFeDk5b2hsRzZSOXplRExqNnNpVlVrTlg0aVF4STRxZmNQM25uT2o0V19LZGJTZ2RPUVFnUkZpUk1iMzZaX3FMNTBydVlIaTduSThqaW1zLVll?oc=5",
-      "fuente": "Noticias Pereira, Colombia y el Mundo",
-      "categoria": "Tecnología",
-      "fecha": "2027-01-01T05:00:44+00:00",
-      "resumen": "",
-      "id": "2285eb7919241033"
-    },
-    {
-      "titulo": "Vacaciones de ecoturismo en Colombia: la tecnología que podría cambiar la forma de explorar la naturaleza",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaHBCTDdHeG95R2pKRFhsa1Z2LTljTTVFVWo1d1NDVHp1RnR2cDkxYU1nVHgzYUV4bWRhTXd4NGMtWmhLNjVYb1Z5YzR0bGxQcHJBeUprYkZUSjE2Rkp3OG81aEhVTXgyZy1XZWw1Sk5zUXFsRmtWRmVvOEpXQm5UaVQyME1RN1F5Q0FUdkFZclRzeGtQZXAxZTN1M1dqdHpVVUREZVdfdy12QUNZcmktWnQzNkVLQ0lNZjM2a0k3b1dKeTctS2FWdWRsdTJGOHBLS2xsa3FZdVBfV0o2YnRNNzRzLTVMV2k5QjE4?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Tecnología",
-      "fecha": "2027-01-01T02:29:09+00:00",
-      "resumen": "",
-      "id": "61dd26b1e48f4af1"
-    },
-    {
       "titulo": "El Conservatorio del Tolima sueña en grande: convertirse en la primera Universidad Pública de la Música de Colombia",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONWZPNXd2bnZ3SU1vNnpQLU42MXBfRU5ZTXRkbndiWjhIZ1ZrcTl2UEY0d2NpSlR2OUEzY294V1A2N3dGZHB2SHZndXJSNmljOTN5NkRSWlBsU0p2WTBjMmVIOHlDR1VUWDg4aUhTV0haV0RIYkNCdTkwckxPd2ctNXlNV24wNXIzN2JMZXVOdXFDR2F2Z25obldKT2ZBU3FiSDBadWF0aW52N0s0OE5XRVRuWFhFRFNuOWZHZFhBUTk0RVFLYXJxcTVB?oc=5",
       "fuente": "Ecos del Combeima",
@@ -153,15 +171,6 @@
       "fecha": "2027-01-01T02:18:45+00:00",
       "resumen": "",
       "id": "e12386e11a11ef78"
-    },
-    {
-      "titulo": "DipDig y SoundHound AI presentan alianza para impulsar la inteligencia artificial conversacional en Latinoamérica",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd2JYUnM5WEg3d2hGTmMwZ1VBbFFrRHFwb01Ma0pHd3N2MmlMMFpVZVFSTWoxUWtLZ3NVRWIzWXV5MEl5NkR0aXcweHJJeTRNZF9mRnJ2clhRdG9HZmJPZkNTV0JRTFRBaFJ4cWlkZDRyU1Vwc3FpOWs4SENmQkpOa05vOHlTcDFYRlBPVTVHU0hpTE0tcERENjdlLVNSdlV3eTdxWTMtSGNSc2M0NVg0c0R4N0c2QzlEWS1Bdk5MeDF2QnRJQm1QQ3VCNFVDOF9SV1hpRXNZSU5rUkJmMl9vX3lKV1V1SVdHaFBYbF9FYlhuTFNVQ3Vn?oc=5",
-      "fuente": "Revista Semana",
-      "categoria": "Tecnología",
-      "fecha": "2027-01-01T00:53:13+00:00",
-      "resumen": "",
-      "id": "547708f050d79fce"
     },
     {
       "titulo": "Vocero del Gobierno explicó los alcances del acuerdo entre el Ministerio de Educación y el Banco Mundial: “Que la plata cuadre”",
@@ -182,6 +191,15 @@
       "id": "dfe39c5c8847a9eb"
     },
     {
+      "titulo": "Gobernanza de datos: el escudo de los ciudadanos en la jungla digital",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXRCaWJReGQ2WTZOZm1BR1lkNnBfMWNhVE1fd3hCOGRjSjJDc3VyaU15RFl5a05wWUNRR0JMc0hsWGRCN0cwbDd3N0ltaTFVMmJsQV9UTjE2MUJ4bDl2cVJCNDFsaXhHQi02RHJ2dGZMVUtIRHNPNGlzOWVwY3BjX0ZjRGRWNWZUcm1UZE8zU01ldm5DUDBNQy1wT29PUXFjMnJOd3B30gG6AUFVX3lxTFBGZk96WlJ5Tl9uYWtiRnFuM3owa0trQkl0eXR0MGdDTUNHOU9qMDRZLUp3bzY3QmNoRlhLUUJqYUhRenhIT2NaOVRxTjN4LWpKREVqTUk4cU1ib1hEOGNpMzhQQzAzUUZKT2Z1RGZuTTFJMy14MHgyWXNQdW9mdkFMLU9KbHRycld1ZW9ZakF3Njc3dUV2NzlFNjFQWVJYd0tJNG1WOG1yd1J3Y0I4QURYQnpDVjV6ZlNtdw?oc=5",
+      "fuente": "Caracol Radio",
+      "categoria": "Ingeniería de sistemas",
+      "fecha": "2026-12-31T21:16:52+00:00",
+      "resumen": "",
+      "id": "1589893f6be97f7c"
+    },
+    {
       "titulo": "Policía ingresó a la Universidad Nacional en Bogotá",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRGM4ME1EQW43MW44NUl5N2YwY0FIZENZOE5IYTRVTFNPNnllemRnTHh6S2ZxYkVZNm50VEJKbEdvQmlPVDFkdFJXWUhrYm1nX1RPUU9zY3NNb0xTTWVpUWppOGhyeVJqTXpiM095THo5WjgzRmNNN0tFcVVISmQtMUVfMA?oc=5",
       "fuente": "Tolima Online",
@@ -198,15 +216,6 @@
       "fecha": "2026-12-31T18:10:59+00:00",
       "resumen": "",
       "id": "80f8f9779f530181"
-    },
-    {
-      "titulo": "MinEducación cierra 2026 con 145 obras de infraestructura educativa terminadas y otras 1.635 en ejecución para preescolar, básica y media",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOLXN1VXM2b1R5SjVJNmI1aTRtX29yY3VLXzREYlpvbXRiRG1LSE1oLV9iWDJVckFNSlU2dFlLYXNrSFMwVU1JSmRHZkRuRzA2UEVoYV9lTVQ2SVNFY2NOUG5mX3dUcGVNbnZhZlZMVHVGYlptX3dDeEdOaVNzaVJoY01mWWkyTFIzUkM1SFJoVDEwbDQ3NEVvZGQ1WVNrVTM0MElkV3VheFpVR1QyVjhkbDE0WHhYZFlhZm1DOEdVVWFqNVlmX29MRDZBWktKeDd5ZkkwUVFNRVphN0JkaS1ycTVUSlV4YTIzREpTRGs4Y2ZaV1h4VzF1OV9sUE1FU3lmc3lVNFhUbkxGcFNRMEJfRmFhUHhyZVdQc3c2cFIxMmxmcXV4Sy1rQlFhXzB6dw?oc=5",
-      "fuente": "Ministerio de Educación Nacional",
-      "categoria": "Educación",
-      "fecha": "2026-12-31T18:09:28+00:00",
-      "resumen": "",
-      "id": "1207d71146e10bba"
     },
     {
       "titulo": "El Mundial de los datos",
